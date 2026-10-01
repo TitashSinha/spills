@@ -12,7 +12,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "ocean"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0.0067,
+      "yellow": 0.0074,
+      "green": 0.0037,
+      "cyan": 0.119,
+      "blue": 0.4985,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0837,
+      "black": 0.0056,
+      "white": 0.0004,
+      "grey": 0.2749
+    }
   },
   {
     "id": "186421166",
@@ -27,7 +41,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "ocean"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0.2051,
+      "yellow": 0.0277,
+      "green": 0.0015,
+      "cyan": 0.0045,
+      "blue": 0.0353,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.3644,
+      "black": 0.1094,
+      "white": 0,
+      "grey": 0.252
+    }
   },
   {
     "id": "95264363",
@@ -42,7 +70,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "ocean"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0.0056,
+      "green": 0.0019,
+      "cyan": 0.1031,
+      "blue": 0.2861,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0208,
+      "black": 0.2481,
+      "white": 0.0119,
+      "grey": 0.3225
+    }
   },
   {
     "id": "105447389",
@@ -57,7 +99,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "ocean"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0.0694,
+      "green": 0.008,
+      "cyan": 0.0025,
+      "blue": 0.6017,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.1606,
+      "black": 0.0894,
+      "white": 0.0098,
+      "grey": 0.0585
+    }
   },
   {
     "id": "148309323",
@@ -72,7 +128,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "ocean"
-    ]
+    ],
+    "colours": {
+      "red": 0.0003,
+      "orange": 0,
+      "yellow": 0,
+      "green": 0,
+      "cyan": 0,
+      "blue": 0.4749,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0003,
+      "black": 0.0365,
+      "white": 0.0192,
+      "grey": 0.4688
+    }
   },
   {
     "id": "105447177",
@@ -87,7 +157,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "ocean"
-    ]
+    ],
+    "colours": {
+      "red": 0.0058,
+      "orange": 0.0062,
+      "yellow": 0.0131,
+      "green": 0.0138,
+      "cyan": 0.0007,
+      "blue": 0.1119,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.012,
+      "black": 0.2282,
+      "white": 0.0022,
+      "grey": 0.6061
+    }
   },
   {
     "id": "105447179",
@@ -102,7 +186,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "ocean"
-    ]
+    ],
+    "colours": {
+      "red": 0.0036,
+      "orange": 0.0036,
+      "yellow": 0.0058,
+      "green": 0.0065,
+      "cyan": 0.0004,
+      "blue": 0.1566,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0007,
+      "black": 0.2227,
+      "white": 0.0022,
+      "grey": 0.5977
+    }
   },
   {
     "id": "96034639",
@@ -117,7 +215,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "mountain"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0,
+      "green": 0,
+      "cyan": 0,
+      "blue": 0.0432,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0,
+      "black": 0.0019,
+      "white": 0.0618,
+      "grey": 0.8932
+    }
   },
   {
     "id": "173484907",
@@ -132,7 +244,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "mountain"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0.0072,
+      "yellow": 0.2738,
+      "green": 0.0544,
+      "cyan": 0,
+      "blue": 0.3955,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0117,
+      "black": 0,
+      "white": 0.0322,
+      "grey": 0.2253
+    }
   },
   {
     "id": "190803153",
@@ -147,7 +273,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "mountain"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0.0983,
+      "yellow": 0.0879,
+      "green": 0.055,
+      "cyan": 0,
+      "blue": 0.2757,
+      "purple": 0.0234,
+      "pink": 0.001,
+      "brown": 0.1553,
+      "black": 0.0039,
+      "white": 0.0837,
+      "grey": 0.2158
+    }
   },
   {
     "id": "65502127",
@@ -162,7 +302,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "mountain"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0.0128,
+      "yellow": 0.2045,
+      "green": 0.0199,
+      "cyan": 0.0028,
+      "blue": 0.103,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.2514,
+      "black": 0.0007,
+      "white": 0.2692,
+      "grey": 0.1357
+    }
   },
   {
     "id": "175371277",
@@ -177,7 +331,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "mountain"
-    ]
+    ],
+    "colours": {
+      "red": 0.0003,
+      "orange": 0.0003,
+      "yellow": 0.097,
+      "green": 0.1914,
+      "cyan": 0.001,
+      "blue": 0.5677,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0036,
+      "black": 0,
+      "white": 0,
+      "grey": 0.1387
+    }
   },
   {
     "id": "35906396",
@@ -192,7 +360,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "mountain"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0.0018,
+      "yellow": 0.0036,
+      "green": 0.0193,
+      "cyan": 0.6323,
+      "blue": 0.2507,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0124,
+      "black": 0,
+      "white": 0.0113,
+      "grey": 0.0687
+    }
   },
   {
     "id": "193804034",
@@ -207,7 +389,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "mountain"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0.0007,
+      "yellow": 0.2646,
+      "green": 0.0921,
+      "cyan": 0,
+      "blue": 0.3617,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0075,
+      "black": 0.014,
+      "white": 0,
+      "grey": 0.2594
+    }
   },
   {
     "id": "22883960",
@@ -222,7 +418,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.0094,
+      "orange": 0.0768,
+      "yellow": 0.221,
+      "green": 0.6387,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0,
+      "pink": 0.0003,
+      "brown": 0.0107,
+      "black": 0.0283,
+      "white": 0,
+      "grey": 0.0146
+    }
   },
   {
     "id": "80152354",
@@ -237,7 +447,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.0009,
+      "orange": 0,
+      "yellow": 0.0084,
+      "green": 0.1481,
+      "cyan": 0,
+      "blue": 0.0075,
+      "purple": 0.0988,
+      "pink": 0.0006,
+      "brown": 0.0044,
+      "black": 0.6438,
+      "white": 0.0119,
+      "grey": 0.0756
+    }
   },
   {
     "id": "22032541",
@@ -252,7 +476,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.0073,
+      "orange": 0.0271,
+      "yellow": 0.1253,
+      "green": 0.7222,
+      "cyan": 0,
+      "blue": 0.0003,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0135,
+      "black": 0.009,
+      "white": 0.0094,
+      "grey": 0.0858
+    }
   },
   {
     "id": "107696548",
@@ -267,7 +505,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.013,
+      "orange": 0.0244,
+      "yellow": 0.084,
+      "green": 0.4954,
+      "cyan": 0.0124,
+      "blue": 0.0954,
+      "purple": 0.0013,
+      "pink": 0.0055,
+      "brown": 0.0342,
+      "black": 0.0417,
+      "white": 0.0016,
+      "grey": 0.1911
+    }
   },
   {
     "id": "107696549",
@@ -282,7 +534,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.0039,
+      "orange": 0.0241,
+      "yellow": 0.0651,
+      "green": 0.5078,
+      "cyan": 0.0055,
+      "blue": 0.0169,
+      "purple": 0,
+      "pink": 0.0059,
+      "brown": 0.0264,
+      "black": 0.0641,
+      "white": 0.0007,
+      "grey": 0.2796
+    }
   },
   {
     "id": "158522303",
@@ -297,7 +563,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.0833,
+      "orange": 0.0085,
+      "yellow": 0.1559,
+      "green": 0.0299,
+      "cyan": 0.0003,
+      "blue": 0.0003,
+      "purple": 0,
+      "pink": 0.0156,
+      "brown": 0.179,
+      "black": 0.3639,
+      "white": 0,
+      "grey": 0.1631
+    }
   },
   {
     "id": "135760524",
@@ -312,7 +592,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.0303,
+      "orange": 0.0433,
+      "yellow": 0.097,
+      "green": 0.21,
+      "cyan": 0,
+      "blue": 0.4059,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.139,
+      "black": 0.0267,
+      "white": 0.0358,
+      "grey": 0.012
+    }
   },
   {
     "id": "164997762",
@@ -327,7 +621,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.1471,
+      "orange": 0.0173,
+      "yellow": 0.0026,
+      "green": 0.012,
+      "cyan": 0.0365,
+      "blue": 0.1045,
+      "purple": 0.1693,
+      "pink": 0.027,
+      "brown": 0.2327,
+      "black": 0.0225,
+      "white": 0.001,
+      "grey": 0.2275
+    }
   },
   {
     "id": "114401797",
@@ -342,7 +650,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.0215,
+      "orange": 0.0618,
+      "yellow": 0.4603,
+      "green": 0.1061,
+      "cyan": 0,
+      "blue": 0.0107,
+      "purple": 0.001,
+      "pink": 0.0003,
+      "brown": 0.2591,
+      "black": 0.0003,
+      "white": 0.0111,
+      "grey": 0.0677
+    }
   },
   {
     "id": "164997764",
@@ -357,7 +679,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.0137,
+      "orange": 0.012,
+      "yellow": 0.0156,
+      "green": 0,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.4967,
+      "black": 0.0016,
+      "white": 0.0049,
+      "grey": 0.4554
+    }
   },
   {
     "id": "148091389",
@@ -372,7 +708,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.0009,
+      "orange": 0.1107,
+      "yellow": 0.174,
+      "green": 0.2166,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0807,
+      "black": 0.0078,
+      "white": 0.0812,
+      "grey": 0.3281
+    }
   },
   {
     "id": "88978323",
@@ -387,7 +737,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "flowers"
-    ]
+    ],
+    "colours": {
+      "red": 0.2441,
+      "orange": 0.012,
+      "yellow": 0.0443,
+      "green": 0.0023,
+      "cyan": 0,
+      "blue": 0.2611,
+      "purple": 0.0107,
+      "pink": 0.0719,
+      "brown": 0.1012,
+      "black": 0.0016,
+      "white": 0.0033,
+      "grey": 0.2474
+    }
   },
   {
     "id": "163264517",
@@ -402,7 +766,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0,
+      "green": 0,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0,
+      "black": 0.0104,
+      "white": 0.0538,
+      "grey": 0.9358
+    }
   },
   {
     "id": "146834084",
@@ -417,7 +795,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0.0355,
+      "orange": 0.1022,
+      "yellow": 0,
+      "green": 0,
+      "cyan": 0.0345,
+      "blue": 0.3975,
+      "purple": 0.001,
+      "pink": 0.0088,
+      "brown": 0.026,
+      "black": 0.014,
+      "white": 0.0928,
+      "grey": 0.2878
+    }
   },
   {
     "id": "154209978",
@@ -432,7 +824,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0.0003,
+      "orange": 0.0194,
+      "yellow": 0.0251,
+      "green": 0.001,
+      "cyan": 0.002,
+      "blue": 0.5435,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0228,
+      "black": 0.0082,
+      "white": 0.0204,
+      "grey": 0.3573
+    }
   },
   {
     "id": "46280980",
@@ -447,7 +853,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0.0182,
+      "orange": 0.322,
+      "yellow": 0.0145,
+      "green": 0.0038,
+      "cyan": 0,
+      "blue": 0.1059,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.2306,
+      "black": 0.0159,
+      "white": 0.002,
+      "grey": 0.287
+    }
   },
   {
     "id": "93316876",
@@ -462,7 +882,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0.0527,
+      "orange": 0.0007,
+      "yellow": 0.0029,
+      "green": 0,
+      "cyan": 0,
+      "blue": 0.5087,
+      "purple": 0.0051,
+      "pink": 0.0113,
+      "brown": 0.0363,
+      "black": 0.0945,
+      "white": 0,
+      "grey": 0.2878
+    }
   },
   {
     "id": "143601070",
@@ -477,7 +911,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0.0102,
+      "orange": 0.0236,
+      "yellow": 0.0414,
+      "green": 0.2304,
+      "cyan": 0,
+      "blue": 0.008,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.2664,
+      "black": 0.0858,
+      "white": 0.0385,
+      "grey": 0.2958
+    }
   },
   {
     "id": "149573507",
@@ -492,7 +940,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0,
+      "green": 0,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0,
+      "black": 0,
+      "white": 0.1453,
+      "grey": 0.8547
+    }
   },
   {
     "id": "156843559",
@@ -507,7 +969,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0.001,
+      "orange": 0.0093,
+      "yellow": 0.0382,
+      "green": 0.0944,
+      "cyan": 0.0007,
+      "blue": 0.004,
+      "purple": 0,
+      "pink": 0.0013,
+      "brown": 0.0861,
+      "black": 0.0057,
+      "white": 0.0037,
+      "grey": 0.7557
+    }
   },
   {
     "id": "156858437",
@@ -522,7 +998,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0.0662,
+      "orange": 0.1627,
+      "yellow": 0.0082,
+      "green": 0.0071,
+      "cyan": 0.0119,
+      "blue": 0.0666,
+      "purple": 0,
+      "pink": 0.0024,
+      "brown": 0.4154,
+      "black": 0.0245,
+      "white": 0.0007,
+      "grey": 0.2344
+    }
   },
   {
     "id": "156855667",
@@ -537,7 +1027,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0.056,
+      "green": 0.0941,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.4492,
+      "black": 0.0003,
+      "white": 0.0107,
+      "grey": 0.3896
+    }
   },
   {
     "id": "175714285",
@@ -552,7 +1056,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0.1501,
+      "orange": 0.0107,
+      "yellow": 0.0299,
+      "green": 0.0133,
+      "cyan": 0.0029,
+      "blue": 0.1455,
+      "purple": 0.002,
+      "pink": 0.0143,
+      "brown": 0.1403,
+      "black": 0.0062,
+      "white": 0.2591,
+      "grey": 0.2256
+    }
   },
   {
     "id": "154968610",
@@ -567,7 +1085,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "architecture"
-    ]
+    ],
+    "colours": {
+      "red": 0.0007,
+      "orange": 0.0789,
+      "yellow": 0.052,
+      "green": 0.004,
+      "cyan": 0.0004,
+      "blue": 0.0011,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.4902,
+      "black": 0.3601,
+      "white": 0,
+      "grey": 0.0127
+    }
   },
   {
     "id": "95646357",
@@ -582,7 +1114,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "forest"
-    ]
+    ],
+    "colours": {
+      "red": 0.0005,
+      "orange": 0,
+      "yellow": 0.3023,
+      "green": 0.0862,
+      "cyan": 0,
+      "blue": 0.3268,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.1401,
+      "black": 0.0003,
+      "white": 0.0526,
+      "grey": 0.0911
+    }
   },
   {
     "id": "141119334",
@@ -597,7 +1143,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "forest"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0.0137,
+      "green": 0.0583,
+      "cyan": 0.0127,
+      "blue": 0.123,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.013,
+      "black": 0.0094,
+      "white": 0.0534,
+      "grey": 0.7165
+    }
   },
   {
     "id": "141120058",
@@ -612,7 +1172,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "forest"
-    ]
+    ],
+    "colours": {
+      "red": 0.0003,
+      "orange": 0,
+      "yellow": 0.0293,
+      "green": 0.1953,
+      "cyan": 0.015,
+      "blue": 0.0566,
+      "purple": 0.0003,
+      "pink": 0.0007,
+      "brown": 0.043,
+      "black": 0.0514,
+      "white": 0.137,
+      "grey": 0.471
+    }
   },
   {
     "id": "141120210",
@@ -627,7 +1201,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "forest"
-    ]
+    ],
+    "colours": {
+      "red": 0.0003,
+      "orange": 0.0169,
+      "yellow": 0.3525,
+      "green": 0.3206,
+      "cyan": 0.0049,
+      "blue": 0.0475,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.1318,
+      "black": 0.0059,
+      "white": 0.0094,
+      "grey": 0.11
+    }
   },
   {
     "id": "60336752",
@@ -642,7 +1230,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "forest"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0.0029,
+      "green": 0.9575,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0004,
+      "black": 0.0294,
+      "white": 0,
+      "grey": 0.0098
+    }
   },
   {
     "id": "166038484",
@@ -657,7 +1259,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "forest"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0.0037,
+      "green": 0.6068,
+      "cyan": 0.0086,
+      "blue": 0.3806,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0004,
+      "black": 0,
+      "white": 0,
+      "grey": 0
+    }
   },
   {
     "id": "129542032",
@@ -672,7 +1288,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "forest"
-    ]
+    ],
+    "colours": {
+      "red": 0.085,
+      "orange": 0.0176,
+      "yellow": 0.0635,
+      "green": 0.2217,
+      "cyan": 0.0249,
+      "blue": 0.0703,
+      "purple": 0.0029,
+      "pink": 0.0684,
+      "brown": 0.0337,
+      "black": 0.0024,
+      "white": 0.0015,
+      "grey": 0.4082
+    }
   },
   {
     "id": "59873545",
@@ -687,7 +1317,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "forest"
-    ]
+    ],
+    "colours": {
+      "red": 0.0023,
+      "orange": 0.0133,
+      "yellow": 0.196,
+      "green": 0.0687,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0,
+      "pink": 0.0003,
+      "brown": 0.7161,
+      "black": 0.0029,
+      "white": 0,
+      "grey": 0.0003
+    }
   },
   {
     "id": "79860258",
@@ -702,7 +1346,21 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "birds"
-    ]
+    ],
+    "colours": {
+      "red": 0.006,
+      "orange": 0.1741,
+      "yellow": 0.3943,
+      "green": 0,
+      "cyan": 0,
+      "blue": 0.0219,
+      "purple": 0,
+      "pink": 0.0004,
+      "brown": 0.0264,
+      "black": 0,
+      "white": 0.0033,
+      "grey": 0.3735
+    }
   },
   {
     "id": "146623794",
@@ -717,6 +1375,20 @@
     "verifiedAt": "2026-10-01",
     "tags": [
       "birds"
-    ]
+    ],
+    "colours": {
+      "red": 0,
+      "orange": 0.0011,
+      "yellow": 0.0718,
+      "green": 0.0417,
+      "cyan": 0,
+      "blue": 0,
+      "purple": 0,
+      "pink": 0,
+      "brown": 0.0093,
+      "black": 0,
+      "white": 0.3791,
+      "grey": 0.497
+    }
   }
 ]

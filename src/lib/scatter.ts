@@ -12,7 +12,7 @@ function randomSource(seed: number) {
   };
 }
 
-export function createScatter(photos: PhotoShape[], width: number, height: number, seed: number): Placement[] {
+export function createScatter(photos: PhotoShape[], width: number, height: number, seed: number, options?: { baseWidths: Record<string, number> }): Placement[] {
   if (!Number.isFinite(width) || !Number.isFinite(height) || width <= 0 || height <= 0) return [];
   const random = randomSource(seed);
   const unique = [...new Map(photos.filter(p => p.width > 0 && p.height > 0).map(p => [p.id, p])).values()];
@@ -31,7 +31,9 @@ export function createScatter(photos: PhotoShape[], width: number, height: numbe
     const rowStart = Math.ceil(row * selected.length / rows);
     const rowCount = Math.ceil((row + 1) * selected.length / rows) - rowStart;
     const cellWidth = width / rowCount;
-    const photoWidth = Math.min(mobile ? 200 : 310, Math.max(mobile ? 145 : 180, cellWidth * (1.55 + random() * 0.3)));
+    const baseWidth = options?.baseWidths[photo.id] ?? (mobile ? 165 : 240);
+    const maxWidth = options ? Math.min(baseWidth * 2, width * 0.9, height * 0.8 * photo.width / photo.height, photo.width) : (mobile ? 200 : 310);
+    const photoWidth = Math.min(maxWidth, Math.max(mobile ? 145 : 180, cellWidth * (1.55 + random() * 0.3)));
     const photoHeight = photoWidth * photo.height / photo.width;
     return {
       id: photo.id, width: photoWidth, height: photoHeight,

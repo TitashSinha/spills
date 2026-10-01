@@ -55,3 +55,5 @@ C1 publication verified: main and c1 pointed to a75d500d4d7e5f27de47edd61ba56585
 D19 (2026-10-01): Titash requested slightly faded images so the search bar pops out. Apply 86% opacity to image content; preserve the paper borders, shadows, and opaque search field.
 
 D20 (2026-10-01): Titash replaced the search placeholder with 'What do you have in mind?'.
+
+D21 (2026-10-01): Bring pixel-colour processing of the small fixture forward into C2 to make colour queries functional now. Use 5% coverage and HSV named-colour bands; semantic intent remains C5. Search uses the complete fixture, not only the initial visible sample. Layout seed depends on matched IDs, preserving unchanged result sets. C4 will reuse and expand this ingestion logic.

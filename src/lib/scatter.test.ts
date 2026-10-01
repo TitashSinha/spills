@@ -28,4 +28,13 @@ describe('scatter layout', () => {
     expect(createScatter([], 1440, 900, 1)).toEqual([]);
     expect(createScatter(photos, 0, 0, 1)).toEqual([]);
   });
+  it('enlarges sparse matches within base, source and viewport limits', () => {
+    const baseWidths = { '0': 180, '1': 180 };
+    const result = createScatter(photos.slice(0, 2), 1440, 900, 42, { baseWidths });
+    for (const p of result) {
+      expect(p.width).toBeGreaterThan(310);
+      expect(p.width).toBeLessThanOrEqual(360);
+      expect(p.height).toBeLessThanOrEqual(900 * 0.8);
+    }
+  });
 });

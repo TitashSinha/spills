@@ -16,13 +16,13 @@ Titash wants one aesthetic homepage of compiled reusable images, with a central 
 
 ## Current state
 
-C0 published to main as fb0fb364cc40c80aced670f727619354a09e45ab, verified through the GitHub plugin. C1 published to main and tagged c1 at a75d500d4d7e5f27de47edd61ba565853fa6d86f; implemented on build/c1-visual-canvas: Next.js/TypeScript, seeded responsive scatter, central input, and 48 curated source-labelled CC0 photographs. Search filtering, previews, database catalogue, and Jev are not implemented yet.
+C0 published to main as fb0fb364cc40c80aced670f727619354a09e45ab, verified through the GitHub plugin. C1 published to main and tagged c1 at a75d500d4d7e5f27de47edd61ba565853fa6d86f; implemented on build/c1-visual-canvas: Next.js/TypeScript, seeded responsive scatter, central input, and 48 curated source-labelled CC0 photographs. C2 now implements live fixture search with measured colours, prefix subjects, and animated exit/enlargement/movement/rotation. Previews, database catalogue, and Jev remain unimplemented.
 
-Verification: four layout tests pass; TypeScript check and production build pass. Chrome desktop 1910x901 loaded 48/48 photos; mobile 390x844 loaded 28/28 with no horizontal overflow. Evidence: design/c1-desktop.png and design/c1-mobile.png. Local production server runs at http://127.0.0.1:3000 (exec session 4046); availability depends on the process staying alive.
+Verification: 11 layout/search/colour tests pass; TypeScript check and production build pass. Chrome desktop 1910x901 loaded 48/48 photos; mobile 390x844 loaded 28/28 with no horizontal overflow. Evidence: design/c1-desktop.png and design/c1-mobile.png. Local production server runs at http://127.0.0.1:3000 (exec session 99505; use npm start to restart); availability depends on the process staying alive.
 
 ## Continuation
 
-Next checkpoint C2: plan and implement deterministic filtering with elimination and animated enlargement, relocation, and randomized rotations. Keep C3 previews and C5 live Jev separate. At every checkpoint verify, commit, push, tag, and confirm the remote SHA. Git transport already authenticates using existing credentials; use the GitHub plugin for repository management/readback. No GitHub CLI authentication is required.
+Next checkpoint C3: implement the 750 ms hover preview plus click/tap/keyboard pinning, source details, Escape/backdrop close, timer cancellation, and focus management. Keep database catalogue and C5 live Jev separate. At every checkpoint verify, commit, push, tag, and confirm the remote SHA. Git transport already authenticates using existing credentials; use the GitHub plugin for repository management/readback. No GitHub CLI authentication is required.
 
 ## Website name
 
@@ -53,3 +53,7 @@ Revised design/wireframes.svg filtering and results panels on desktop and mobile
 2026-10-01 visual refinement: photo image opacity reduced to 0.86 to emphasise the central search bar.
 
 2026-10-01: Search placeholder is now 'What do you have in mind?'.
+
+## C2 verification / 2026-10-01
+
+Live browser: blue returns 27; blue ocean returns 6; empty query zzzz leaves zero photos. Clear restores all 48 desktop photos with their original transforms and input focus. Case/whitespace equivalent query does not change layout. Mobile blue shows 27 with no horizontal overflow. Reduced-motion mode returns seven ocean matches and remains usable; emulation reset afterwards. No browser console errors. C2 colour processing uses Sharp and native Node 24 TypeScript imports. No async search or Jev calls exist yet.
