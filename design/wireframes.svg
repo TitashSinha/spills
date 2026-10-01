@@ -1,0 +1,1460 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2050" viewBox="0 0 1600 2050">
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-opacity=".16" />
+    </filter>
+  </defs>
+  <rect width="1600" height="2050" fill="#faf9f6" />
+  <style>text{font-family:Arial,sans-serif;fill:#343434}.title{font-size:22px;font-weight:bold}.note{font-size:15px;fill:#666}</style>
+  <text x="50" y="48" font-size="30" font-weight="bold">Spills / state wireframes</text>
+  <text x="50" y="77" class="note">One screen, evolving states. Greyscale placeholders represent photos; labels outside screens are review notes.</text>
+  <text x="50" y="120" class="title">01 Home</text>
+  <text x="50" y="145" class="note">Random scatter; one centred search field.</text>
+  <defs>
+    <clipPath id="clip0False">
+      <rect x="50" y="165" width="1040" height="285" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="50" y="165" width="1040" height="285" rx="9" fill="#eeeae3" stroke="#c7c4be" />
+  <g clip-path="url(#clip0False)">
+    <g opacity="1" transform="translate(20 155) rotate(-23 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(141 166) rotate(-4 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(231 177) rotate(15 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(352 163) rotate(-13 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(442 174) rotate(6 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(563 160) rotate(-22 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(653 171) rotate(-3 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(774 157) rotate(16 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(864 168) rotate(-12 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(985 179) rotate(7 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(35 220) rotate(-21 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(125 231) rotate(-2 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(246 217) rotate(17 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(336 228) rotate(-11 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(457 214) rotate(8 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(547 225) rotate(-20 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(668 211) rotate(-1 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(758 222) rotate(18 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(879 233) rotate(-10 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(969 219) rotate(9 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(50 285) rotate(-19 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(140 271) rotate(0 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(230 282) rotate(19 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(351 268) rotate(-9 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(441 279) rotate(10 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(562 265) rotate(-18 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(652 276) rotate(1 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(773 287) rotate(20 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(863 273) rotate(-8 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(984 284) rotate(11 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(34 325) rotate(-17 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(124 336) rotate(2 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(245 322) rotate(21 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(335 333) rotate(-7 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(456 344) rotate(12 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(546 330) rotate(-16 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(667 341) rotate(3 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(757 327) rotate(22 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(878 338) rotate(-6 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(968 324) rotate(13 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(49 390) rotate(-15 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(139 376) rotate(4 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(229 387) rotate(23 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(350 398) rotate(-5 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(440 384) rotate(14 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(561 395) rotate(-14 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(651 381) rotate(5 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(772 392) rotate(-23 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <rect x="415" y="287.5" width="310" height="40" rx="13" fill="#fffdf9" filter="url(#shadow)" />
+    <circle cx="432" cy="305.5" r="5" fill="none" stroke="#555" />
+    <path d="M 436 309.5 l 5 5" stroke="#555" />
+    <text x="449" y="312.5" font-size="12">Search anything</text>
+  </g>
+  <text x="50" y="472" class="note">Desktop / hover preview</text>
+  <defs>
+    <clipPath id="clip0True">
+      <rect x="1200" y="165" width="190" height="285" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="1200" y="165" width="190" height="285" rx="9" fill="#eeeae3" stroke="#c7c4be" />
+  <g clip-path="url(#clip0True)">
+    <g opacity="1" transform="translate(1170 155) rotate(-23 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1250.33333333333 166) rotate(-4 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1299.66666666667 177) rotate(15 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1190 218) rotate(-13 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1239.33333333333 229) rotate(6 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1319.66666666667 215) rotate(-22 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1179 281) rotate(-3 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1259.33333333333 267) rotate(16 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1308.66666666667 278) rotate(-12 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1199 344) rotate(7 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1248.33333333333 330) rotate(-21 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1297.66666666667 341) rotate(-2 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1188 382) rotate(17 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1237.33333333333 393) rotate(-11 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1317.66666666667 379) rotate(8 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1177 445) rotate(-20 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1257.33333333333 431) rotate(-1 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1306.66666666667 442) rotate(18 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <rect x="1211" y="287.5" width="168" height="40" rx="13" fill="#fffdf9" filter="url(#shadow)" />
+    <circle cx="1228" cy="305.5" r="5" fill="none" stroke="#555" />
+    <path d="M 1232 309.5 l 5 5" stroke="#555" />
+    <text x="1245" y="312.5" font-size="12">Search anything</text>
+  </g>
+  <text x="1200" y="472" class="note">Mobile / tap preview</text>
+  <text x="50" y="500" class="title">02 Filtering / B</text>
+  <text x="50" y="525" class="note">Non-matches exit; survivors enlarge, move, and rotate.</text>
+  <defs>
+    <clipPath id="clip1False">
+      <rect x="50" y="545" width="1040" height="285" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="50" y="545" width="1040" height="285" rx="9" fill="#eeeae3" stroke="#c7c4be" />
+  <g clip-path="url(#clip1False)">
+    <g opacity="1" transform="translate(30 530) rotate(-13 80 50) scale(1.85)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(141 546) rotate(-4 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(231 557) rotate(15 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(352 543) rotate(-13 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(212 543) rotate(10 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(563 540) rotate(-22 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(653 551) rotate(-3 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(774 537) rotate(16 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(394 535) rotate(-16 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(985 559) rotate(7 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(35 600) rotate(-21 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(125 611) rotate(-2 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(559 548) rotate(7 80 50) scale(1.85)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(336 608) rotate(-11 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(457 594) rotate(8 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(547 605) rotate(-20 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(741 540) rotate(-19 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(758 602) rotate(18 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(879 613) rotate(-10 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(969 599) rotate(9 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(906 532) rotate(4 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(140 651) rotate(0 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(230 662) rotate(19 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(351 648) rotate(-9 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(38 690) rotate(-22 80 50) scale(1.85)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(562 645) rotate(-18 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(652 656) rotate(1 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(773 667) rotate(20 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(220 682) rotate(1 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(984 664) rotate(11 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(34 705) rotate(-17 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(124 716) rotate(2 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(385 695) rotate(24 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(335 713) rotate(-7 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(456 724) rotate(12 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(546 710) rotate(-16 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(567 687) rotate(-2 80 50) scale(1.85)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(757 707) rotate(22 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(878 718) rotate(-6 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(968 704) rotate(13 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(732 679) rotate(21 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(139 756) rotate(4 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(229 767) rotate(23 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(350 778) rotate(-5 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(914 692) rotate(-5 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(561 775) rotate(-14 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(651 761) rotate(5 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(772 772) rotate(-23 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <rect x="415" y="667.5" width="310" height="40" rx="13" fill="#fffdf9" filter="url(#shadow)" />
+    <circle cx="432" cy="685.5" r="5" fill="none" stroke="#555" />
+    <path d="M 436 689.5 l 5 5" stroke="#555" />
+    <text x="449" y="692.5" font-size="12">B</text>
+  </g>
+  <text x="50" y="852" class="note">Desktop / hover preview</text>
+  <defs>
+    <clipPath id="clip1True">
+      <rect x="1200" y="545" width="190" height="285" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="1200" y="545" width="190" height="285" rx="9" fill="#eeeae3" stroke="#c7c4be" />
+  <g clip-path="url(#clip1True)">
+    <g opacity="1" transform="translate(1180 530) rotate(-13 80 50) scale(1.65)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1250.33333333333 546) rotate(-4 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1299.66666666667 557) rotate(15 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1190 598) rotate(-13 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1282 543) rotate(10 80 50) scale(1.65)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1319.66666666667 595) rotate(-22 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1179 661) rotate(-3 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1259.33333333333 647) rotate(16 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1194 625) rotate(-16 80 50) scale(1.65)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1199 724) rotate(7 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1248.33333333333 710) rotate(-21 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1297.66666666667 721) rotate(-2 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1279 638) rotate(7 80 50) scale(1.65)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1237.33333333333 773) rotate(-11 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1317.66666666667 759) rotate(8 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1177 825) rotate(-20 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1191 720) rotate(-19 80 50) scale(1.65)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity=".16" transform="translate(1306.66666666667 822) rotate(18 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <rect x="1211" y="667.5" width="168" height="40" rx="13" fill="#fffdf9" filter="url(#shadow)" />
+    <circle cx="1228" cy="685.5" r="5" fill="none" stroke="#555" />
+    <path d="M 1232 689.5 l 5 5" stroke="#555" />
+    <text x="1245" y="692.5" font-size="12">B</text>
+  </g>
+  <text x="1200" y="852" class="note">Mobile / tap preview</text>
+  <text x="50" y="880" class="title">03 Results / blue</text>
+  <text x="50" y="905" class="note">Larger matching photos refill the canvas in a new scatter.</text>
+  <defs>
+    <clipPath id="clip2False">
+      <rect x="50" y="925" width="1040" height="285" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="50" y="925" width="1040" height="285" rx="9" fill="#eeeae3" stroke="#c7c4be" />
+  <g clip-path="url(#clip2False)">
+    <g opacity="1" transform="translate(30 910) rotate(-13 80 50) scale(1.85)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(212 923) rotate(10 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(394 915) rotate(-16 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(559 928) rotate(7 80 50) scale(1.85)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(741 920) rotate(-19 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(906 912) rotate(4 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(38 1070) rotate(-22 80 50) scale(1.85)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(220 1062) rotate(1 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(385 1075) rotate(24 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(567 1067) rotate(-2 80 50) scale(1.85)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(732 1059) rotate(21 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(914 1072) rotate(-5 80 50) scale(1.85)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <rect x="415" y="1047.5" width="310" height="40" rx="13" fill="#fffdf9" filter="url(#shadow)" />
+    <circle cx="432" cy="1065.5" r="5" fill="none" stroke="#555" />
+    <path d="M 436 1069.5 l 5 5" stroke="#555" />
+    <text x="449" y="1072.5" font-size="12">blue</text>
+  </g>
+  <text x="50" y="1232" class="note">Desktop / hover preview</text>
+  <defs>
+    <clipPath id="clip2True">
+      <rect x="1200" y="925" width="190" height="285" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="1200" y="925" width="190" height="285" rx="9" fill="#eeeae3" stroke="#c7c4be" />
+  <g clip-path="url(#clip2True)">
+    <g opacity="1" transform="translate(1180 910) rotate(-13 80 50) scale(1.65)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1282 923) rotate(10 80 50) scale(1.65)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1194 1005) rotate(-16 80 50) scale(1.65)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1279 1018) rotate(7 80 50) scale(1.65)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1191 1100) rotate(-19 80 50) scale(1.65)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <rect x="1211" y="1047.5" width="168" height="40" rx="13" fill="#fffdf9" filter="url(#shadow)" />
+    <circle cx="1228" cy="1065.5" r="5" fill="none" stroke="#555" />
+    <path d="M 1232 1069.5 l 5 5" stroke="#555" />
+    <text x="1245" y="1072.5" font-size="12">blue</text>
+  </g>
+  <text x="1200" y="1232" class="note">Mobile / tap preview</text>
+  <text x="50" y="1260" class="title">04 Photo preview</text>
+  <text x="50" y="1285" class="note">750 ms hover; tap/click pins. Uncropped preview.</text>
+  <defs>
+    <clipPath id="clip3False">
+      <rect x="50" y="1305" width="1040" height="285" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="50" y="1305" width="1040" height="285" rx="9" fill="#eeeae3" stroke="#c7c4be" />
+  <g clip-path="url(#clip3False)">
+    <g opacity="1" transform="translate(20 1295) rotate(-23 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(141 1306) rotate(-4 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(231 1317) rotate(15 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(352 1303) rotate(-13 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(442 1314) rotate(6 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(563 1300) rotate(-22 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(653 1311) rotate(-3 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(774 1297) rotate(16 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(864 1308) rotate(-12 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(985 1319) rotate(7 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(35 1360) rotate(-21 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(125 1371) rotate(-2 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(246 1357) rotate(17 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(336 1368) rotate(-11 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(457 1354) rotate(8 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(547 1365) rotate(-20 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(668 1351) rotate(-1 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(758 1362) rotate(18 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(879 1373) rotate(-10 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(969 1359) rotate(9 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(50 1425) rotate(-19 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(140 1411) rotate(0 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(230 1422) rotate(19 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(351 1408) rotate(-9 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(441 1419) rotate(10 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(562 1405) rotate(-18 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(652 1416) rotate(1 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(773 1427) rotate(20 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(863 1413) rotate(-8 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(984 1424) rotate(11 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(34 1465) rotate(-17 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(124 1476) rotate(2 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(245 1462) rotate(21 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(335 1473) rotate(-7 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(456 1484) rotate(12 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(546 1470) rotate(-16 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(667 1481) rotate(3 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(757 1467) rotate(22 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(878 1478) rotate(-6 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(968 1464) rotate(13 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(49 1530) rotate(-15 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(139 1516) rotate(4 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(229 1527) rotate(23 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(350 1538) rotate(-5 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(440 1524) rotate(14 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(561 1535) rotate(-14 72.5 47.5)">
+      <rect width="145" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 50.75 38 L 94.25 66.5 L 141 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(651 1521) rotate(5 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(772 1532) rotate(-23 72.5 38)">
+      <rect width="145" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="137" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 50.75 30.4 L 94.25 53.2 L 141 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="104.4" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <rect x="415" y="1427.5" width="310" height="40" rx="13" fill="#fffdf9" filter="url(#shadow)" />
+    <circle cx="432" cy="1445.5" r="5" fill="none" stroke="#555" />
+    <path d="M 436 1449.5 l 5 5" stroke="#555" />
+    <text x="449" y="1452.5" font-size="12">Search anything</text>
+    <rect x="50" y="1305" width="1040" height="285" fill="#222" opacity=".2" />
+    <rect x="330" y="1325" width="480" height="245" rx="6" fill="#fffdf9" filter="url(#shadow)" />
+    <rect x="342" y="1337" width="456" height="187" fill="#9ea5a4" />
+    <path d="M 348 1500 L 512.4 1373 L 627.6 1430 L 792 1389" fill="none" stroke="#e3e5e1" stroke-width="3" />
+    <text x="342" y="1545" font-size="10">Creator / licence</text>
+    <text x="342" y="1560" font-size="10" text-decoration="underline">Original source</text>
+    <circle cx="793" cy="1342" r="11" fill="#fff" />
+    <text x="789" y="1346" font-size="14">×</text>
+  </g>
+  <text x="50" y="1612" class="note">Desktop / hover preview</text>
+  <defs>
+    <clipPath id="clip3True">
+      <rect x="1200" y="1305" width="190" height="285" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="1200" y="1305" width="190" height="285" rx="9" fill="#eeeae3" stroke="#c7c4be" />
+  <g clip-path="url(#clip3True)">
+    <g opacity="1" transform="translate(1170 1295) rotate(-23 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1250.33333333333 1306) rotate(-4 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1299.66666666667 1317) rotate(15 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1190 1358) rotate(-13 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1239.33333333333 1369) rotate(6 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1319.66666666667 1355) rotate(-22 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1179 1421) rotate(-3 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1259.33333333333 1407) rotate(16 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1308.66666666667 1418) rotate(-12 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1199 1484) rotate(7 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1248.33333333333 1470) rotate(-21 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1297.66666666667 1481) rotate(-2 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1188 1522) rotate(17 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#999e9e" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1237.33333333333 1533) rotate(-11 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1317.66666666667 1519) rotate(8 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1177 1585) rotate(-20 38 47.5)">
+      <rect width="76" height="95" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="87" fill="#bdc0bd" />
+      <path d="M 4 79 L 26.6 38 L 49.4 66.5 L 72 28.5" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1257.33333333333 1571) rotate(-1 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#999e9e" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <g opacity="1" transform="translate(1306.66666666667 1582) rotate(18 38 38)">
+      <rect width="76" height="76" fill="#fffdf8" filter="url(#shadow)" />
+      <rect x="4" y="4" width="68" height="68" fill="#bdc0bd" />
+      <path d="M 4 60 L 26.6 30.4 L 49.4 53.2 L 72 22.8" fill="none" stroke="#e4e5e1" stroke-width="2" />
+      <circle cx="54.72" cy="20" r="6" fill="#e4e5e1" />
+    </g>
+    <rect x="1211" y="1427.5" width="168" height="40" rx="13" fill="#fffdf9" filter="url(#shadow)" />
+    <circle cx="1228" cy="1445.5" r="5" fill="none" stroke="#555" />
+    <path d="M 1232 1449.5 l 5 5" stroke="#555" />
+    <text x="1245" y="1452.5" font-size="12">Search anything</text>
+    <rect x="1200" y="1305" width="190" height="285" fill="#222" opacity=".2" />
+    <rect x="1210" y="1340" width="170" height="215" rx="6" fill="#fffdf9" filter="url(#shadow)" />
+    <rect x="1222" y="1352" width="146" height="157" fill="#9ea5a4" />
+    <path d="M 1228 1485 L 1274.6 1388 L 1315.4 1445 L 1362 1404" fill="none" stroke="#e3e5e1" stroke-width="3" />
+    <text x="1222" y="1530" font-size="10">Creator / licence</text>
+    <text x="1222" y="1545" font-size="10" text-decoration="underline">Original source</text>
+    <circle cx="1363" cy="1357" r="11" fill="#fff" />
+    <text x="1359" y="1361" font-size="14">×</text>
+  </g>
+  <text x="1200" y="1612" class="note">Mobile / tap preview</text>
+  <text x="50" y="1640" class="title">05 No matches</text>
+  <text x="50" y="1665" class="note">Search remains available; clear restores the pile.</text>
+  <defs>
+    <clipPath id="clip4False">
+      <rect x="50" y="1685" width="1040" height="285" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="50" y="1685" width="1040" height="285" rx="9" fill="#eeeae3" stroke="#c7c4be" />
+  <g clip-path="url(#clip4False)">
+    <rect x="415" y="1807.5" width="310" height="40" rx="13" fill="#fffdf9" filter="url(#shadow)" />
+    <circle cx="432" cy="1825.5" r="5" fill="none" stroke="#555" />
+    <path d="M 436 1829.5 l 5 5" stroke="#555" />
+    <text x="449" y="1832.5" font-size="12">zzzz</text>
+    <text x="570" y="1875.5" text-anchor="middle" font-size="12">No matching photos</text>
+  </g>
+  <text x="50" y="1992" class="note">Desktop / hover preview</text>
+  <defs>
+    <clipPath id="clip4True">
+      <rect x="1200" y="1685" width="190" height="285" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="1200" y="1685" width="190" height="285" rx="9" fill="#eeeae3" stroke="#c7c4be" />
+  <g clip-path="url(#clip4True)">
+    <rect x="1211" y="1807.5" width="168" height="40" rx="13" fill="#fffdf9" filter="url(#shadow)" />
+    <circle cx="1228" cy="1825.5" r="5" fill="none" stroke="#555" />
+    <path d="M 1232 1829.5 l 5 5" stroke="#555" />
+    <text x="1245" y="1832.5" font-size="12">zzzz</text>
+    <text x="1295" y="1875.5" text-anchor="middle" font-size="12">No matching photos</text>
+  </g>
+  <text x="1200" y="1992" class="note">Mobile / tap preview</text>
+  <text x="50" y="2020" class="note">Motion: exit 240 ms / entry 280 ms / rebalance 450 ms. Image and border rotate together. Reduced motion uses fades.</text>
+</svg>
