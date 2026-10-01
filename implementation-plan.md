@@ -1,10 +1,10 @@
-# Spills C0–C1 Implementation Plan
+# Spills Implementation Plan
 
-Date: 2026-10-01. Approved input: design.md, spec.md, revised wireframes.
+Date: 2026-10-01. Updated after Titash approved the expanded interactions. C0-C2 are historical completed work; unchecked tasks below describe new work.
 
 Goal: publish planning and build the responsive photographic scatter. Architecture: a Next.js page renders a client canvas from a provenance-bearing fixture manifest; a pure layout function assigns deterministic seeded position, rotation, size, and layer. Full catalogue and Jev arrive in later checkpoints.
 
-Stack: Next.js App Router, TypeScript, CSS variables/transforms; Vitest for layout invariants and browser readback for presentation. Install and lock current packages. Motion is deferred until C2 actually needs transitions.
+Stack: Next.js App Router, TypeScript, CSS variables/transforms, Motion, Sharp, Vitest, and browser readback. Motion/Sharp are installed in C2. Keep production photo providers/storage deferred; Jev remains a server-side decision adapter distinct from image features.
 
 ## C0 — Publish planning
 
@@ -26,4 +26,69 @@ Files: package.json, package-lock.json, tsconfig.json, next-env.d.ts, src/app/la
 
 ## Remaining checkpoints
 
-C2 adds real deterministic filtering plus animated enlargement, movement, and rotation. C3 adds 750 ms hover previews and accessible pinned preview. C4 expands catalogue ingestion, storage, and pixel colour analysis. C5 adds live Jev with cache/timeout/fallback. C6 validates release readiness. Each needs its own detailed task plan before implementation and its spec-defined publication gate.
+Execute in the order below. Create a focused detailed task plan before each future checkpoint; c2-motion-plan.md is ready for the first revision. Use executing-plans for inline implementation; do not start concurrent agents without user authorization. Every completed checkpoint requires relevant tests, typecheck/build, desktop/mobile browser readback, updated evidence/docs, commit/push, and remote SHA verification. Preserve published c0/c1/c2 tags.
+
+### C2 — Published baseline
+
+- [x] Deterministic prefix/colour filtering, whole-photo exit/reflow, clear restoration, fixture colour measurement. Published f904fa7bb32122f1e428d177cf271d876cad509d as c2; see c2-plan.md for actual checks.
+
+### C2-motion — Physical motion revision (next)
+
+Files: src/lib/photo-motion.ts and its tests (new); src/components/photo-canvas.tsx, src/app/globals.css (modify only as necessary); browser evidence under design/.
+
+- [ ] Implement seeded edge-exit/entry geometry and varied timing while retaining identity, caps, and result-set stability.
+- [ ] Replace fade/shrink-dominant exits with swats and introduce matches from varied edges; glide/enlarge/rotate survivors into distributed positions.
+- [ ] Redirect interrupted motion from current transforms; verify rapid typing, re-entry, clear, unchanged results, resize, and reduced motion. No new gesture controls in this checkpoint.
+- [ ] Validate browser feel against the tabletop gesture, save evidence, and publish c2-motion. See c2-motion-plan.md for task steps.
+
+### C3a — Hold, drag, Keep/Release, hidden arrangement
+
+Files: src/lib/photo-gestures.ts and tests, src/lib/canvas-state.ts and tests, src/components/photo-print.tsx, src/components/photo-preview.tsx (new); photo-canvas.tsx and globals.css (modify).
+
+- [ ] Plan and test exclusive gesture states: idle, hold candidate, upright drag, Ctrl free drag, and preview. Initial threshold 8 CSS px; stationary hold 750 ms; cover early release, pointer cancel/loss, blur, query change, unmount, and mobile native-gesture conflicts.
+- [ ] Extract interactive photo rendering and implement pointer capture, upright ratio-preserving viewing size, canvas placement, and contextual Keep/Release.
+- [ ] Separate kept placements from ordinary reflow. Verify query/clear survival, fixed dimensions, repositioning, viewport fitting, and layers: ordinary < kept < search < overlay.
+- [ ] Implement closable keyboard/hold preview with provenance and focus restoration. Do not preserve old hover-transfer or click-to-pin behaviour.
+- [ ] Implement undisclosed Ctrl + primary-button drag preserving ordinary size/rotation, raising above ordinary peers, and bypassing preview/Keep/search submission. Confirm no UI advertises it.
+- [ ] Provide keyboard access to visible actions and repositioning. Keep state is session-local until durability is separately decided. Publish c3a after gesture and browser gates.
+
+### C3b — Reserve, Spill Again, Undo
+
+Files: src/data/photos.json and reserve manifest, scripts/prepare-fixtures.ps1, scripts/measure-colours.mjs, src/lib/photo-batches.ts and tests, canvas-state.ts and tests; photo-canvas.tsx, globals.css, local public/photos assets.
+
+- [ ] Prepare a distinct verified ocean/nature reserve and measured colours. Retain provenance and deduplicate against the initial collection. Assert reserve IDs cannot enter initial/direct search before Spill Again admission.
+- [ ] Add Spill Again beside search. Select query-related alternatives excluding kept IDs, respect count limits, avoid recent IDs when possible, and handle exhausted alternatives without duplicating photos.
+- [ ] Preload before swapping, keep the current canvas on failure, and reject stale batch revisions. Record an unfiltered composition over the admitted pool with the new spill seed, separately from the current query layout, as the clear baseline.
+- [ ] Add initial bounded 20-snapshot Undo history for completed drags, Keep, Release, and Spill Again; store placements, batches/baseline, admission, and recent state. Undo restores without reroll/refetch; query/preview events do not enter history. Retain the current query and reapply it to the restored eligible pool if it changed since the action.
+- [ ] Verify repeated spills, sparse/empty results, all-kept/crowded canvases, undo chains, failed loads, and mobile controls. Keep exact copy Keep, Release, Undo, Spill Again. Publish c3b.
+
+### C4 — Retrieval boundary and image-query interaction
+
+Files: src/lib/photo-provider.ts, src/lib/photo-provider.test.ts, src/components/search-controls.tsx (new); search.ts, photo-batches.ts, photo-canvas.tsx, spec.md (modify). Any server adapter receives its own focused plan before implementation.
+
+- [ ] Define provider-neutral ready photo records and text/image query types over verified fixtures. Preserve pool admission, provenance, deduplication, pixel colours, capped batches, cancellation, and stale-response rules.
+- [ ] Implement normal drag/drop onto search with visible drop-target feedback, image-ID query, removable thumbnail, clear/text-mode switches, and kept-source preservation. Ctrl drag cannot submit search.
+- [ ] Make Spill Again preserve either query mode. Validate search-drop versus ordinary drop, interrupted gestures, source disappearance, empty/failure states, and keyboard equivalents.
+- [ ] An initial metadata/colour-based image-query prototype must be documented as such; visual similarity is not complete until C5's feature evaluation. Do not choose a stock provider or require production database/storage to finish local interactions. Publish c4.
+
+### C5 — Jev and evaluated image features
+
+Files to define in the focused plan: server-only Jev adapter/cache, API route, image-feature adapter and relevance fixtures/tests, optional feature preparation script. Keep image vision separate from the typed Jev decision boundary.
+
+- [ ] Verify the official SDK/model, obtain live configuration through the authorized setup flow, and implement candidate-limited interpretation/reranking, 250 ms debounce, cache, two-second timeout, confidence gate, and deterministic fallback.
+- [ ] Plan/select an image-feature mechanism against labelled subject/colour/style ocean/nature examples. Compare with metadata-only matching; document actual relevance and limitations. Do not call image-query UI or mocks proof of visual similarity.
+- [ ] Integrate features into related-photo retrieval and image-query Spill Again, preserving kept state and cancellation. No model training or arbitrary uploads.
+- [ ] Verify a real Jev call and failure paths; record usage/latency. Validate image relevance independently. Publish c5 only with live integration evidence and honest feature scope.
+
+### Before C6 — Product/deployment decisions
+
+- [ ] Discuss and approve navbar contents/placement, then write its focused design/task plan and implement without adding a separate results screen.
+- [ ] Decide persistence contract: session, refresh on same device, or cross-device/account. Implement the selected requirement and recovery/resize checks; do not silently add accounts.
+- [ ] Revisit button naming only if requested; current approved copy stays unchanged.
+- [ ] If deploying, review source/provider API eligibility/licensing, attribution, quotas, caching, fallback, storage, and hosting; select approved providers. API-fed provider URLs are an option, not an implemented or approved integration.
+
+### C6 — Release verification
+
+- [ ] Run build and relevant tests plus desktop/mobile/keyboard/reduced-motion readback across physical filtering, hold/drag, kept layering, Spill Again/Undo, hidden free arrangement, text/image search, navbar, and chosen persistence.
+- [ ] Verify source provenance, real Jev availability/fallback, image-feature claims, stale responses, loading failures, resize, mobile keyboard, and bounded DOM/history.
+- [ ] Reconcile README/design/spec/decisions/memory with actual implementation and resolve applicable release decisions. Publish/tag c6 only after these gates pass; deployment remains a separate concrete authorized action.

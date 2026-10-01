@@ -6,7 +6,7 @@ This is repository-local working memory, not the user's global Codex memory.
 
 ## User intent
 
-Titash wants one aesthetic homepage of compiled reusable images, with a central search field. Typing progressively eliminates irrelevant photographs. The approved direction resembles photographs thrown on a floor: rotated, overlapping, and physically layered. A continuous 700-800 ms hover previews a photo; chosen default is 750 ms.
+Titash wants one aesthetic homepage of reusable images, with a central search field. The approved direction resembles photographs thrown on a floor: rotated, overlapping, and physically layered. Updated interaction: stationary 750 ms primary-button/touch hold previews; movement instead drags. Hover no longer opens a preview. See the approved expanded scope below; it is not implemented yet.
 
 ## Approved references and correction
 
@@ -22,7 +22,7 @@ Verification: 11 layout/search/colour tests pass; TypeScript check and productio
 
 ## Continuation
 
-Next checkpoint C3: implement the 750 ms hover preview plus click/tap/keyboard pinning, source details, Escape/backdrop close, timer cancellation, and focus management. Keep database catalogue and C5 live Jev separate. At every checkpoint verify, commit, push, tag, and confirm the remote SHA. Git transport already authenticates using existing credentials; use the GitHub plugin for repository management/readback. No GitHub CLI authentication is required.
+Next checkpoint is C2-motion, not the old hover-preview C3: implement swat exits, varied-edge gathering entrances, and natural survivor reflow according to c2-motion-plan.md. Then execute C3a hold/drag/Keep/Release/hidden arrangement, C3b reserve/Spill Again/Undo, C4 retrieval/image-query UI, and C5 live Jev plus separate image-feature relevance. Navbar and applicable persistence/deployment decisions must be resolved before C6. At every checkpoint verify, commit, push, tag, and confirm the remote SHA; preserve existing c2. Git transport already authenticates using existing credentials; use the GitHub plugin for repository management/readback. No GitHub CLI authentication is required.
 
 ## Website name
 
@@ -58,4 +58,20 @@ Revised design/wireframes.svg filtering and results panels on desktop and mobile
 
 Live browser: blue returns 27; blue ocean returns 6; empty query zzzz leaves zero photos. Clear restores all 48 desktop photos with their original transforms and input focus. Case/whitespace equivalent query does not change layout. Mobile blue shows 27 with no horizontal overflow. Reduced-motion mode returns seven ocean matches and remains usable; emulation reset afterwards. No browser console errors. C2 colour processing uses Sharp and native Node 24 TypeScript imports. No async search or Jev calls exist yet.
 
-C2 published: commit f904fa7bb32122f1e428d177cf271d876cad509d on main, tagged c2. Remote main/tag hashes match; GitHub plugin readback verified. Next checkpoint: C3 photo preview interactions.
+C2 published: commit f904fa7bb32122f1e428d177cf271d876cad509d on main, tagged c2. Remote main/tag hashes match; GitHub plugin readback verified. The planned next checkpoint was C3 previews; the approved expanded scope below now requires C2-motion first.
+
+## Approved expanded scope / 2026-10-01
+
+Titash requested MD updates after approving the discussed list and Ctrl-drag addition. App source remains at the published C2 behaviour; none of these new interactions has been implemented or tested yet.
+
+1. Swat non-matches out of frame; gather arrivals from varied edges; let survivors glide/enlarge/rotate with unsynchronized timing. Rapid typing redirects current motion.
+2. Stationary 750 ms mouse/touch hold previews; movement cancels it and drags. Keyboard preview, focus, Escape/backdrop, and cancellation remain required.
+3. Normal drag makes photos upright at a consistent viewing size preserving source aspect ratio. Keep fixes placement/dimensions and remains draggable. Keep survives search and reshuffle above ordinary photos; search stays above both. Release restores ordinary behaviour.
+4. Copy stays Keep, Release, Undo; only reshuffle is Spill Again. Replace ordinary images with query-related alternatives, leaving kept photos alone. Avoid recent IDs when possible; reuse honestly when exhausted.
+5. Add bounded Undo for drag/Keep/Release/Spill Again; initial 20-snapshot history and action coverage are engineering defaults.
+6. Dropping a catalogue photo into search produces a removable thumbnail query for related subject/colour/style images. Separate image-feature validation is required; Jev is not image vision. No external uploads.
+7. Add related verified ocean/nature reserve fixtures, absent from the initial/direct-search pool until Spill Again introduces them.
+8. Ctrl + primary-button drag secretly rearranges ordinary photos, preserving size/rotation and raising above ordinary peers. No preview, automatic Keep, image query, or public hint. Temporary placement may reset on filtering/Spill Again.
+9. Navbar required but awaiting design discussion. Final action naming, refresh/cross-device persistence, production API/provider licensing, and storage remain deferred. Continue against local verified fixtures.
+
+Documentation order: design.md and spec.md define the contract; decisions.md records superseded requirements; implementation-plan.md orders all checkpoints; c2-motion-plan.md is the next executable task plan. c2-plan.md and existing wireframes remain historical evidence with supersession notes.

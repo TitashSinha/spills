@@ -1,12 +1,12 @@
 # Spills
 
-A single-screen photographic discovery canvas: scattered prints, one search field, and progressive filtering powered by Jev.
+A single-screen photographic discovery canvas: scattered prints, one search field, and progressive filtering, with Jev integration planned.
 
 Planning: [design](design.md), [specification](spec.md), [decisions](decisions.md), [current state](memory.md).
 
 ## Checkpoints
 
-C0 planning and repository; C1 visual canvas; C2 filtering; C3 previews; C4 catalogue; C5 live Jev; C6 release verification.
+C0 planning and repository; C1 visual canvas; C2 filtering (published). Next: C2-motion physical swat/gather; C3a hold/drag/Keep/Release/hidden Ctrl arrangement; C3b reserve/Spill Again/Undo; C4 retrieval/image-query UI; C5 live Jev and evaluated image features; navbar/release decisions; C6 verification. See [implementation order](implementation-plan.md) and [next task plan](c2-motion-plan.md).
 
 Each checkpoint is verified and published separately. No service keys belong in this repository.
 
@@ -18,7 +18,7 @@ Validation: `npm test`, `npm run typecheck`, `npm run build`.
 
 ## Current implementation
 
-C2 provides live search across all 48 local CC0 fixtures. Subject words and tags match prefixes; named colours match at least 5% measured pixel coverage. Combine terms such as `blue ocean`. Non-matches fade out while survivors enlarge, move, and rotate. Clear or Escape restores the original session composition. Mobile shows at most 28 matches without duplication. The image, paper edge, and shadow rotate as one object. Hover previews, the database catalogue, and real Jev integration are subsequent checkpoints.
+C2 provides live search across all 48 local CC0 fixtures. Subject words and tags match prefixes; named colours match at least 5% measured pixel coverage. Combine terms such as `blue ocean`. Non-matches currently fade out while survivors enlarge, move, and rotate. Clear or Escape restores the original session composition. Mobile shows at most 28 matches without duplication. The image, paper edge, and shadow rotate as one object. The approved swat/gather motion, hold previews, dragging/Keep/Release, Spill Again/Undo, image search, and hidden Ctrl gesture are planned, not implemented. No database catalogue or real Jev integration exists yet. API sourcing/licensing and deployment storage are deferred.
 
 Fixture preparation: `pwsh -File scripts/prepare-fixtures.ps1`. Wikimedia Commons file metadata is checked for CC0 and restrictions. This is a small curated fixture set, not the production catalogue. Diagrams, museum artwork, and ambiguous third-party-labelled sources are excluded from this prototype selection.
 

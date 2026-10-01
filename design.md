@@ -1,11 +1,11 @@
 # Design
 
-Date: 2026-09-30
-Status: Visual direction approved; numerical values and interaction details below are initial implementation defaults.
+Date: 2026-09-30. Updated: 2026-10-01.
+Status: Expanded interactions approved by Titash; implementation starts with the C2 motion revision. Numerical values below are engineering defaults to validate in the browser.
 
 ## Experience
 
-One homepage, one central search bar, and a full-viewport scatter of photographs. The photographs are the search results. No header, navigation, result cards, or separate results page. Background is warm ivory. Photographs are colourful and the interface is restrained.
+One homepage, one central search bar, and a full-viewport scatter of photographs. The photographs are the search results and can be arranged and kept on the same canvas. No separate results page. Background is warm ivory. Photographs are colourful and the interface is restrained. A navbar is required, but its contents and placement await a separate discussion; the earlier prohibition on navigation is superseded.
 
 Reference: `design/homepage-scattered-reference.png`. See `design/reference-notes.md` for the recorded AI artifact. Rotate the image, border, and shadow together; never counter-rotate image contents.
 
@@ -19,13 +19,37 @@ Search field: centred in viewport, width min(440 px, viewport minus 32 px), heig
 
 ## Search motion
 
-Show immediate local matches while a 250 ms typing debounce triggers server interpretation. Irrelevant photos fade to zero and scale to 0.92 over 240 ms. Matching photos retain their identity but transition to new scattered positions, enlarged sizes, and newly randomized rotations to fill the canvas as the result set narrows. Generate one target layout per changed result set and animate continuously from current transforms; do not rerandomize on every render. Use a 450 ms eased transition for position, scale, and rotation. Cap enlargement at 2x the base width and the available viewport; allow some background when very few results remain rather than stretching or duplicating photographs. For matches outside the initial visible sample, introduce relevant photos into available positions with a 280 ms fade. Clearing restores the original session composition. No requirement that the number of results decreases with every letter: "blue" can produce different matches from "bl".
+Show immediate local matches; a future 250 ms typing debounce triggers server interpretation. Replace C2's synchronized fade/shrink with a physical tabletop gesture: non-matches are swatted toward nearby viewport edges with a brief sweep, rotation, and momentum. Travel fully beyond the frame; fading may finish an exit but must not be the primary gesture. New matches slide inward from different edges with small staggered delays and decelerate into distributed scattered positions, not one central pile. Survivors glide, enlarge, and rotate as if being gathered by hand. Avoid identical timing, continuous wobble, and exaggerated bounce.
+
+Initial tuning ranges: exits 220-360 ms, incoming slides 380-620 ms, survivor settling 400-650 ms, per-photo stagger 0-120 ms. Seed variations by photo and layout revision so they do not change every render. Generate one target composition per changed result set. Rapid typing redirects from current transforms without queuing old animations; returning photos must not be removed by an earlier exit. Reduced motion uses short fades without edge travel or rotation.
+
+Preserve photo identity and transform image, border, and shadow together. Cap enlargement at 2x base width, source resolution, and available viewport. Sparse results may show background rather than stretch or duplicate photos. Clearing restores the session composition; after Spill Again, restore the latest unfiltered spill. Kept photos are excluded from all filtering/reflow motion. No requirement that results decrease with every letter: "blue" can differ from "bl".
 
 ## Preview
 
-After 750 ms continuous pointer hover, show a straightened, enlarged, uncropped photo in an overlay. Photo or preview pointer presence keeps it open; a 150 ms close delay allows moving into the preview. Cancel pending timers when the pointer leaves, query changes, image disappears, or component unmounts. Only one preview can exist. Search changes close it. Escape and backdrop interaction close it.
+Hold a photo stationary for 750 ms with the primary mouse button or touch contact to open a straightened, enlarged, uncropped overlay. Hover alone does not open it. Movement beyond an initial 8 CSS px threshold cancels the timer and starts dragging; early release does not preview. Cancel on pointer cancellation, query change, photo removal, window blur, or unmount. Keyboard activation also opens the preview.
 
-Click, tap, or keyboard activation pins the preview open. Pinned preview has a close control, traps keyboard focus, and restores focus to its trigger on close when available. Hover-only preview does not steal focus. Include source/creator/licence information in the preview, without navigating to a second application screen. Preview uses the original aspect ratio and fits the available viewport.
+Only one preview exists. It remains open after releasing the hold, with a close control, managed focus, and focus restoration to its trigger when available. Escape and backdrop interaction close it; search changes close it. Include creator, source, and licence information without a second application screen. The preview is an overlay, distinct from a kept canvas photo; do not call its open state a pin. Preserve the source aspect ratio and fit the viewport.
+
+## Dragging, Keep, and Release
+
+Normal dragging straightens the complete photo to zero rotation and gives it a consistent viewing size while preserving its original landscape, portrait, or square proportions. Do not crop, stretch, or force all photos to the same aspect ratio. Initial sizing default: fit within a 320 x 240 CSS px box on desktop or 240 x 200 on mobile, reduced only to fit the viewport or source resolution. Fix those dimensions for the drag and subsequent Keep.
+
+Dropping on the canvas positions the photo and exposes Keep. Keep fixes its position, dimensions, and upright orientation; it remains draggable for repositioning. It survives query changes and Spill Again even if it does not match the query. Release returns it to the ordinary collection and normal layout rules. Show a subtle kept indicator and contextual controls without covering the photo unnecessarily. Layer order: ordinary photos, kept photos, search controls, preview overlay. A dragged ordinary photo rises above ordinary peers but not kept photos or search. A kept photo being dragged rises above other kept photos. Resize fits/repositions kept photos into the available viewport while retaining their saved proportions; it must not make them unreachable.
+
+Keep is guaranteed within the current session. Survival across refreshes and cross-device synchronization are not decided; do not promise durable persistence or add accounts yet.
+
+## Spill Again and Undo
+
+Put Spill Again beside the search field. It replaces unkept photos with another selection matching the current text or image query; an empty query samples the general collection. Change the selection as well as its layout, avoid recently shown IDs where alternatives exist, and never duplicate a photo or replace a kept photo. If alternatives are exhausted, reuse available photos honestly. Record the latest unfiltered spill as the clear-search baseline. Undo reverses canvas actions; initial scope is completed drag, Keep, Release, and Spill Again, using bounded session history. Query typing and opening/closing a preview are not undo steps. Exact copy remains Keep, Release, Undo, and Spill Again; naming refinements are deferred.
+
+## Search using a photo
+
+Normal drag onto the search bar highlights a drop target; release there starts image search instead of Keep. Merely crossing the bar must not trigger it. Display the selected photo as a removable thumbnail in the bar, replacing the text query. Retrieve related photos by subject, colour, and visual style. Removing the thumbnail clears image search; entering a text query switches back to text search. Kept source photos remain kept. Relevance requires a separate image-feature mechanism; Jev is not image vision. Restrict the first interaction to existing catalogue photos; arbitrary uploads are outside this change.
+
+## Hidden free arrangement
+
+Ctrl + primary-button drag moves ordinary photos freely with their current size and scattered rotation. Bring the moved photo above ordinary peers to support overlap and clearing space. It does not preview, automatically Keep, or trigger image search, including when released over the search bar. No visible button, tooltip, or onboarding hint advertises it. The arrangement is temporary: filtering or Spill Again may replace it. Keep is the explicit way to preserve a placement. Ctrl mode is desktop-only; kept photos continue to use their normal repositioning behaviour.
 
 ## Other states
 
@@ -33,7 +57,7 @@ Empty results: retain the search bar and show a small "No matching photos" messa
 
 ## Next design deliverable
 
-Wireframes for home, partial filtering, narrowed results, preview, and empty results, with desktop and mobile variants. Validate the scatter and motion in a browser prototype before treating this static reference as an exact rendering contract.
+The existing wireframes remain an appearance reference; their old hover/fade interaction notes are superseded by this document. Validate C2 swat/gather motion in a browser first, then validate drag/hold, kept layering, Spill Again, and the image-search drop target on the same homepage. Navbar design remains a separate discussion.
 
 
 ## Product name

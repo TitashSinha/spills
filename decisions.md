@@ -9,13 +9,13 @@ User requirements are accepted. Engineering values below are initial defaults, s
 | D01 | One homepage; search and preview stay on it | User requirement |
 | D02 | Scattered photographic prints with overlaps and 3D feel | Approved visual direction |
 | D03 | Transform image, border, and shadow as a unit | Explicit correction to AI reference |
-| D04 | 750 ms hover preview; tap/click/keyboard can pin it | User requested 700-800 ms; accessible default |
+| D04 | Superseded by D23: 750 ms stationary hold/keyboard preview; hover removed | Original hover requirement replaced by approved hold/drag interaction |
 | D05 | Superseded by D17: rebalance position, size, and rotation during filtering | User correction on 2026-10-01 |
 | D06 | Search the entire catalogue, introduce matches beyond the starting sample | Prevent random homepage sample from hiding relevant results |
 | D07 | Prefix matches for incomplete inputs; deterministic pixel colour matches; Jev for semantic judgment | Separates immediate behaviour from uncertain decisions |
-| D08 | Next.js + TypeScript + CSS + Motion; PostgreSQL/Drizzle; Sharp; TypeSafe SDK | One language, server-held keys, simple image processing, no WebGL dependency |
+| D08 | Next.js + TypeScript + CSS + Motion; Sharp; TypeSafe SDK; PostgreSQL/Drizzle remains a candidate | D28 defers production provider/storage selection; local fixture development continues |
 | D09 | Public-domain/CC0 first, with original-source verification | Implements strict reusable-image scope |
-| D10 | No embeddings or automated vision captions in first version | Validate metadata retrieval before expanding infrastructure |
+| D10 | Superseded in part by D27: image search requires separately evaluated image features | No model/service selected and no model training authorized |
 | D11 | Private GitHub repo named spills at C0; push each verified checkpoint | User requested checkpoint publication; private is default visibility |
 | D12 | Keep design, specification, current state, and decision history separate | User requested four persistent project documents |
 | D13 | AI-generated mockup is a visual reference, not an asset source or exact implementation | Photos in the reference do not establish catalogue provenance |
@@ -57,3 +57,18 @@ D19 (2026-10-01): Titash requested slightly faded images so the search bar pops 
 D20 (2026-10-01): Titash replaced the search placeholder with 'What do you have in mind?'.
 
 D21 (2026-10-01): Bring pixel-colour processing of the small fixture forward into C2 to make colour queries functional now. Use 5% coverage and HSV named-colour bands; semantic intent remains C5. Search uses the complete fixture, not only the initial visible sample. Layout seed depends on matched IDs, preserving unchanged result sets. C4 will reuse and expand this ingestion logic.
+
+## 2026-10-01: Expanded canvas approved
+
+Titash approved the discussed change list and hidden Ctrl gesture, then requested relevant MD updates and implementation ordering beginning with the C2 motion revision. The records below are requirements, not claims of completed code.
+
+- D22: Replace C2's fade/shrink-dominant synchronized transitions with physical swat exits, varied-edge gathering entrances, and gliding survivor reflow. Retain stable result-set seeds, source/viewport enlargement caps, responsive cancellation, and reduced-motion fades. This supersedes the old 240 ms exit/280 ms entry/450 ms uniform-motion contract; tuning ranges in design.md are initial defaults.
+- D23: Replace D04's hover preview with 750 ms stationary primary-button/touch hold; movement cancels preview and starts drag. Keyboard activation remains available. Preview opens as a closable focused overlay, distinct from Keep; hover transfer and click-to-pin language are obsolete. Initial movement threshold: 8 CSS px.
+- D24: Normal drag straightens the whole photo and fits its original proportions into a consistent viewing box. Keep freezes that upright placement and dimensions, while permitting repositioning. Kept photos survive queries and Spill Again above ordinary arrivals; search stays above kept photos. Release returns a photo to ordinary query/layout rules. Durable persistence remains undecided; session survival is required.
+- D25: Copy remains Keep, Release, Undo. Reshuffle copy is exactly Spill Again, and does not name Undo. Later naming changes are deferred. Spill Again changes unkept photo selection as well as layout for the active query, avoiding recent IDs when alternatives exist. Kept IDs are excluded from replacement and duplication.
+- D26: Add Undo. Initial implementation scope: completed drags, Keep, Release, and Spill Again, with up to 20 session snapshots; restore actual batch/placement state without rerolling or refetching. Typing and preview changes are excluded from history. Scope/bound are engineering defaults, not a separately specified user number.
+- D27: Add drag-to-search for catalogue photos: thumbnail query input, related subject/colour/style retrieval, removal/typing mode switches, and image-query Spill Again. True visual similarity needs a separate evaluated image-feature adapter; Jev remains a metadata decision model. This partially supersedes D10. Existing-photo input is in scope; arbitrary uploads, model training, and a specific vision provider are not approved.
+- D28: Develop against verified local fixtures with a separate related ocean/nature reserve introduced only through Spill Again. Initial/direct typing must not silently admit reserve IDs before that action. Deployment API/licensing/provider rules and storage selection are deferred for a later discussion; stock content is not approved just by crediting its provider. This refines D06's full-catalogue search to the eligible/admitted pool during the test phase and removes production sourcing/storage as a prerequisite to interaction work.
+- D29: A navbar is required, superseding the earlier no-navigation rule. Its contents, layout, and behaviour are not yet designed; discuss before implementation and resolve the release scope before C6.
+- D30: Add undisclosed Ctrl + primary-button drag for ordinary homepage photos. Preserve current rotation and dimensions, raise above ordinary peers, and allow free stacking/clearing space. Bypass preview, Keep, and search drops; no public UI hint. Temporary arrangements may be reset by filtering/Spill Again. Kept-photo repositioning uses normal drag.
+- D31: Execute C2-motion first, then C3a (hold/drag/Keep/Release/hidden arrangement), C3b (reserve/Spill Again/Undo), C4 (retrieval boundary/image query UI), C5 (live Jev/separate evaluated image features), navbar/release decisions, and C6. Keep published c2 intact; use new revision/subcheckpoint tags and verify every publication. Existing wireframes are appearance references; interaction notes are superseded by the updated design/spec.
