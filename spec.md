@@ -42,7 +42,7 @@ API keys stay on the server and out of Git. Validate query length (maximum 120 c
 
 - Reference appearance: irregular overlaps, whole-photo rotation, tactile shadows, central readable search field.
 - Filtering enlarges and repositions surviving photos with new rotations, filling the canvas within enlargement limits; clear restores the initial composition. Stable result sets do not trigger repeated randomization.
--  Partial inputs, exact colours, combined queries, backspace, clear, zero matches, and matches outside the starting sample work.
+- Partial inputs, exact colours, combined queries, backspace, clear, zero matches, and matches outside the starting sample work.
 - 749 ms hover does not open; 750 ms opens; cancellation and transfer to preview work; only one overlay opens.
 - Touch and keyboard users can open/close previews, Escape works, and pinned focus is managed.
 - Stale responses cannot replace current results; Jev timeout/failure preserves deterministic search.
@@ -62,7 +62,7 @@ API keys stay on the server and out of Git. Validate query length (maximum 120 c
 | C5 | Real Jev integration, cache, timeout, fallback | Live API call; failure-path tests; usage and latency measurement |
 | C6 | Release candidate | Build, relevant tests, accessibility/mobile checks, documentation readback |
 
-At each completed checkpoint update `memory.md` and `decisions.md`, run its checks, commit with the checkpoint ID, push to GitHub, and verify the remote commit matches. Do not wait until the entire project is complete. Failed gates stay local until resolved. If remote/authentication fails, preserve the commit and report it as unpushed. Never force-push. Use `main` for this solo initial build unless repository policy requires branches. Tag verified checkpoints c0 through c6. Private repository created at https://github.com/TitashSinha/spills; initial checkpoint commit and local Git setup remain pending. Default repository name: `spills`; default visibility: private. Resolve owner from the authenticated GitHub account.
+At each completed checkpoint update `memory.md` and `decisions.md`, run its checks, commit with the checkpoint ID, push to GitHub, and verify the remote commit matches. Do not wait until the entire project is complete. Failed gates stay local until resolved. If remote/authentication fails, preserve the commit and report it as unpushed. Never force-push. Use `main` for this solo initial build unless repository policy requires branches. Tag verified checkpoints c0 through c6. Private repository created at https://github.com/TitashSinha/spills; C0 and local Git setup are complete. Default repository name: `spills`; default visibility: private. Resolve owner from the authenticated GitHub account.
 
 ## Official references
 
@@ -78,7 +78,3 @@ At each completed checkpoint update `memory.md` and `decisions.md`, run its chec
 ## Product identity
 
 Website: **Spills**. GitHub repository: **spills**. Name approved by Titash on 2026-09-30; domain availability has not been verified.
-
-
-
-

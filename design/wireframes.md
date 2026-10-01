@@ -12,6 +12,4 @@ Photographic contents and borders share the same rotation. Placeholder density i
 
 Mobile keyboard behaviour: anchor the search to the centre of the visible area above the keyboard, keep typing focused, and restore normal centring after keyboard dismissal. Close the keyboard before opening a tapped photo preview.
 
-Home wireframe received positive feedback. Filtering/results drawings revised on 2026-10-01 to show enlargement, repositioning, and new rotations. Awaiting review of the revised states. No application code or GitHub checkpoint publication occurred in this step.
-
-
+Home wireframe received positive feedback. Filtering/results drawings revised on 2026-10-01 to show enlargement, repositioning, and new rotations. Titash approved the revised states before C1 implementation. These are design references; see memory.md for current coding progress.

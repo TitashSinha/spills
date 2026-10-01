@@ -25,7 +25,7 @@ Changes must include date, prior decision, replacement, and rationale. Do not si
 
 ## 2026-09-30: Website name approved
 
-D14: Titash approved **Spills** as the website name and **spills** as the planned GitHub repository name, replacing the provisional jev-concept-website name. Domain and trademark availability are unverified. The local workspace folder remains unchanged.
+D14: Titash initially approved **Spill** as the website name and **spill** as the planned GitHub repository name, replacing the provisional jev-concept-website name. Domain and trademark availability are unverified. The local workspace folder remains unchanged.
 
 
 
@@ -44,3 +44,8 @@ D16: Use the GitHub plugin, as explicitly requested by Titash. Private repositor
 
 D17: Titash wants surviving photos to enlarge and move to new scattered positions with randomized rotations as filtering narrows the results. This supersedes D05 and the fixed-survivor wireframes. Animate the complete photograph together and preserve identity. Initial engineering defaults: 450 ms transition, maximum 2x base width, one layout per changed result set. Sparse results may show background once size limits are reached.
 
+
+
+## 2026-10-01: C1 implementation
+
+D18: C1 uses 48 curated Commons CC0 photograph fixtures (28 shown on mobile), preserving source/creator/licence metadata. Motion is installed when C2 needs it. Existing Git credentials successfully fetch/push; the GitHub plugin verifies repository state. Work is done on a checkpoint branch and fast-forwarded into main after verification. Full catalogue and filtering remain separate checkpoints.
