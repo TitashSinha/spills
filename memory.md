@@ -16,7 +16,7 @@ Titash wants one aesthetic homepage of compiled reusable images, with a central 
 
 ## Current state
 
-C0 published to main as fb0fb364cc40c80aced670f727619354a09e45ab, verified through the GitHub plugin. C1 implemented on build/c1-visual-canvas: Next.js/TypeScript, seeded responsive scatter, central input, and 48 curated source-labelled CC0 photographs. Search filtering, previews, database catalogue, and Jev are not implemented yet.
+C0 published to main as fb0fb364cc40c80aced670f727619354a09e45ab, verified through the GitHub plugin. C1 published to main and tagged c1 at a75d500d4d7e5f27de47edd61ba565853fa6d86f; implemented on build/c1-visual-canvas: Next.js/TypeScript, seeded responsive scatter, central input, and 48 curated source-labelled CC0 photographs. Search filtering, previews, database catalogue, and Jev are not implemented yet.
 
 Verification: four layout tests pass; TypeScript check and production build pass. Chrome desktop 1910x901 loaded 48/48 photos; mobile 390x844 loaded 28/28 with no horizontal overflow. Evidence: design/c1-desktop.png and design/c1-mobile.png. Local production server runs at http://127.0.0.1:3000 (exec session 4046); availability depends on the process staying alive.
 
@@ -26,7 +26,7 @@ Next checkpoint C2: plan and implement deterministic filtering with elimination 
 
 ## Website name
 
-Titash approved **Spills** on 2026-09-30. Planned GitHub repository: **spills**. Repository created and verified private through the GitHub plugin; C0 published; C1 publication in progress. The existing local folder remains jev-concept-website.
+Titash approved **Spills** on 2026-09-30. Planned GitHub repository: **spills**. Repository created and verified private through the GitHub plugin; C0 and C1 published and verified. The existing local folder remains jev-concept-website.
 
 
 
