@@ -42,3 +42,5 @@ Website name: **Spills**, approved by Titash. The homepage remains image-first w
 
 
 
+
+Photo emphasis: image pixels use 0.86 opacity over ivory paper to make the fully opaque search bar more prominent; borders and shadows retain their depth.
