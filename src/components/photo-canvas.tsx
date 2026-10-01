@@ -46,7 +46,7 @@ export function PhotoCanvas() {
         <form role="search" className="search-field" onSubmit={event => event.preventDefault()}>
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
           <label htmlFor="photo-search" className="sr-only">Search photographs</label>
-          <input id="photo-search" type="search" autoComplete="off" spellCheck={false} placeholder="Search anything"
+          <input id="photo-search" type="search" autoComplete="off" spellCheck={false} placeholder="What do you have in mind?"
             value={query} maxLength={120} onChange={event => setQuery(event.target.value)} aria-describedby="checkpoint-note" />
         </form>
       </div>

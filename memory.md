@@ -51,3 +51,5 @@ Home wireframe received positive feedback. During filtering, enlarge, reposition
 Revised design/wireframes.svg filtering and results panels on desktop and mobile: surviving photos enlarge, move, and rotate to refill the canvas. Home remains unchanged. Revised layout is ready for review; no application code or GitHub publication in this step.
 
 2026-10-01 visual refinement: photo image opacity reduced to 0.86 to emphasise the central search bar.
+
+2026-10-01: Search placeholder is now 'What do you have in mind?'.

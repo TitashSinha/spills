@@ -53,3 +53,5 @@ D18: C1 uses 48 curated Commons CC0 photograph fixtures (28 shown on mobile), pr
 C1 publication verified: main and c1 pointed to a75d500d4d7e5f27de47edd61ba565853fa6d86f after push. C0 tag points to fb0fb364cc40c80aced670f727619354a09e45ab. Existing native Git transport was used for file/commit publication; GitHub plugin confirmed remote commit access.
 
 D19 (2026-10-01): Titash requested slightly faded images so the search bar pops out. Apply 86% opacity to image content; preserve the paper borders, shadows, and opaque search field.
+
+D20 (2026-10-01): Titash replaced the search placeholder with 'What do you have in mind?'.

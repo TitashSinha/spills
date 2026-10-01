@@ -15,7 +15,7 @@ Use DOM elements with CSS transforms rather than WebGL. Seed a random arrangemen
 
 Initial tokens: canvas #F4F1EB; paper #FFFDF8; text #262626; muted text #737373. System sans-serif typography. Photo widths 130-260 px on desktop; rotation -24 to +24 degrees; 4 px paper border; 2 px corners. Shadows vary subtly with elevation, using a small contact shadow plus a broader soft shadow. No continuous idle animation. Keep photographs close to flat, with restrained perspective tilt.
 
-Search field: centred in viewport, width min(440 px, viewport minus 32 px), height 60 px desktop / 52 px mobile, 18 px corners, opaque ivory, subtle shadow, 18 px text, thin search icon. Placeholder: "Search anything". It stays above photographs and remains accessible when the mobile keyboard opens.
+Search field: centred in viewport, width min(440 px, viewport minus 32 px), height 60 px desktop / 52 px mobile, 18 px corners, opaque ivory, subtle shadow, 18 px text, thin search icon. Placeholder: "What do you have in mind?". It stays above photographs and remains accessible when the mobile keyboard opens.
 
 ## Search motion
 
