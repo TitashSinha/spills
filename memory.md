@@ -6,7 +6,7 @@ This is repository-local working memory, not the user's global Codex memory.
 
 ## User intent
 
-Titash wants one aesthetic homepage of reusable images, with a central search field. The approved direction resembles photographs thrown on a floor: rotated, overlapping, and physically layered. Updated interaction: stationary 750 ms primary-button/touch hold previews; movement instead drags. Hover no longer opens a preview. See the approved expanded scope below; it is not implemented yet.
+Titash wants one aesthetic homepage of reusable images, with a central search field. The approved direction resembles photographs thrown on a floor: rotated, overlapping, and physically layered. Updated interaction: stationary 750 ms primary-button/touch hold previews; movement instead drags. Hover no longer opens a preview. See the approved expanded scope below; C2-motion and C3a are implemented.
 
 ## Approved references and correction
 
@@ -16,13 +16,15 @@ Titash wants one aesthetic homepage of reusable images, with a central search fi
 
 ## Current state
 
-C0 published to main as fb0fb364cc40c80aced670f727619354a09e45ab, verified through the GitHub plugin. C1 published to main and tagged c1 at a75d500d4d7e5f27de47edd61ba565853fa6d86f; implemented on build/c1-visual-canvas: Next.js/TypeScript, seeded responsive scatter, central input, and 48 curated source-labelled CC0 photographs. C2 implements live fixture search with measured colours and prefix subjects. C2-motion adds whole-photo swat exits, varied-edge arrivals, natural survivor reflow, and guarded interruption/re-entry. Previews, database catalogue, and Jev remain unimplemented.
+C0/C1/C2 and C2-motion are published; C2-motion tag is 34ccb9860cec0cb46db890326be00ad0a0fce74b. C3a now implements hold preview, upright drag, Keep/Release, keyboard alternatives, and hidden Ctrl arrangement on codex/c3a-interactions, checkpoint tag c3a. The 48 local CC0 fixtures and measured-colour search remain unchanged. Database catalogue and Jev remain unimplemented.
 
-Verification: 14 layout/search/colour/motion tests pass; TypeScript check and production build pass. C2-motion Chrome desktop 1910x860 and mobile 390x844 checks pass; 48 desktop home photos, 28 mobile home photos, 27 blue matches, and 6 blue ocean matches. No horizontal overflow or duplicate IDs. See design/c2-motion-verification.md and its desktop/mobile screenshots. Local production server runs at http://127.0.0.1:3000 (exec session 54251; use npm start to restart); availability depends on the process staying alive.
+Verification: 30 tests, TypeScript and production build pass. Native mouse/touch and keyboard readback verified hold timing/exclusivity, uncropped provenance preview, focus, cancellation, kept query survival, Release, hidden free geometry, mobile fitting/caps, compact-height simulation, and full/reduced motion. No app-origin errors. Evidence is in design/c3a-verification.md and four screenshots. Local production server: http://127.0.0.1:3000, exec session 5553; process availability is temporary.
+
+Keep is session-local; refresh resets state. Limit is 28 kept photos (engineering default). Resize fits displayed kept geometry without overwriting saved dimensions. Ordinary manual arrangements reset on query edits. Controls stay clear of search; canvas overflow:clip prevents focus scrolling. Default browser reduced-motion preference reports true; all test overrides/debug traces were reset.
 
 ## Continuation
 
-Next checkpoint is C3a: create its focused implementation plan, then implement stationary hold previews, upright dragging, Keep/Release, and hidden Ctrl arrangement. C2-motion is complete; its task plan is historical verification. Continue with C3b reserve/Spill Again/Undo, C4 retrieval/image-query UI, and C5 live Jev plus separate image-feature relevance. Navbar and applicable persistence/deployment decisions must be resolved before C6. At every checkpoint verify, commit, push, tag, and confirm the remote SHA; preserve existing c2 and c2-motion. Git transport already authenticates using existing credentials; use the GitHub plugin for repository management/readback. No GitHub CLI authentication is required.
+Next is C3b: create its focused plan, add verified ocean/nature reserve fixtures, Spill Again and bounded Undo. Then C4 retrieval/image-query UI, C5 live Jev plus evaluated image features, navbar/release decisions, and C6. Refresh/cross-device persistence, provider/API licensing and deployment storage remain undecided. Verify/commit/push/tag every checkpoint, preserving c2/c2-motion/c3a. Git transport authenticates; use the GitHub plugin for readback. No CLI authentication or subagent dispatch is needed.
 
 ## Website name
 
@@ -62,7 +64,7 @@ C2 published: commit f904fa7bb32122f1e428d177cf271d876cad509d on main, tagged c2
 
 ## Approved expanded scope / 2026-10-01
 
-Titash requested MD updates after approving the discussed list and Ctrl-drag addition. This section records that approval; motion item 1 was subsequently implemented and tested on 2026-10-02. Items 2-9 remain future work.
+Titash requested MD updates after approving the discussed list and Ctrl-drag addition. This section records that approval; motion item 1 was subsequently implemented and tested on 2026-10-02. Items 2, 3 and 8 were implemented in C3a; the remaining items are future work.
 
 1. Swat non-matches out of frame; gather arrivals from varied edges; let survivors glide/enlarge/rotate with unsynchronized timing. Rapid typing redirects current motion.
 2. Stationary 750 ms mouse/touch hold previews; movement cancels it and drags. Keyboard preview, focus, Escape/backdrop, and cancellation remain required.
@@ -74,7 +76,7 @@ Titash requested MD updates after approving the discussed list and Ctrl-drag add
 8. Ctrl + primary-button drag secretly rearranges ordinary photos, preserving size/rotation and raising above ordinary peers. No preview, automatic Keep, image query, or public hint. Temporary placement may reset on filtering/Spill Again.
 9. Navbar required but awaiting design discussion. Final action naming, refresh/cross-device persistence, production API/provider licensing, and storage remain deferred. Continue against local verified fixtures.
 
-Documentation order: design.md and spec.md define the contract; decisions.md records superseded requirements; implementation-plan.md orders all checkpoints; c2-motion-plan.md records completed motion work. Create a new C3a task plan before the next implementation. c2-plan.md and existing wireframes remain historical evidence with supersession notes.
+Documentation order: design.md and spec.md define the contract; decisions.md records superseded requirements; implementation-plan.md orders all checkpoints; c2-motion-plan.md records completed motion work. c3a-plan.md records completed interaction work; create a C3b plan before the next implementation. c2-plan.md and existing wireframes remain historical evidence with supersession notes.
 
 ## C2-motion verification / 2026-10-02
 

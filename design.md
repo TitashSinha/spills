@@ -39,6 +39,8 @@ Dropping on the canvas positions the photo and exposes Keep. Keep fixes its posi
 
 Keep is guaranteed within the current session. Survival across refreshes and cross-device synchronization are not decided; do not promise durable persistence or add accounts yet.
 
+C3a defaults: up to 28 kept photos, matching the smallest canvas cap; they consume canvas capacity and remain visible after mobile resize. Contextual View/Move controls and direction buttons avoid the central search. Enter/Space opens previews; arrows reposition with original proportions. The limit and movement increments are engineering defaults, while refresh persistence remains undecided.
+
 ## Spill Again and Undo
 
 Put Spill Again beside the search field. It replaces unkept photos with another selection matching the current text or image query; an empty query samples the general collection. Change the selection as well as its layout, avoid recently shown IDs where alternatives exist, and never duplicate a photo or replace a kept photo. If alternatives are exhausted, reuse available photos honestly. Record the latest unfiltered spill as the clear-search baseline. Undo reverses canvas actions; initial scope is completed drag, Keep, Release, and Spill Again, using bounded session history. Query typing and opening/closing a preview are not undo steps. Exact copy remains Keep, Release, Undo, and Spill Again; naming refinements are deferred.

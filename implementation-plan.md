@@ -26,7 +26,7 @@ Files: package.json, package-lock.json, tsconfig.json, next-env.d.ts, src/app/la
 
 ## Remaining checkpoints
 
-Execute in the order below. Create a focused detailed task plan before each future checkpoint; C3a is next and c2-motion-plan.md records completed work. Use executing-plans for inline implementation; do not start concurrent agents without user authorization. Every completed checkpoint requires relevant tests, typecheck/build, desktop/mobile browser readback, updated evidence/docs, commit/push, and remote SHA verification. Preserve published c0/c1/c2/c2-motion tags.
+Execute in the order below. Create a focused detailed task plan before each future checkpoint; C3b is next; c2-motion-plan.md and c3a-plan.md record completed work. Use executing-plans for inline implementation; do not start concurrent agents without user authorization. Every completed checkpoint requires relevant tests, typecheck/build, desktop/mobile browser readback, updated evidence/docs, commit/push, and remote SHA verification. Preserve published c0/c1/c2/c2-motion/c3a tags.
 
 ### C2 — Published baseline
 
@@ -41,16 +41,16 @@ Files: src/lib/photo-motion.ts and its tests (new); src/components/photo-canvas.
 - [x] Redirect interrupted motion from current transforms; verify rapid typing, re-entry, clear, unchanged results, resize, and reduced motion. No new gesture controls in this checkpoint.
 - [x] Validate browser feel against the tabletop gesture, save evidence, and publish c2-motion. See c2-motion-plan.md and design/c2-motion-verification.md for checks.
 
-### C3a — Hold, drag, Keep/Release, hidden arrangement
+### C3a — Hold, drag, Keep/Release, hidden arrangement (complete, 2026-10-02)
 
 Files: src/lib/photo-gestures.ts and tests, src/lib/canvas-state.ts and tests, src/components/photo-print.tsx, src/components/photo-preview.tsx (new); photo-canvas.tsx and globals.css (modify).
 
-- [ ] Plan and test exclusive gesture states: idle, hold candidate, upright drag, Ctrl free drag, and preview. Initial threshold 8 CSS px; stationary hold 750 ms; cover early release, pointer cancel/loss, blur, query change, unmount, and mobile native-gesture conflicts.
-- [ ] Extract interactive photo rendering and implement pointer capture, upright ratio-preserving viewing size, canvas placement, and contextual Keep/Release.
-- [ ] Separate kept placements from ordinary reflow. Verify query/clear survival, fixed dimensions, repositioning, viewport fitting, and layers: ordinary < kept < search < overlay.
-- [ ] Implement closable keyboard/hold preview with provenance and focus restoration. Do not preserve old hover-transfer or click-to-pin behaviour.
-- [ ] Implement undisclosed Ctrl + primary-button drag preserving ordinary size/rotation, raising above ordinary peers, and bypassing preview/Keep/search submission. Confirm no UI advertises it.
-- [ ] Provide keyboard access to visible actions and repositioning. Keep state is session-local until durability is separately decided. Publish c3a after gesture and browser gates.
+- [x] Plan and test exclusive gesture states: idle, hold candidate, upright drag, Ctrl free drag, and preview. Initial threshold 8 CSS px; stationary hold 750 ms; cover early release, pointer cancel/loss, blur, query change, unmount, and mobile native-gesture conflicts.
+- [x] Extract interactive photo rendering and implement pointer capture, upright ratio-preserving viewing size, canvas placement, and contextual Keep/Release.
+- [x] Separate kept placements from ordinary reflow. Verify query/clear survival, fixed dimensions, repositioning, viewport fitting, and layers: ordinary < kept < search < overlay.
+- [x] Implement closable keyboard/hold preview with provenance and focus restoration. Do not preserve old hover-transfer or click-to-pin behaviour.
+- [x] Implement undisclosed Ctrl + primary-button drag preserving ordinary size/rotation, raising above ordinary peers, and bypassing preview/Keep/search submission. Confirm no UI advertises it.
+- [x] Provide keyboard access to visible actions and repositioning. Keep state is session-local until durability is separately decided. Publish c3a after gesture and browser gates.
 
 ### C3b — Reserve, Spill Again, Undo
 
