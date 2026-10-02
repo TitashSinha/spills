@@ -151,4 +151,3 @@ export function PhotoPrint({ photo, placement, onError, reducedMotion, motionSee
     </motion.figure>
   );
 }
-
