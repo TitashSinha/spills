@@ -26,20 +26,20 @@ Files: package.json, package-lock.json, tsconfig.json, next-env.d.ts, src/app/la
 
 ## Remaining checkpoints
 
-Execute in the order below. Create a focused detailed task plan before each future checkpoint; c2-motion-plan.md is ready for the first revision. Use executing-plans for inline implementation; do not start concurrent agents without user authorization. Every completed checkpoint requires relevant tests, typecheck/build, desktop/mobile browser readback, updated evidence/docs, commit/push, and remote SHA verification. Preserve published c0/c1/c2 tags.
+Execute in the order below. Create a focused detailed task plan before each future checkpoint; C3a is next and c2-motion-plan.md records completed work. Use executing-plans for inline implementation; do not start concurrent agents without user authorization. Every completed checkpoint requires relevant tests, typecheck/build, desktop/mobile browser readback, updated evidence/docs, commit/push, and remote SHA verification. Preserve published c0/c1/c2/c2-motion tags.
 
 ### C2 — Published baseline
 
 - [x] Deterministic prefix/colour filtering, whole-photo exit/reflow, clear restoration, fixture colour measurement. Published f904fa7bb32122f1e428d177cf271d876cad509d as c2; see c2-plan.md for actual checks.
 
-### C2-motion — Physical motion revision (next)
+### C2-motion — Physical motion revision (complete, 2026-10-02)
 
 Files: src/lib/photo-motion.ts and its tests (new); src/components/photo-canvas.tsx, src/app/globals.css (modify only as necessary); browser evidence under design/.
 
-- [ ] Implement seeded edge-exit/entry geometry and varied timing while retaining identity, caps, and result-set stability.
-- [ ] Replace fade/shrink-dominant exits with swats and introduce matches from varied edges; glide/enlarge/rotate survivors into distributed positions.
-- [ ] Redirect interrupted motion from current transforms; verify rapid typing, re-entry, clear, unchanged results, resize, and reduced motion. No new gesture controls in this checkpoint.
-- [ ] Validate browser feel against the tabletop gesture, save evidence, and publish c2-motion. See c2-motion-plan.md for task steps.
+- [x] Implement seeded edge-exit/entry geometry and varied timing while retaining identity, caps, and result-set stability.
+- [x] Replace fade/shrink-dominant exits with swats and introduce matches from varied edges; glide/enlarge/rotate survivors into distributed positions.
+- [x] Redirect interrupted motion from current transforms; verify rapid typing, re-entry, clear, unchanged results, resize, and reduced motion. No new gesture controls in this checkpoint.
+- [x] Validate browser feel against the tabletop gesture, save evidence, and publish c2-motion. See c2-motion-plan.md and design/c2-motion-verification.md for checks.
 
 ### C3a — Hold, drag, Keep/Release, hidden arrangement
 

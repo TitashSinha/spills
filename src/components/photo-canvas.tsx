@@ -1,22 +1,73 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { AnimatePresence, motion, useIsPresent, useReducedMotion } from 'motion/react';
+import { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import { AnimatePresence, motion, useAnimationControls, useMotionValue, usePresence, useReducedMotion, type TargetAndTransition } from 'motion/react';
 import photos from '@/data/photos.json';
 import { createScatter, type Placement } from '@/lib/scatter';
 import { filterPhotos, resultSeed } from '@/lib/search';
+import { createPhotoMotion } from '@/lib/photo-motion';
 
-function PhotoPrint({ photo, placement, onError, reducedMotion }: {
+const ViewportContext = createContext({ width: 0, height: 0 });
+
+function PhotoPrint({ photo, placement, onError, reducedMotion, motionSeed, gatherOnMount }: {
   photo: typeof photos[number]; placement: Placement; onError: () => void; reducedMotion: boolean;
+  motionSeed: number; gatherOnMount: boolean;
 }) {
-  const present = useIsPresent();
+  const viewport = useContext(ViewportContext);
+  const [present, safeToRemove] = usePresence();
+  const removeAfterExit = useRef(safeToRemove);
+  const controls = useAnimationControls();
+  const firstArrival = useRef(gatherOnMount);
+  const choreography = useMemo(() => createPhotoMotion(placement, viewport, motionSeed), [placement, viewport, motionSeed]);
+  const origin = gatherOnMount && !reducedMotion ? choreography.enter : placement;
+  const x = useMotionValue(origin.x);
+  const y = useMotionValue(origin.y);
+  const rotate = useMotionValue(origin.rotation);
+  const width = useMotionValue(placement.width);
+  const height = useMotionValue(placement.height);
+  const opacity = useMotionValue(gatherOnMount && reducedMotion ? 0 : 1);
+
+  // Presence may replace its callback on an unrelated query render. Keep the
+  // latest callback without restarting an already-running swat.
+  useEffect(() => { removeAfterExit.current = safeToRemove; }, [safeToRemove]);
+
+  useEffect(() => {
+    let active = true;
+    const arriving = firstArrival.current;
+    firstArrival.current = false;
+    if (present) {
+      void controls.start({
+        x: placement.x, y: placement.y, rotate: placement.rotation,
+        width: placement.width, height: placement.height, opacity: 1,
+        transition: {
+          duration: reducedMotion ? 0 : arriving ? choreography.enter.duration : choreography.settleDuration,
+          delay: reducedMotion || !arriving ? 0 : choreography.enter.delay,
+          ease: [0.16, 1, 0.3, 1], opacity: { duration: reducedMotion ? 0.1 : 0.08 },
+        },
+      });
+    } else {
+      // Swat from the live print, including an interrupted enlargement or entrance.
+      const live = { ...placement, x: x.get(), y: y.get(), rotation: rotate.get(), width: width.get(), height: height.get() };
+      const exit = createPhotoMotion(live, viewport, motionSeed).exit;
+      const departure: TargetAndTransition = reducedMotion
+        ? { opacity: 0, transition: { duration: 0.1 } }
+        : {
+          x: exit.x, y: exit.y, rotate: exit.rotation,
+          opacity: [opacity.get(), opacity.get(), 0],
+          transition: { duration: exit.duration, delay: exit.delay, ease: [0.35, 0, 0.75, 0.55], opacity: { times: [0, 0.85, 1] } },
+        };
+      void controls.start(departure).then(() => {
+        // A returning ID invalidates the old completion instead of being removed later.
+        if (active) removeAfterExit.current?.();
+      });
+    }
+    return () => { active = false; controls.stop(); };
+  }, [present, placement, viewport, motionSeed, choreography, reducedMotion, controls, x, y, rotate, width, height, opacity]);
+
   return (
     <motion.figure className="photograph" data-photo-id={photo.id} data-present={present}
-      aria-hidden={!present} style={{ left: 0, top: 0, zIndex: placement.zIndex, pointerEvents: present ? 'auto' : 'none' }}
-      initial={{ opacity: 0, scale: reducedMotion ? 1 : 0.92, x: placement.x, y: placement.y, rotate: placement.rotation, width: placement.width, height: placement.height }}
-      animate={{ opacity: 1, scale: 1, x: placement.x, y: placement.y, rotate: placement.rotation, width: placement.width, height: placement.height }}
-      exit={{ opacity: 0, scale: reducedMotion ? 1 : 0.92, transition: { duration: reducedMotion ? 0.1 : 0.24 } }}
-      transition={{ duration: reducedMotion ? 0 : 0.45, ease: [0.22, 1, 0.36, 1], opacity: { duration: reducedMotion ? 0.1 : 0.28 } }}>
+      aria-hidden={!present} initial={false} animate={controls}
+      style={{ left: 0, top: 0, x, y, rotate, width, height, opacity, zIndex: placement.zIndex, pointerEvents: present ? 'auto' : 'none' }}>
       <img src={photo.src} alt={photo.title} width={photo.width} height={photo.height}
         draggable={false} decoding="async" onError={onError} />
     </motion.figure>
@@ -27,6 +78,7 @@ export function PhotoCanvas() {
   const canvas = useRef<HTMLElement>(null);
   const searchInput = useRef<HTMLInputElement>(null);
   const seed = useRef<number | null>(null);
+  const hasComposition = useRef(false);
   const [viewport, setViewport] = useState({ width: 0, height: 0 });
   const [failed, setFailed] = useState<Set<string>>(() => new Set());
   const [query, setQuery] = useState('');
@@ -53,16 +105,21 @@ export function PhotoCanvas() {
     ? createScatter(matches, viewport.width, viewport.height, resultSeed(matchKey.split('|'), seed.current ?? 0), { baseWidths })
     : homeLayout.filter(p => !failed.has(p.id)), [filtering, matchKey, viewport, baseWidths, homeLayout, failed]);
   const byId = useMemo(() => new Map(photos.map(photo => [photo.id, photo])), []);
+  const motionSeed = filtering ? resultSeed(matchKey.split('|'), seed.current ?? 0) : seed.current ?? 0;
+  useEffect(() => { if (layout.length) hasComposition.current = true; }, [layout]);
   const clear = () => { setQuery(''); setAppliedQuery(''); searchInput.current?.focus(); };
 
   return (
     <main ref={canvas} className="canvas" aria-label="Spills photographic canvas">
       <h1 className="sr-only">Spills</h1>
       <div className="photographs" aria-label="CC0 photograph collection">
-        <AnimatePresence initial={false}>
-          {layout.map(placement => <PhotoPrint key={placement.id} photo={byId.get(placement.id)!} placement={placement}
-            reducedMotion={!!reducedMotion} onError={() => setFailed(previous => new Set(previous).add(placement.id))} />)}
-        </AnimatePresence>
+        <ViewportContext.Provider value={viewport}>
+          <AnimatePresence initial={false}>
+            {layout.map(placement => <PhotoPrint key={placement.id} photo={byId.get(placement.id)!} placement={placement}
+              motionSeed={motionSeed} gatherOnMount={hasComposition.current}
+              reducedMotion={!!reducedMotion} onError={() => setFailed(previous => new Set(previous).add(placement.id))} />)}
+          </AnimatePresence>
+        </ViewportContext.Provider>
       </div>
       <div className="search-position">
         <form role="search" className="search-field" onSubmit={event => event.preventDefault()}>
