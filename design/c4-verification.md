@@ -29,3 +29,5 @@ Chrome was disconnected/unavailable. The in-app browser's `Input.dispatchTouchEv
 Relatedness is deterministic subject/colour matching and can include semantically different scenes sharing colours. No labelled visual/style relevance evaluation, image-feature model, live Jev call, stock API, uploads or durable persistence was added. The fixture provider's async boundary supports abort/stale rules but makes no network search request.
 
 All viewport/media/network overrides were reset; the local test thumbnail mutation was cleared by reload. The final preview is a fresh home canvas. Publication identity is recorded in repository memory; preserve prior tags.
+
+Implementation commit `0854a275b31099a68171be11a348ed526ff664c0` is pushed on main and verified through Git and the GitHub plugin. Fresh checkpoint tag `c4` includes these final notes; its final main/tag SHA is verified after push.

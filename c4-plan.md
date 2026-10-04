@@ -24,7 +24,7 @@
 - [x] Implement `searchDrop(point, bounds, blocked)` and pass final release coordinates through PhotoGesture. PhotoPrint reports normal pointer travel/end and cancellation; search drop bypasses placement commit and kept geometry mutation.
 - [x] Extract SearchControls, implement source thumbnail/remove/text switch/drop feedback, integrate contextual Search and typed retrieval/preload into PhotoCanvas. Keep search focus and cancellation rules.
 - [x] Run tests/typecheck/build/diff checks. Verify desktop and mobile-viewport pointer drops, crossing/outside/cancel/Ctrl, keyboard Search, kept-source invariance, reserve isolation/image-query Spill Again/Undo, source disappearance, rapid mode changes, failed/stale readiness, clear, resize and full/reduced motion. Save paired evidence. Native touch dispatch was attempted but is unsupported in the available in-app browser; recheck with Chrome before C6.
-- [ ] Update README/design/spec/decisions/memory and implementation plan. Commit, fast-forward main, push fresh c4 tag, verify remote Git and GitHub plugin SHA, clean tree and preserved tags. C5 is next.
+- [x] Update README/design/spec/decisions/memory and implementation plan. Commit and fast-forward main; implementation 0854a275b31099a68171be11a348ed526ff664c0 is pushed and verified through Git and the GitHub plugin. Fresh c4 includes release notes; verify final main/tag, clean tree and preserved tags after publication. C5 is next. Native-touch follow-up remains a pre-C6 verification item.
 
 ## Test examples and interfaces
 

@@ -6,7 +6,7 @@ Planning: [design](design.md), [specification](spec.md), [decisions](decisions.m
 
 ## Checkpoints
 
-C0 planning and repository; C1 visual canvas; C2 filtering; C2-motion physical swat/gather; C3a hold/drag/Keep/Release; C3b reserve/Spill Again/Undo (complete). C4 retrieval/image-query UI is implemented and verified; next is C5 live Jev and evaluated image features, then navbar/release decisions and C6 verification. See [implementation order](implementation-plan.md) and [C4 plan](c4-plan.md).
+C0 planning and repository; C1 visual canvas; C2 filtering; C2-motion physical swat/gather; C3a hold/drag/Keep/Release; C3b reserve/Spill Again/Undo; C4 retrieval/image-query UI (complete within the documented prototype scope). Next is C5 live Jev and evaluated image features, then navbar/release decisions and C6 verification. See [implementation order](implementation-plan.md) and [C4 plan](c4-plan.md).
 
 Each checkpoint is verified and published separately. No service keys belong in this repository.
 
@@ -44,4 +44,4 @@ C4 adds normal drag-to-search with visible drop-target feedback, a removable sou
 
 Related-photo matching is a metadata/colour prototype: shared meaningful subjects or named-colour histogram overlap of at least 0.7. The source ID is excluded from ordinary results. Semantic visual/style similarity remains C5 work. The provider boundary preserves ready records, provenance, deduplication, eligibility, caps and cancellation; runtime retrieval still uses local fixtures.
 
-C4 evidence: [photo-search verification](design/c4-verification.md), `design/c4-desktop.png`, `design/c4-mobile.png`. 52 tests, typecheck/build, native mouse/keyboard and responsive/full/reduced-motion checks pass. Chrome was unavailable; this checkpoint used the in-app browser, whose native-touch dispatch is unsupported. Mobile viewport checks passed with pointer input; native touch remains unverified for C4. Publication target: fresh `c4` tag; see repository memory for release status.
+C4 evidence: [photo-search verification](design/c4-verification.md), `design/c4-desktop.png`, `design/c4-mobile.png`. 52 tests, typecheck/build, native mouse/keyboard and responsive/full/reduced-motion checks pass. Chrome was unavailable; this checkpoint used the in-app browser, whose native-touch dispatch is unsupported. Mobile viewport checks passed with pointer input; native touch remains unverified for C4. Implementation commit `0854a275b31099a68171be11a348ed526ff664c0` is pushed to main and verified with Git and the GitHub plugin. Checkpoint tag: `c4`, including release notes.

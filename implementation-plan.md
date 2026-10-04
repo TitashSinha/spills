@@ -63,7 +63,7 @@ Files: src/data/photos.json and reserve manifest, scripts/prepare-fixtures.ps1, 
 - [x] Verify repeated spills, sparse/empty results, all-kept/crowded canvases, undo chains, failed loads, and mobile controls. Keep exact copy Keep, Release, Undo, Spill Again. See design/c3b-verification.md; 43 tests, typecheck and build pass.
 - [x] Publish and remotely verify the implementation commit 8e80840e0f4f35049e6e2d621a4fafbbc717ee58 on main through Git and the GitHub plugin; preserve prior tags. Fresh c3b includes the release notes; verify its final SHA after this documentation commit.
 
-### C4 — Retrieval boundary and image-query interaction (implemented and verified, 2026-10-04)
+### C4 — Retrieval boundary and image-query interaction (complete within prototype scope, 2026-10-04)
 
 Files: src/lib/photo-provider.ts, src/lib/photo-provider.test.ts, src/components/search-controls.tsx (new); search.ts, photo-batches.ts, photo-canvas.tsx, spec.md (modify). Any server adapter receives its own focused plan before implementation.
 
@@ -71,7 +71,7 @@ Files: src/lib/photo-provider.ts, src/lib/photo-provider.test.ts, src/components
 - [x] Implement normal drag/drop onto search with visible drop-target feedback, image-ID query, removable thumbnail, clear/text-mode switches, and kept-source preservation. Ctrl drag cannot submit search.
 - [x] Make Spill Again preserve either query mode. Validate search-drop versus ordinary drop, interrupted gestures, source disappearance, empty/failure states, and keyboard equivalents.
 - [x] Document the metadata/colour-based prototype honestly; visual similarity is not complete until C5's feature evaluation. No stock provider, database/storage, uploads or live Jev added. 52 tests, build/typecheck and responsive mouse/keyboard checks pass; see design/c4-verification.md.
-- [ ] Publish c4 and verify remote SHA. Recheck native mobile touch when Chrome is available; the in-app browser supports responsive pointer checks but not touch dispatch.
+- [x] Publish implementation commit 0854a275b31099a68171be11a348ed526ff664c0 and verify remote SHA with Git and the GitHub plugin. Fresh c4 includes final release notes; verify final main/tag after this documentation commit.
 
 ### C5 — Jev and evaluated image features
 
@@ -84,6 +84,7 @@ Files to define in the focused plan: server-only Jev adapter/cache, API route, i
 
 ### Before C6 — Product/deployment decisions
 
+- [ ] Recheck C4 native mobile touch when a capable browser/phone is available; the in-app browser verified responsive pointer behaviour but cannot dispatch native touch.
 - [ ] Discuss and approve navbar contents/placement, then write its focused design/task plan and implement without adding a separate results screen.
 - [ ] Decide persistence contract: session, refresh on same device, or cross-device/account. Implement the selected requirement and recovery/resize checks; do not silently add accounts.
 - [ ] Revisit button naming only if requested; current approved copy stays unchanged.

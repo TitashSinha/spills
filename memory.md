@@ -16,9 +16,11 @@ Titash wants one aesthetic homepage of reusable images, with a central search fi
 
 ## Current state
 
-C0/C1/C2/C2-motion/C3a/C3b and tactile feedback are published. C4 on codex/c4-image-search is implemented and verified with a provider-neutral fixture boundary, typed text/image queries, normal release-to-search, removable source thumbnail, contextual keyboard Search and query-aware Spill Again/Undo. Relatedness is shared meaningful subjects or named-colour histogram overlap >=0.7; source excluded from ordinary matches. It remains a metadata/colour prototype. Database catalogue, evaluated visual/style similarity and live Jev remain unimplemented. C4 final publication is pending.
+C0/C1/C2/C2-motion/C3a/C3b and tactile feedback are published. C4 is implemented, verified and its implementation is published with a provider-neutral fixture boundary, typed text/image queries, normal release-to-search, removable source thumbnail, contextual keyboard Search and query-aware Spill Again/Undo. Relatedness is shared meaningful subjects or named-colour histogram overlap >=0.7; source excluded from ordinary matches. It remains a metadata/colour prototype. Database catalogue, evaluated visual/style similarity and live Jev remain unimplemented.
 
-C3b main/tag were remotely verified at 5adb9ce7b22017aaba2740e6eb5940e4588cfa31 through Git and the GitHub plugin. Its implementation commit is 8e80840e0f4f35049e6e2d621a4fafbbc717ee58. Preserve all published tags; publish C4 under a fresh c4 tag after verification.
+C4 implementation commit 0854a275b31099a68171be11a348ed526ff664c0 was fast-forwarded from codex/c4-image-search to main, pushed and verified through Git and the GitHub plugin. Fresh release tag c4 includes these final notes; resolve its SHA from Git and verify final main/tag after the documentation push. Prior c2-motion/c3a/c3a-feedback/c3b remote hashes remain intact.
+
+C3b main/tag were remotely verified at 5adb9ce7b22017aaba2740e6eb5940e4588cfa31 through Git and the GitHub plugin. Its implementation commit is 8e80840e0f4f35049e6e2d621a4fafbbc717ee58. Preserve all published tags.
 
 Verification: 52 tests, TypeScript and production build pass. C4 browser readback covers native mouse/keyboard, drop highlighting/release/crossing/Ctrl/cancel, kept-source invariance, image-query spills/exact Undo, source absence/error recovery, text mode/clear, failed and stale loads, resize and full/reduced motion. 390 x 844 mobile and 390 x 320 compact pointer/viewport checks pass. Chrome was unavailable; in-app browser native touch dispatch is unsupported, so C4 native touch remains unverified and must be rechecked before C6. Evidence: design/c4-verification.md and desktop/mobile screenshots. The 72 verified fixture dimensions/fingerprints remain covered by tests. Local production server: http://127.0.0.1:3001, exec session 17373; process availability is temporary.
 
@@ -26,7 +28,7 @@ All state is session-local; refresh resets kept photos, reserve admission, spill
 
 ## Continuation
 
-Finish C4 publication, then create the focused C5 plan: verify current official Jev SDK/model/configuration and separately evaluate image-feature retrieval on labelled fixtures. Do not call the current subject/colour matcher semantic visual similarity. Recheck C4 native mobile touch when a capable browser is available. Navbar/release decisions and C6 follow. Refresh/cross-device persistence, provider/API licensing and deployment storage remain undecided. Verify/commit/push/tag every checkpoint, preserving prior published tags. Git transport authenticates; use the GitHub plugin for readback. No CLI authentication or subagent dispatch is needed.
+Next: create the focused C5 plan, verify current official Jev SDK/model/configuration and separately evaluate image-feature retrieval on labelled fixtures. Do not call the current subject/colour matcher semantic visual similarity. Recheck C4 native mobile touch when a capable browser is available. Navbar/release decisions and C6 follow. Refresh/cross-device persistence, provider/API licensing and deployment storage remain undecided. Verify/commit/push/tag every checkpoint, preserving prior published tags. Git transport authenticates; use the GitHub plugin for readback. No CLI authentication or subagent dispatch is needed.
 
 ## Website name
 
