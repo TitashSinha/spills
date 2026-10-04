@@ -120,7 +120,7 @@ export function PhotoCanvas() {
           </AnimatePresence>
         </CanvasInteractionContext.Provider>
       </div>
-      {selected && <div className="photo-actions" role="group" aria-label="Selected photograph actions"
+      {selected && <div key={selected.id} className="photo-actions" role="group" aria-label="Selected photograph actions"
         style={photoActionPosition(selected, viewport, moving ? 98 : 50)}>
         <div className="photo-action-row">
           {selectedKept ? <button type="button" onClick={() => { setArrangementState(state => releasePhoto(state, selected.id)); requestAnimationFrame(() => restorePhotoFocus(selected.id)); }}>Release</button>

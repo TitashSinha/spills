@@ -70,3 +70,6 @@ Website name: **Spills**, approved by Titash. The homepage remains image-first w
 
 
 Photo emphasis: image pixels use 0.86 opacity over ivory paper to make the fully opaque search bar more prominent; borders and shadows retain their depth.
+# Photo options feedback / 2026-10-04
+
+Contextual options arrive with a soft 240 ms pop: 6 px lift, scale 0.94 -> 1.015 -> 1, fading in with a brief shadow lift. Buttons press to scale 0.96 over 100 ms. Reopening or switching photos restarts the entrance; updates within the same panel do not. Reduced motion shows the panel directly. Titash explicitly chose visual feedback only.
