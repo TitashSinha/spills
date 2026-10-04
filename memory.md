@@ -18,7 +18,7 @@ Titash wants one aesthetic homepage of reusable images, with a central search fi
 
 C0/C1/C2/C2-motion/C3a/C3b and tactile feedback are published. C4 is implemented, verified and its implementation is published with a provider-neutral fixture boundary, typed text/image queries, normal release-to-search, removable source thumbnail, contextual keyboard Search and query-aware Spill Again/Undo. Relatedness is shared meaningful subjects or named-colour histogram overlap >=0.7; source excluded from ordinary matches. It remains a metadata/colour prototype. Database catalogue, evaluated visual/style similarity and live Jev remain unimplemented.
 
-C4 implementation commit 0854a275b31099a68171be11a348ed526ff664c0 was fast-forwarded from codex/c4-image-search to main, pushed and verified through Git and the GitHub plugin. Fresh release tag c4 includes these final notes; resolve its SHA from Git and verify final main/tag after the documentation push. Prior c2-motion/c3a/c3a-feedback/c3b remote hashes remain intact.
+C4 implementation commit 0854a275b31099a68171be11a348ed526ff664c0 was fast-forwarded from codex/c4-image-search to main, pushed and verified through Git and the GitHub plugin. Immutable c4 tag points to release notes commit 017ccb7df87325807b726f903e1153cbce360774. A documentation-only follow-up corrects the specification's old continuation line to C5; publish it as c4-notes without moving c4. Verify final main/c4-notes and the preserved c4 SHA after push. Prior c2-motion/c3a/c3a-feedback/c3b remote hashes remain intact.
 
 C3b main/tag were remotely verified at 5adb9ce7b22017aaba2740e6eb5940e4588cfa31 through Git and the GitHub plugin. Its implementation commit is 8e80840e0f4f35049e6e2d621a4fafbbc717ee58. Preserve all published tags.
 
