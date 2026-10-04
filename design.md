@@ -1,7 +1,7 @@
 # Design
 
 Date: 2026-09-30. Updated: 2026-10-04.
-Status: Expanded interactions approved by Titash; C2-motion, C3a and C3b are implemented and verified. Image-drop search is next. Numerical values below are engineering defaults.
+Status: Expanded interactions approved by Titash; C2-motion, C3a, C3b and C4 are implemented and verified within their documented scope. C5 will evaluate image features and integrate Jev. Numerical values below are engineering defaults.
 
 ## Experience
 
@@ -53,6 +53,8 @@ Preserve the approved visual tactile feedback: photo options lift with a 240 ms 
 
 Normal drag onto the search bar highlights a drop target; release there starts image search instead of Keep. Merely crossing the bar must not trigger it. Display the selected photo as a removable thumbnail in the bar, replacing the text query. Retrieve related photos by subject, colour, and visual style. Removing the thumbnail clears image search; entering a text query switches back to text search. Kept source photos remain kept. Relevance requires a separate image-feature mechanism; Jev is not image vision. Restrict the first interaction to existing catalogue photos; arbitrary uploads are outside this change.
 
+C4 uses a soft ivory highlight and outline while the release point is within the actual form. Image mode displays a 44 x 40 px uncropped thumbnail, `Find related photos`, and a remove control. Typing restores text mode and the approved text-search placeholder. Contextual Search is the keyboard equivalent. The action panel is now a single 320 px row capped at viewport minus 24 px, retaining Keep/Release, View and Move pops; this avoids a second row overlapping search on compact-height mobile. Cancelled or Ctrl-held gestures clear feedback without submitting. Image queries currently match metadata and measured colours; visual style relevance remains unevaluated until C5.
+
 ## Hidden free arrangement
 
 Ctrl + primary-button drag moves ordinary photos freely with their current size and scattered rotation. Bring the moved photo above ordinary peers to support overlap and clearing space. It does not preview, automatically Keep, or trigger image search, including when released over the search bar. No visible button, tooltip, or onboarding hint advertises it. The arrangement is temporary: filtering or Spill Again may replace it. Keep is the explicit way to preserve a placement. Ctrl mode is desktop-only; kept photos continue to use their normal repositioning behaviour.
@@ -63,7 +65,7 @@ Empty results: retain the search bar and show a small "No matching photos" messa
 
 ## Next design deliverable
 
-The existing wireframes remain an appearance reference; their old hover/fade interaction notes are superseded by this document. C2-motion, drag/hold, kept layering and Spill Again/Undo have browser evidence under design/. Next validate the image-search drop target on the same homepage. Navbar design remains a separate discussion.
+The existing wireframes remain an appearance reference; their old hover/fade interaction notes are superseded by this document. C2-motion, drag/hold, kept layering, Spill Again/Undo and image-search UI have browser evidence under design/. C4 mobile evidence uses pointer input at mobile dimensions; native touch must be rechecked when a capable browser is available. Navbar design remains a separate discussion.
 
 
 ## Product name

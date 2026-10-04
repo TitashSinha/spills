@@ -1,6 +1,6 @@
 # Product and System Specification
 
-Date: 2026-09-30. Updated: 2026-10-01 after Titash approved the expanded interactions.
+Date: 2026-09-30. Updated: 2026-10-04 after C4 implementation.
 Scope: First working version of a single-screen image discovery website.
 
 ## Product contract
@@ -55,6 +55,10 @@ C3b implementation defaults: 48 initial plus 24 separate CC0 ocean/beach/lake re
 Dropping an existing catalogue photo into search changes query mode to image with that photo's ID. Show a removable thumbnail instead of text; removing it clears, and typing switches to text mode. A kept source photo retains its kept placement. Ordinary drop elsewhere cannot accidentally submit search. Hidden Ctrl dragging never submits search. Search and Spill Again must both respect the image query and reject stale responses.
 
 Implement related-photo retrieval for subject, colour, and visual style using an image-feature adapter distinct from Jev. Evaluate the mechanism on labelled ocean/nature fixtures before selecting a model or service. Metadata/colour-only matching can be an explicitly described intermediate prototype, but does not establish true visual-similarity completion. The former blanket deferral of image features/embeddings is superseded for this feature; model choice and remote processing require a dedicated implementation plan. No arbitrary uploads or model training are in scope.
+
+C4 implements the intermediate prototype. `SearchQuery` is text or an existing image ID; mode-safe keys distinguish text from source identity in batch/Undo state. Related candidates share meaningful tags/title words or have named-colour histogram intersection at least 0.7, excluding the source. Direct search keeps reserve isolation; spill retrieval can select new reserve. Resolve source metadata independently of current visibility and admission so Undo can retain a source query. A failed source yields empty ordinary results and a removable query with a concise notice.
+
+The fixture provider exposes ready records, get/search and abort-aware async retrieve, with a maximum of 72 candidates and existing identity/source/byte deduplication. It is a retrieval boundary, not a deployed API. Captured pointer release coordinates within actual form bounds select image mode; crossing alone, cancellation and Ctrl-held gestures cannot submit. Contextual Search provides keyboard access. Kept-source drops do not record placement changes. Query/mode changes add no Undo entries. Mobile pointer/viewport and compact controls passed; native C4 touch is unverified because the available in-app browser cannot dispatch it. Recheck before C6.
 
 ## Deferred product decisions
 

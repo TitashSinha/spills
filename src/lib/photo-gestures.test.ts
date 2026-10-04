@@ -88,4 +88,15 @@ describe('exclusive photo gestures', () => {
     vi.advanceTimersByTime(750);
     expect(callbacks.onPreview).toHaveBeenCalledTimes(1);
   });
+  it('passes the final release point, including movement after the last move event', () => {
+    const { gesture, callbacks } = setup();
+    gesture.start(pointer);
+    gesture.move({ pointerId: 1, x: 30, y: 30 });
+    gesture.end(1, { x: 200, y: 140 });
+    expect(callbacks.onDrop).toHaveBeenCalledWith(false, { x: 200, y: 140 });
+    gesture.start(pointer);
+    gesture.cancel();
+    gesture.end(1, { x: 200, y: 140 });
+    expect(callbacks.onDrop).toHaveBeenCalledTimes(1);
+  });
 });

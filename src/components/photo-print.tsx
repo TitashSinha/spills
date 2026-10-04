@@ -7,15 +7,19 @@ import type { Placement } from '@/lib/scatter';
 import { createPhotoMotion } from '@/lib/photo-motion';
 import { fitPlacement, uprightPlacement } from '@/lib/canvas-state';
 import { PhotoGesture } from '@/lib/photo-gestures';
+import type { SearchPoint } from '@/lib/search-drop';
 
 export const CanvasInteractionContext = createContext({ viewport: { width: 0, height: 0 }, revision: 0 });
 
-export function PhotoPrint({ photo, placement, onError, reducedMotion, motionSeed, gatherOnMount, kept, onSelect, onPreview, onPlace, onNudge, onGestureStart }: {
+export function PhotoPrint({ photo, placement, onError, reducedMotion, motionSeed, gatherOnMount, kept, onSelect, onPreview, onPlace, onNudge, onGestureStart, onDragTravel, onSearchDrop, onDragEnd }: {
   photo: typeof photos[number]; placement: Placement; onError: () => void; reducedMotion: boolean;
   motionSeed: number; gatherOnMount: boolean;
   kept: boolean; onSelect: (id: string) => void; onPreview: (id: string) => void;
   onPlace: (placement: Placement, free: boolean) => void; onNudge: (id: string, dx: number, dy: number) => void;
   onGestureStart: (cancel: () => void) => void;
+  onDragTravel: (point: SearchPoint, blocked: boolean) => void;
+  onSearchDrop: (id: string, point: SearchPoint, blocked: boolean) => boolean;
+  onDragEnd: () => void;
 }) {
   const { viewport, revision } = useContext(CanvasInteractionContext);
   const [present, safeToRemove] = usePresence();
@@ -32,10 +36,11 @@ export function PhotoPrint({ photo, placement, onError, reducedMotion, motionSee
   const opacity = useMotionValue(gatherOnMount && reducedMotion ? 0 : 1);
   const figure = useRef<HTMLElement>(null);
   const pointerId = useRef<number | null>(null);
+  const pointerBlocked = useRef(false);
   const dragOrigin = useRef<{ point: { x: number; y: number }; placement: Placement } | null>(null);
   const [dragging, setDragging] = useState<'normal' | 'free' | null>(null);
-  const current = useRef({ photo, placement, viewport, kept, onSelect, onPreview, onPlace, onGestureStart });
-  useLayoutEffect(() => { current.current = { photo, placement, viewport, kept, onSelect, onPreview, onPlace, onGestureStart }; });
+  const current = useRef({ photo, placement, viewport, kept, onSelect, onPreview, onPlace, onGestureStart, onDragTravel, onSearchDrop, onDragEnd });
+  useLayoutEffect(() => { current.current = { photo, placement, viewport, kept, onSelect, onPreview, onPlace, onGestureStart, onDragTravel, onSearchDrop, onDragEnd }; });
   const livePlacement = useCallback(() => ({ ...current.current.placement, x: x.get(), y: y.get(), rotation: rotate.get(), width: width.get(), height: height.get() }), [x, y, rotate, width, height]);
   const gesture = useMemo(() => new PhotoGesture({
     onPreview: () => current.current.onPreview(photo.id),
@@ -54,19 +59,27 @@ export function PhotoPrint({ photo, placement, onError, reducedMotion, motionSee
       x.set(picked.x); y.set(picked.y); rotate.set(picked.rotation); width.set(picked.width); height.set(picked.height);
       setDragging(free ? 'free' : 'normal');
     },
-    onDragMove: point => {
+    onDragMove: (point, free) => {
       const origin = dragOrigin.current;
       if (!origin) return;
       x.set(origin.placement.x + point.x - origin.point.x);
       y.set(origin.placement.y + point.y - origin.point.y);
+      current.current.onDragTravel(point, free || pointerBlocked.current);
     },
-    onDrop: free => {
+    onDrop: (free, point) => {
+      const origin = dragOrigin.current;
+      if (point && origin) {
+        x.set(origin.placement.x + point.x - origin.point.x);
+        y.set(origin.placement.y + point.y - origin.point.y);
+      }
       const live = livePlacement();
-      current.current.onPlace(free ? live : fitPlacement(live, current.current.viewport), free);
+      const searched = !!point && current.current.onSearchDrop(photo.id, point, free || pointerBlocked.current);
+      if (!searched) current.current.onPlace(free ? live : fitPlacement(live, current.current.viewport), free);
+      current.current.onDragEnd();
       dragOrigin.current = null;
       setDragging(null);
     },
-    onCancel: () => { dragOrigin.current = null; setDragging(null); },
+    onCancel: () => { dragOrigin.current = null; setDragging(null); current.current.onDragEnd(); },
   }), [photo.id, controls, livePlacement, x, y, rotate, width, height, opacity]);
 
   const cancelGesture = useCallback(() => {
@@ -128,13 +141,18 @@ export function PhotoPrint({ photo, placement, onError, reducedMotion, motionSee
         event.preventDefault();
         current.current.onGestureStart(cancelGesture);
         pointerId.current = event.pointerId;
+        pointerBlocked.current = event.ctrlKey;
         event.currentTarget.setPointerCapture(event.pointerId);
         event.currentTarget.focus({ preventScroll: true });
       }}
-      onPointerMove={event => gesture.move({ pointerId: event.pointerId, x: event.clientX, y: event.clientY })}
+      onPointerMove={event => {
+        if (event.pointerId === pointerId.current) pointerBlocked.current ||= event.ctrlKey;
+        gesture.move({ pointerId: event.pointerId, x: event.clientX, y: event.clientY });
+      }}
       onPointerUp={event => {
         if (event.pointerId !== pointerId.current) return;
-        gesture.end(event.pointerId);
+        pointerBlocked.current ||= event.ctrlKey;
+        gesture.end(event.pointerId, { x: event.clientX, y: event.clientY });
         if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId);
         pointerId.current = null;
       }}

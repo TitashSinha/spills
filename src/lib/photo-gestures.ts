@@ -4,7 +4,7 @@ type Callbacks = {
   onPreview: () => void; onTap: () => void;
   onDragStart: (origin: Point, free: boolean) => void;
   onDragMove: (point: Point, free: boolean) => void;
-  onDrop: (free: boolean) => void; onCancel: () => void;
+  onDrop: (free: boolean, point?: Point) => void; onCancel: () => void;
 };
 
 export class PhotoGesture {
@@ -41,13 +41,15 @@ export class PhotoGesture {
     if (this.phase === 'drag') this.callbacks.onDragMove({ x: pointer.x, y: pointer.y }, this.free);
   }
 
-  end(pointerId: number) {
+  end(pointerId: number, point?: Point) {
     if (pointerId !== this.pointerId) return;
     const phase = this.phase;
     this.clearTimer();
     this.phase = 'idle';
     this.pointerId = null;
-    if (phase === 'drag') this.callbacks.onDrop(this.free);
+    if (phase === 'drag') {
+      if (point) this.callbacks.onDrop(this.free, point); else this.callbacks.onDrop(this.free);
+    }
     else if (phase === 'candidate' && !this.free) this.callbacks.onTap();
   }
 

@@ -81,4 +81,11 @@ describe('photo arrangements', () => {
     for (let i = 0; i < 29; i++) state = keepPhoto(placePhoto(state, { ...a, id: String(i), rotation: 0 }, false), String(i));
     expect(Object.values(state.arrangements).filter(p => p.kept)).toHaveLength(28);
   });
+  it('fits a single-row search action panel on compact mobile without covering search controls', () => {
+    const viewport = { width: 390, height: 320 };
+    const position = photoActionPosition({ ...a, x: 300, y: 200 }, viewport, 98);
+    expect(position.left + 320).toBeLessThanOrEqual(378);
+    expect(position.top).toBeGreaterThanOrEqual(12);
+    expect(position.top + 98 <= 129 || position.top >= 249).toBe(true);
+  });
 });

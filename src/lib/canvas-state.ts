@@ -11,7 +11,8 @@ export function photoActionPosition(photo: Placement, viewport: Viewport, height
   const candidates = [photo.y + photo.height + 10, photo.y - height - 10, 12, viewport.height - height - 12].map(clamp);
   const controlsBottom = viewport.height / 2 + (viewport.width < 1000 ? 89 : 31);
   const top = candidates.find(y => y + height <= viewport.height / 2 - 31 || y >= controlsBottom) ?? 12;
-  return { left: Math.max(12, Math.min(photo.x + photo.width / 2 - 130, viewport.width - 272)), top };
+  const panelWidth = Math.min(320, viewport.width - 24);
+  return { left: Math.max(12, Math.min(photo.x + photo.width / 2 - panelWidth / 2, viewport.width - panelWidth - 12)), top };
 }
 
 export function fitPlacement(placement: Placement, viewport: Viewport): Placement {

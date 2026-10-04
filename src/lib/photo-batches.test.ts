@@ -43,7 +43,7 @@ describe('photo batches', () => {
     const mixed = [...initial, ...reserve, photo('green', 'initial', 'green')];
     const batch = createBatch(mixed.filter(p => p.pool === 'initial'), 20);
     const plan = planSpill(mixed, batch, 'blue', [], batch.baselineIds, 4)!;
-    expect(plan.batch.queryBatch).toEqual({ query: 'blue', ids: plan.ids });
+    expect(plan.batch.queryBatch).toEqual({ query: JSON.stringify({ text: 'blue' }), ids: plan.ids });
     expect(plan.batch.baselineIds).toContain('green');
     expect(plan.batch.baselineIds.every(id => !id.startsWith('r') || plan.batch.admittedIds.includes(id))).toBe(true);
   });

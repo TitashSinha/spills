@@ -5,25 +5,33 @@ import { AnimatePresence, useReducedMotion } from 'motion/react';
 import photos from '@/data/photos.json';
 import reservePhotos from '@/data/reserve-photos.json';
 import { createScatter, type Placement } from '@/lib/scatter';
-import { filterPhotos, normalizeQuery, resultSeed } from '@/lib/search';
+import { isFiltering, queryKey, resultSeed, type SearchQuery } from '@/lib/search';
 import { INITIAL_CANVAS_STATE, MAX_KEPT, composePlacements, fitPlacement, keepPhoto, photoActionPosition, placePhoto, releasePhoto, resetOrdinary, uprightPlacement, type CanvasState } from '@/lib/canvas-state';
-import { createBatch, dedupeCatalogue, eligiblePhotos, planSpill } from '@/lib/photo-batches';
+import { createBatch, dedupeCatalogue, planSpill } from '@/lib/photo-batches';
+import { createFixtureProvider } from '@/lib/photo-provider';
+import { searchDrop, type SearchPoint } from '@/lib/search-drop';
 import { createHistory, recordAction, undoAction, type CanvasSession } from '@/lib/canvas-history';
 import { preloadPhotos, SpillLoader } from '@/lib/photo-preload';
 import { CanvasInteractionContext, PhotoPrint } from './photo-print';
 import { PhotoPreview } from './photo-preview';
+import { SearchControls } from './search-controls';
 
 const catalogue = dedupeCatalogue([...photos, ...reservePhotos]);
+const provider = createFixtureProvider(catalogue);
 
 export function PhotoCanvas() {
   const canvas = useRef<HTMLElement>(null);
   const searchInput = useRef<HTMLInputElement>(null);
+  const searchForm = useRef<HTMLFormElement>(null);
   const spillButton = useRef<HTMLButtonElement>(null);
   const hasComposition = useRef(false);
   const [viewport, setViewport] = useState({ width: 0, height: 0 });
   const [failed, setFailed] = useState<Set<string>>(() => new Set());
   const [query, setQuery] = useState('');
   const [appliedQuery, setAppliedQuery] = useState('');
+  const [imageId, setImageId] = useState<string | null>(null);
+  const [dropTarget, setDropTarget] = useState(false);
+  const activeQuery: SearchQuery = useMemo(() => imageId ? { imageId } : appliedQuery, [imageId, appliedQuery]);
   const [composing, setComposing] = useState(false);
   const [history, setHistory] = useState(() => createHistory({ canvas: INITIAL_CANVAS_STATE, batch: createBatch(photos, 0) }));
   const { canvas: arrangementState, batch } = history.present;
@@ -34,8 +42,8 @@ export function PhotoCanvas() {
   const [spilling, setSpilling] = useState(false);
   const spillLoader = useRef(new SpillLoader());
   const spillRevision = useRef(0);
-  const currentQuery = useRef(appliedQuery);
-  useLayoutEffect(() => { currentQuery.current = appliedQuery; }, [appliedQuery]);
+  const currentQuery = useRef(activeQuery);
+  useLayoutEffect(() => { currentQuery.current = activeQuery; }, [activeQuery]);
   const setArrangementState = useCallback((update: (state: CanvasState) => CanvasState) => {
     setHistory(h => ({ ...h, present: { ...h.present, canvas: update(h.present.canvas) } }));
   }, []);
@@ -50,7 +58,7 @@ export function PhotoCanvas() {
   const activeGesture = useRef<(() => void) | null>(null);
   const reducedMotion = useReducedMotion();
 
-  const cancelActive = useCallback(() => { activeGesture.current?.(); activeGesture.current = null; }, []);
+  const cancelActive = useCallback(() => { activeGesture.current?.(); activeGesture.current = null; setDropTarget(false); }, []);
   const registerGesture = useCallback((cancel: () => void) => {
     cancelSpill();
     if (activeGesture.current !== cancel) activeGesture.current?.();
@@ -75,13 +83,12 @@ export function PhotoCanvas() {
   useEffect(() => { cancelSpill(); }, [viewport, cancelSpill]);
 
   const byId = useMemo(() => new Map(catalogue.map(photo => [photo.id, photo])), []);
-  const eligible = useMemo(() => eligiblePhotos(catalogue, batch.admittedIds).filter(p => !failed.has(p.id)), [batch.admittedIds, failed]);
   const homeLayout = useMemo(() => createScatter(batch.baselineIds.flatMap(id => { const p = byId.get(id); return p && !failed.has(id) ? [p] : []; }), viewport.width, viewport.height, batch.seed), [batch.baselineIds, batch.seed, viewport, byId, failed]);
-  const matches = useMemo(() => filterPhotos(eligible, appliedQuery), [eligible, appliedQuery]);
-  const filtering = /[\p{L}\p{N}]/u.test(appliedQuery);
+  const matches = useMemo(() => provider.search({ query: activeQuery, admittedIds: batch.admittedIds, excludedIds: [...failed] }), [batch.admittedIds, failed, activeQuery]);
+  const filtering = isFiltering(activeQuery);
   const baseWidths = useMemo(() => Object.fromEntries(homeLayout.map(p => [p.id, p.width])), [homeLayout]);
-  const batchMatches = useMemo(() => batch.queryBatch?.query === normalizeQuery(appliedQuery)
-    ? matches.filter(p => batch.queryBatch!.ids.includes(p.id)) : matches, [batch.queryBatch, appliedQuery, matches]);
+  const batchMatches = useMemo(() => batch.queryBatch?.query === queryKey(activeQuery)
+    ? matches.filter(p => batch.queryBatch!.ids.includes(p.id)) : matches, [batch.queryBatch, activeQuery, matches]);
   const ordinaryLayout = useMemo(() => filtering
     ? createScatter(batchMatches, viewport.width, viewport.height, resultSeed(batchMatches.map(p => p.id), batch.seed), { baseWidths })
     : homeLayout, [filtering, batchMatches, batch.seed, viewport, baseWidths, homeLayout]);
@@ -93,7 +100,19 @@ export function PhotoCanvas() {
     cancelSpill();
     cancelActive(); setRevision(r => r + 1); setPreviewId(null); setMoving(false); setNotice('');
     setHistory(h => ({ ...h, present: { canvas: resetOrdinary(h.present.canvas), batch: { ...h.present.batch, queryBatch: null } } }));
-    setQuery(value); if (apply) setAppliedQuery(value);
+    setImageId(null); setQuery(value); if (apply) setAppliedQuery(value);
+  };
+  const searchImage = (id: string) => {
+    if (!byId.has(id) || failed.has(id)) return;
+    cancelSpill(); cancelActive(); setRevision(r => r + 1); setPreviewId(null); setMoving(false); setNotice(''); setComposing(false);
+    setHistory(h => ({ ...h, present: { canvas: { ...resetOrdinary(h.present.canvas), selectedId: null }, batch: { ...h.present.batch, queryBatch: null } } }));
+    setQuery(''); setAppliedQuery(''); setImageId(id);
+    requestAnimationFrame(() => searchInput.current?.focus({ preventScroll: true }));
+  };
+  const dragTravel = (point: SearchPoint, blocked: boolean) => setDropTarget(searchDrop(point, searchForm.current?.getBoundingClientRect() ?? null, blocked));
+  const dropSearch = (id: string, point: SearchPoint, blocked: boolean) => {
+    if (!searchDrop(point, searchForm.current?.getBoundingClientRect() ?? null, blocked) || failed.has(id)) return false;
+    searchImage(id); return true;
   };
   const clear = () => { changeQuery(''); searchInput.current?.focus(); };
   const selectPhoto = useCallback((id: string) => { setArrangementState(state => ({ ...state, selectedId: id })); setMoving(false); setNotice(''); }, []);
@@ -133,6 +152,7 @@ export function PhotoCanvas() {
     cancelActive(); setRevision(r => r + 1); setFailed(previous => new Set(previous).add(id));
     setArrangementState(state => releasePhoto(state, id));
     setPreviewId(previous => previous === id ? null : previous);
+    if (imageId === id) setNotice('This search photo is unavailable. Remove it or type a new search.');
   };
 
   const spill = async () => {
@@ -140,16 +160,20 @@ export function PhotoCanvas() {
     const keptIds = Object.values(arrangementState.arrangements).filter(p => p.kept).map(p => p.id);
     const capacity = (viewport.width < 640 ? 28 : 48) - keptIds.length;
     if (capacity <= 0) { setNotice('Release a kept photo to make room.'); return; }
-    const plan = planSpill(catalogue.filter(p => !failed.has(p.id)), batch, appliedQuery, keptIds, layout.filter(p => !keptIds.includes(p.id)).map(p => p.id), capacity);
+    const plan = planSpill(catalogue.filter(p => !failed.has(p.id)), batch, activeQuery, keptIds, layout.filter(p => !keptIds.includes(p.id)).map(p => p.id), capacity);
     if (!plan) { setNotice('No more matching photos for this search.'); return; }
     const operation = ++spillRevision.current;
     const restoreSpillFocus = document.activeElement === spillButton.current;
-    const queryAtStart = appliedQuery;
+    const queryAtStart = activeQuery;
     const next: CanvasSession = { canvas: { ...resetOrdinary(arrangementState), selectedId: null }, batch: plan.batch };
     setSpilling(true);
     try {
       const required = [...new Set([...plan.ids, ...plan.batch.baselineIds])].map(id => byId.get(id)!);
-      const ready = await spillLoader.current.run(next, signal => preloadPhotos(required, signal));
+      const ready = await spillLoader.current.run(next, async signal => {
+        const retrieved = await provider.retrieve({ query: queryAtStart, admittedIds: batch.admittedIds, purpose: 'spill', excludedIds: [...failed], signal });
+        if (plan.ids.some(id => !retrieved.some(photo => photo.id === id))) throw new Error('Incomplete photo retrieval');
+        await preloadPhotos(required, signal);
+      });
       if (!ready || operation !== spillRevision.current) return;
       setHistory(h => recordAction(h, ready, queryAtStart));
       if (plan.status === 'exhausted') setNotice('You’ve seen all matching photos. Spilled them again.');
@@ -165,7 +189,7 @@ export function PhotoCanvas() {
   };
   const undo = () => {
     cancelSpill(); cancelActive(); setRevision(r => r + 1); setPreviewId(null); setMoving(false); setNotice('');
-    setHistory(h => undoAction(h, appliedQuery)); searchInput.current?.focus();
+    setHistory(h => undoAction(h, activeQuery)); searchInput.current?.focus();
   };
 
   return (
@@ -179,6 +203,7 @@ export function PhotoCanvas() {
               motionSeed={motionSeed} gatherOnMount={hasComposition.current}
               reducedMotion={!!reducedMotion} kept={!!arrangementState.arrangements[placement.id]?.kept}
               onSelect={selectPhoto} onPreview={openPreview} onPlace={arrange} onNudge={nudge} onGestureStart={registerGesture}
+              onDragTravel={dragTravel} onSearchDrop={dropSearch} onDragEnd={() => setDropTarget(false)}
               onError={() => failPhoto(placement.id)} />)}
           </AnimatePresence>
         </CanvasInteractionContext.Provider>
@@ -190,6 +215,7 @@ export function PhotoCanvas() {
             : <button type="button" onClick={keepSelected}>Keep</button>}
           <button type="button" onClick={() => openPreview(selected.id)}>View</button>
           <button type="button" aria-expanded={moving} onClick={() => setMoving(value => !value)}>Move</button>
+          <button type="button" className="photo-search-action" onClick={() => searchImage(selected.id)}>Search</button>
           <button type="button" className="dismiss-actions" aria-label="Dismiss photo actions" onClick={() => setArrangementState(state => ({ ...state, selectedId: null }))}>×</button>
         </div>
         {moving && <div className="photo-move-row">
@@ -200,17 +226,8 @@ export function PhotoCanvas() {
         </div>}
       </div>}
       <div className="search-position">
-        <form role="search" className="search-field" onSubmit={event => event.preventDefault()}>
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
-          <label htmlFor="photo-search" className="sr-only">Search photographs</label>
-          <input ref={searchInput} id="photo-search" type="search" autoComplete="off" spellCheck={false} placeholder="What do you have in mind?"
-            value={query} maxLength={120} onChange={event => changeQuery(event.target.value, !composing)}
-            onCompositionStart={() => setComposing(true)} onCompositionEnd={event => { setComposing(false); changeQuery(event.currentTarget.value); }}
-            onKeyDown={event => { if (event.key === 'Escape') clear(); }} />
-          {query && <button className="clear-search" type="button" aria-label="Clear search" onClick={clear}>
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 7 10 10M17 7 7 17"/></svg>
-          </button>}
-        </form>
+        <SearchControls inputRef={searchInput} formRef={searchForm} text={query} source={imageId ? byId.get(imageId) : undefined} dropTarget={dropTarget} composing={composing}
+          onText={changeQuery} onComposing={setComposing} onClear={clear} onImageError={failPhoto} />
         <div className="canvas-controls" role="group" aria-label="Canvas controls">
           <button ref={spillButton} type="button" className="spill-again" disabled={spilling || composing || !viewport.width} aria-busy={spilling} onClick={() => void spill()}>{spilling && <span className="spill-spinner" aria-hidden="true" />}Spill Again</button>
           <button type="button" disabled={!history.past.length} onClick={undo}>Undo</button>

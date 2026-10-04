@@ -1,4 +1,4 @@
-import { filterPhotos, normalizeQuery, resultSeed } from './search';
+import { filterQueryPhotos, isFiltering, queryKey, resultSeed, type SearchQuery } from './search';
 
 export type BatchState = {
   seed: number;
@@ -32,22 +32,23 @@ export function createBatch(initial: Identity[], seed: number): BatchState {
   return { seed, baselineIds, admittedIds: [], recentIds: baselineIds, queryBatch: null };
 }
 
-export function planSpill<T extends Candidate>(catalogue: T[], batch: BatchState, query: string, keptIds: string[], currentIds: string[], limit: number): SpillPlan | null {
+export function planSpill<T extends Candidate>(catalogue: T[], batch: BatchState, query: SearchQuery, keptIds: string[], currentIds: string[], limit: number): SpillPlan | null {
   if (limit <= 0) return null;
   const kept = new Set(keptIds), current = new Set(currentIds), recent = new Set(batch.recentIds), admitted = new Set(batch.admittedIds);
-  const candidates = filterPhotos(dedupeCatalogue(catalogue).filter(p => !kept.has(p.id)), query);
+  const unique = dedupeCatalogue(catalogue);
+  const candidates = filterQueryPhotos(unique.filter(p => !kept.has(p.id)), query, unique);
   if (!candidates.length) return null;
   const seed = (batch.seed + 0x9e3779b9) >>> 0;
   const rank = (id: string) => current.has(id) ? 3 : recent.has(id) ? 2 : admitted.has(id) ? 1 : 0;
   const ids = seededIds(candidates.map(p => p.id), seed).sort((a, b) => rank(a) - rank(b)).slice(0, Math.min(72, limit));
   const selected = new Set(ids);
   const admittedIds = [...new Set([...batch.admittedIds, ...candidates.filter(p => p.pool === 'reserve' && selected.has(p.id)).map(p => p.id)])];
-  const filtering = /[\p{L}\p{N}]/u.test(query);
+  const filtering = isFiltering(query);
   const baselineIds = filtering
     ? seededIds(eligiblePhotos(catalogue, admittedIds).filter(p => !kept.has(p.id)).map(p => p.id), seed).slice(0, 48)
     : ids;
   return {
     ids, status: ids.some(id => !current.has(id)) ? 'new' : 'exhausted',
-    batch: { seed, baselineIds, admittedIds, recentIds: [...ids, ...batch.recentIds.filter(id => !selected.has(id))].slice(0, 144), queryBatch: filtering ? { query: normalizeQuery(query), ids } : null },
+    batch: { seed, baselineIds, admittedIds, recentIds: [...ids, ...batch.recentIds.filter(id => !selected.has(id))].slice(0, 144), queryBatch: filtering ? { query: queryKey(query), ids } : null },
   };
 }

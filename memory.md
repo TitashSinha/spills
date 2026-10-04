@@ -6,7 +6,7 @@ This is repository-local working memory, not the user's global Codex memory.
 
 ## User intent
 
-Titash wants one aesthetic homepage of reusable images, with a central search field. The approved direction resembles photographs thrown on a floor: rotated, overlapping, and physically layered. Updated interaction: stationary 750 ms primary-button/touch hold previews; movement instead drags. Hover no longer opens a preview. C2-motion, C3a and C3b are implemented, including visual tactile button pops without vibration or audio.
+Titash wants one aesthetic homepage of reusable images, with a central search field. The approved direction resembles photographs thrown on a floor: rotated, overlapping, and physically layered. Updated interaction: stationary 750 ms primary-button/touch hold previews; movement instead drags. Hover no longer opens a preview. C2-motion through C4 are implemented, including visual tactile button pops without vibration or audio and photo-drop search.
 
 ## Approved references and correction
 
@@ -16,17 +16,17 @@ Titash wants one aesthetic homepage of reusable images, with a central search fi
 
 ## Current state
 
-C0/C1/C2/C2-motion/C3a and tactile feedback are published. C3b adds 24 verified CC0 ocean/beach/lake reserve fixtures to the 48 initial photos, atomic Spill Again, and 20-snapshot Undo. Initial/direct search excludes reserve until a successful spill selects it. Spills favour alternatives, preserve kept geometry, and record a separate unfiltered clear baseline. Undo retains the current query, restores admission/batch/history state, and reflows ordinary photos if the query changed. Database catalogue, image-drop search, and Jev remain unimplemented.
+C0/C1/C2/C2-motion/C3a/C3b and tactile feedback are published. C4 on codex/c4-image-search is implemented and verified with a provider-neutral fixture boundary, typed text/image queries, normal release-to-search, removable source thumbnail, contextual keyboard Search and query-aware Spill Again/Undo. Relatedness is shared meaningful subjects or named-colour histogram overlap >=0.7; source excluded from ordinary matches. It remains a metadata/colour prototype. Database catalogue, evaluated visual/style similarity and live Jev remain unimplemented. C4 final publication is pending.
 
-C3b implementation commit 8e80840e0f4f35049e6e2d621a4fafbbc717ee58 was fast-forwarded from codex/c3b-spill-undo into main, pushed, and remotely verified through Git and the GitHub plugin. Release tag c3b includes the final documentation commit; resolve its SHA from Git rather than treating the implementation SHA as the tag. Prior c2-motion/c3a/c3a-feedback remote hashes remain intact. Verify final main/tag after publishing these release notes.
+C3b main/tag were remotely verified at 5adb9ce7b22017aaba2740e6eb5940e4588cfa31 through Git and the GitHub plugin. Its implementation commit is 8e80840e0f4f35049e6e2d621a4fafbbc717ee58. Preserve all published tags; publish C4 under a fresh c4 tag after verification.
 
-Verification: 43 tests, TypeScript and production build pass. C3b browser readback covers desktop/native touch/keyboard, repeated/query spills, fixed kept photos, exact Undo chains, stale/failed loads, empty/exhausted results, all-kept mobile capacity, compact-height controls, resize and full/reduced motion. Actual-file dimensions and SHA-256 assertions pass for all 72 fixtures. Evidence: design/c3b-verification.md and desktop/mobile screenshots; earlier C3a evidence remains historical. Local production server: http://127.0.0.1:3001, exec session 13126; process availability is temporary.
+Verification: 52 tests, TypeScript and production build pass. C4 browser readback covers native mouse/keyboard, drop highlighting/release/crossing/Ctrl/cancel, kept-source invariance, image-query spills/exact Undo, source absence/error recovery, text mode/clear, failed and stale loads, resize and full/reduced motion. 390 x 844 mobile and 390 x 320 compact pointer/viewport checks pass. Chrome was unavailable; in-app browser native touch dispatch is unsupported, so C4 native touch remains unverified and must be rechecked before C6. Evidence: design/c4-verification.md and desktop/mobile screenshots. The 72 verified fixture dimensions/fingerprints remain covered by tests. Local production server: http://127.0.0.1:3001, exec session 17373; process availability is temporary.
 
-All state is session-local; refresh resets kept photos, reserve admission, spills and Undo. Keep limit is 28 (engineering default); resize fits displayed kept geometry without overwriting saved dimensions. Ordinary manual arrangements reset on query edits. Spill controls sit below search on compact screens, and contextual controls avoid both regions. Canvas overflow:clip prevents focus scrolling. Default browser reduced-motion preference reports true. Viewport/media/network overrides were reset after verification; do not change OS settings.
+All state is session-local; refresh resets kept photos, reserve admission, spills, query and Undo. Keep limit is 28 (engineering default); resize fits displayed kept geometry without overwriting saved dimensions. Ordinary manual arrangements reset on query/mode edits. Initial/direct search still excludes unadmitted reserve; successful spills may admit it. Query/preview changes do not enter Undo. Kept photo drops into search do not commit changed geometry. Spill controls sit below search on compact screens; the wider single-row action panel avoids them. Canvas overflow:clip prevents focus scrolling. In-app preview tab 1/browser 2 was reloaded to clean home; viewport/media/network overrides and the injected missing-thumbnail test mutation were reset. Do not change OS settings.
 
 ## Continuation
 
-Next: create the focused C4 plan for provider-neutral retrieval and image-drop search UI. C5 adds live Jev plus evaluated image features; navbar/release decisions and C6 follow. Refresh/cross-device persistence, provider/API licensing and deployment storage remain undecided. Verify/commit/push/tag every checkpoint, preserving prior published tags. Git transport authenticates; use the GitHub plugin for readback. No CLI authentication or subagent dispatch is needed.
+Finish C4 publication, then create the focused C5 plan: verify current official Jev SDK/model/configuration and separately evaluate image-feature retrieval on labelled fixtures. Do not call the current subject/colour matcher semantic visual similarity. Recheck C4 native mobile touch when a capable browser is available. Navbar/release decisions and C6 follow. Refresh/cross-device persistence, provider/API licensing and deployment storage remain undecided. Verify/commit/push/tag every checkpoint, preserving prior published tags. Git transport authenticates; use the GitHub plugin for readback. No CLI authentication or subagent dispatch is needed.
 
 ## Website name
 
@@ -66,7 +66,7 @@ C2 published: commit f904fa7bb32122f1e428d177cf271d876cad509d on main, tagged c2
 
 ## Approved expanded scope / 2026-10-01
 
-Titash requested MD updates after approving the discussed list and Ctrl-drag addition. Motion item 1 was implemented on 2026-10-02. Items 2, 3 and 8 were implemented in C3a; items 4, 5 and 7 are implemented and verified in C3b. Items 6 and 9 remain future work.
+Titash requested MD updates after approving the discussed list and Ctrl-drag addition. Motion item 1 was implemented on 2026-10-02. Items 2, 3 and 8 were implemented in C3a; items 4, 5 and 7 in C3b. Item 6's UI and metadata/colour prototype are implemented in C4; evaluated visual features remain C5. Item 9 remains future work.
 
 1. Swat non-matches out of frame; gather arrivals from varied edges; let survivors glide/enlarge/rotate with unsynchronized timing. Rapid typing redirects current motion.
 2. Stationary 750 ms mouse/touch hold previews; movement cancels it and drags. Keyboard preview, focus, Escape/backdrop, and cancellation remain required.
@@ -78,7 +78,7 @@ Titash requested MD updates after approving the discussed list and Ctrl-drag add
 8. Ctrl + primary-button drag secretly rearranges ordinary photos, preserving size/rotation and raising above ordinary peers. No preview, automatic Keep, image query, or public hint. Temporary placement may reset on filtering/Spill Again.
 9. Navbar required but awaiting design discussion. Final action naming, refresh/cross-device persistence, production API/provider licensing, and storage remain deferred. Continue against local verified fixtures.
 
-Documentation order: design.md and spec.md define the contract; decisions.md records superseded requirements; implementation-plan.md orders checkpoints. c2-motion-plan.md, c3a-plan.md and c3b-plan.md record implemented work; create a focused C4 plan next. c2-plan.md and existing wireframes remain historical evidence with supersession notes. Older continuation/server/fixture counts below are historical and superseded by Current state above.
+Documentation order: design.md and spec.md define the contract; decisions.md records superseded requirements; implementation-plan.md orders checkpoints. c2-motion-plan.md, c3a-plan.md, c3b-plan.md and c4-plan.md record implemented work; create a focused C5 plan next. c2-plan.md and existing wireframes remain historical evidence with supersession notes. Older continuation/server/fixture counts below are historical and superseded by Current state above.
 
 ## C2-motion verification / 2026-10-02
 
