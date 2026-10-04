@@ -1,7 +1,7 @@
 # Design
 
-Date: 2026-09-30. Updated: 2026-10-01.
-Status: Expanded interactions approved by Titash; implementation starts with the C2 motion revision. Numerical values below are engineering defaults to validate in the browser.
+Date: 2026-09-30. Updated: 2026-10-04.
+Status: Expanded interactions approved by Titash; C2-motion, C3a and C3b are implemented and verified. Image-drop search is next. Numerical values below are engineering defaults.
 
 ## Experience
 
@@ -45,6 +45,10 @@ C3a defaults: up to 28 kept photos, matching the smallest canvas cap; they consu
 
 Put Spill Again beside the search field. It replaces unkept photos with another selection matching the current text or image query; an empty query samples the general collection. Change the selection as well as its layout, avoid recently shown IDs where alternatives exist, and never duplicate a photo or replace a kept photo. If alternatives are exhausted, reuse available photos honestly. Record the latest unfiltered spill as the clear-search baseline. Undo reverses canvas actions; initial scope is completed drag, Keep, Release, and Spill Again, using bounded session history. Query typing and opening/closing a preview are not undo steps. Exact copy remains Keep, Release, Undo, and Spill Again; naming refinements are deferred.
 
+C3b implementation: compact 40 px Spill Again/Undo controls sit beside search from 1000 px viewport width and below it on narrower screens. Contextual photo actions avoid both regions. Preload retains the old wall, with one concise status message; successful spills use existing gather/swat motion. Disabled/loading and focus states remain visible. Desktop spills contain up to 48 photos, mobile 28, including kept photos; direct searches can show up to 72 on desktop. Undo holds 20 session snapshots and retains the current query. Image-query behaviour remains C4 work.
+
+Preserve the approved visual tactile feedback: photo options lift with a 240 ms pop, and individual Keep/Release, View and Move buttons pop over 200 ms with short staggered arrivals. Buttons depress subtly when pressed. Reduced motion skips these entrances; no vibration or sound is used.
+
 ## Search using a photo
 
 Normal drag onto the search bar highlights a drop target; release there starts image search instead of Keep. Merely crossing the bar must not trigger it. Display the selected photo as a removable thumbnail in the bar, replacing the text query. Retrieve related photos by subject, colour, and visual style. Removing the thumbnail clears image search; entering a text query switches back to text search. Kept source photos remain kept. Relevance requires a separate image-feature mechanism; Jev is not image vision. Restrict the first interaction to existing catalogue photos; arbitrary uploads are outside this change.
@@ -59,7 +63,7 @@ Empty results: retain the search bar and show a small "No matching photos" messa
 
 ## Next design deliverable
 
-The existing wireframes remain an appearance reference; their old hover/fade interaction notes are superseded by this document. Validate C2 swat/gather motion in a browser first, then validate drag/hold, kept layering, Spill Again, and the image-search drop target on the same homepage. Navbar design remains a separate discussion.
+The existing wireframes remain an appearance reference; their old hover/fade interaction notes are superseded by this document. C2-motion, drag/hold, kept layering and Spill Again/Undo have browser evidence under design/. Next validate the image-search drop target on the same homepage. Navbar design remains a separate discussion.
 
 
 ## Product name

@@ -16,7 +16,7 @@ describe('photo arrangements', () => {
         expect(position.left + 260).toBeLessThanOrEqual(viewport.width - 12);
         expect(position.top).toBeGreaterThanOrEqual(12);
         expect(position.top + 98).toBeLessThanOrEqual(viewport.height - 12);
-        expect(position.top + 98 <= viewport.height / 2 - 31 || position.top >= viewport.height / 2 + 31).toBe(true);
+        expect(position.top + 98 <= viewport.height / 2 - 31 || position.top >= viewport.height / 2 + (viewport.width < 1000 ? 89 : 31)).toBe(true);
       }
     }
   });

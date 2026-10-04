@@ -9,7 +9,8 @@ export const MAX_KEPT = 28;
 export function photoActionPosition(photo: Placement, viewport: Viewport, height: number) {
   const clamp = (y: number) => Math.max(12, Math.min(y, viewport.height - height - 12));
   const candidates = [photo.y + photo.height + 10, photo.y - height - 10, 12, viewport.height - height - 12].map(clamp);
-  const top = candidates.find(y => y + height <= viewport.height / 2 - 31 || y >= viewport.height / 2 + 31) ?? 12;
+  const controlsBottom = viewport.height / 2 + (viewport.width < 1000 ? 89 : 31);
+  const top = candidates.find(y => y + height <= viewport.height / 2 - 31 || y >= controlsBottom) ?? 12;
   return { left: Math.max(12, Math.min(photo.x + photo.width / 2 - 130, viewport.width - 272)), top };
 }
 

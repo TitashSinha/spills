@@ -1,0 +1,53 @@
+import { filterPhotos, normalizeQuery, resultSeed } from './search';
+
+export type BatchState = {
+  seed: number;
+  baselineIds: string[];
+  admittedIds: string[];
+  recentIds: string[];
+  queryBatch: { query: string; ids: string[] } | null;
+};
+type Identity = { id: string; pool: string; source?: string; fingerprint?: string };
+type Candidate = Identity & { title: string; tags: string[]; colours?: Partial<Record<string, number>> };
+export type SpillPlan = { ids: string[]; batch: BatchState; status: 'new' | 'exhausted' };
+
+const seededIds = (ids: string[], seed: number) => [...new Set(ids)].sort((a, b) => resultSeed([a], seed) - resultSeed([b], seed) || a.localeCompare(b));
+
+export function dedupeCatalogue<T extends Identity>(photos: T[]): T[] {
+  const ids = new Set<string>(), sources = new Set<string>(), hashes = new Set<string>();
+  return photos.filter(photo => {
+    if (ids.has(photo.id) || (photo.source && sources.has(photo.source)) || (photo.fingerprint && hashes.has(photo.fingerprint))) return false;
+    ids.add(photo.id); if (photo.source) sources.add(photo.source); if (photo.fingerprint) hashes.add(photo.fingerprint);
+    return true;
+  });
+}
+
+export function eligiblePhotos<T extends Identity>(photos: T[], admitted: string[]): T[] {
+  const ids = new Set(admitted);
+  return dedupeCatalogue(photos).filter(photo => photo.pool === 'initial' || ids.has(photo.id));
+}
+
+export function createBatch(initial: Identity[], seed: number): BatchState {
+  const baselineIds = seededIds(initial.filter(p => p.pool === 'initial').map(p => p.id), seed).slice(0, 48);
+  return { seed, baselineIds, admittedIds: [], recentIds: baselineIds, queryBatch: null };
+}
+
+export function planSpill<T extends Candidate>(catalogue: T[], batch: BatchState, query: string, keptIds: string[], currentIds: string[], limit: number): SpillPlan | null {
+  if (limit <= 0) return null;
+  const kept = new Set(keptIds), current = new Set(currentIds), recent = new Set(batch.recentIds), admitted = new Set(batch.admittedIds);
+  const candidates = filterPhotos(dedupeCatalogue(catalogue).filter(p => !kept.has(p.id)), query);
+  if (!candidates.length) return null;
+  const seed = (batch.seed + 0x9e3779b9) >>> 0;
+  const rank = (id: string) => current.has(id) ? 3 : recent.has(id) ? 2 : admitted.has(id) ? 1 : 0;
+  const ids = seededIds(candidates.map(p => p.id), seed).sort((a, b) => rank(a) - rank(b)).slice(0, Math.min(72, limit));
+  const selected = new Set(ids);
+  const admittedIds = [...new Set([...batch.admittedIds, ...candidates.filter(p => p.pool === 'reserve' && selected.has(p.id)).map(p => p.id)])];
+  const filtering = /[\p{L}\p{N}]/u.test(query);
+  const baselineIds = filtering
+    ? seededIds(eligiblePhotos(catalogue, admittedIds).filter(p => !kept.has(p.id)).map(p => p.id), seed).slice(0, 48)
+    : ids;
+  return {
+    ids, status: ids.some(id => !current.has(id)) ? 'new' : 'exhausted',
+    batch: { seed, baselineIds, admittedIds, recentIds: [...ids, ...batch.recentIds.filter(id => !selected.has(id))].slice(0, 144), queryBatch: filtering ? { query: normalizeQuery(query), ids } : null },
+  };
+}

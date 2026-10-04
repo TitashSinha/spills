@@ -3,8 +3,8 @@
     "id": "177649003",
     "title": "A view of the ocean with two large rocks sticking out of the water. Twelve apostles australia sea",
     "src": "/photos/177649003.jpg",
-    "width": 640,
-    "height": 426,
+    "width": 960,
+    "height": 638,
     "creator": "Unknown authorUnknown author",
     "source": "https://commons.wikimedia.org/wiki/File:A_view_of_the_ocean_with_two_large_rocks_sticking_out_of_the_water._Twelve_apostles_australia_sea.jpg",
     "license": "CC0",
@@ -26,14 +26,16 @@
       "black": 0.0056,
       "white": 0.0004,
       "grey": 0.2749
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "de04fe24cde78a6af3810fa01cd17ec31ea4b32cc035afac6060ee664adf8f37"
   },
   {
     "id": "186421166",
     "title": "Early Sunset Over Hill And Ocean, New South Wales, Australia",
     "src": "/photos/186421166.jpg",
-    "width": 640,
-    "height": 314,
+    "width": 960,
+    "height": 471,
     "creator": "Lunaseeker",
     "source": "https://commons.wikimedia.org/wiki/File:Early_Sunset_Over_Hill_And_Ocean,_New_South_Wales,_Australia.jpg",
     "license": "CC0",
@@ -55,14 +57,16 @@
       "black": 0.1094,
       "white": 0,
       "grey": 0.252
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "2d72fc419135299a97516197fb2297efaa6744c3deee7728468841d5d59ab809"
   },
   {
     "id": "95264363",
     "title": "Ocean Splashing on Rocks",
     "src": "/photos/95264363.jpg",
-    "width": 640,
-    "height": 425,
+    "width": 960,
+    "height": 638,
     "creator": "Wonderlane",
     "source": "https://commons.wikimedia.org/wiki/File:Ocean_Splashing_on_Rocks.jpg",
     "license": "CC0",
@@ -84,14 +88,16 @@
       "black": 0.2481,
       "white": 0.0119,
       "grey": 0.3225
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "f3efd84b06b247590c37dd657b610f61a46f23a1f0ba4b29a1806e328ad6f83b"
   },
   {
     "id": "105447389",
     "title": "Punta-Tuna-Beach-Ocean-Sky",
     "src": "/photos/105447389.jpg",
-    "width": 640,
-    "height": 427,
+    "width": 960,
+    "height": 640,
     "creator": "BrickLightning",
     "source": "https://commons.wikimedia.org/wiki/File:Punta-Tuna-Beach-Ocean-Sky.jpg",
     "license": "CC0",
@@ -113,14 +119,16 @@
       "black": 0.0894,
       "white": 0.0098,
       "grey": 0.0585
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "8e1c4a421a9ea7b800253b8a00f3a2d7df7c83418ffedf273bde5c23046f1d6b"
   },
   {
     "id": "148309323",
     "title": "View of Atlantic Ocean from Beta Beach in Bakoven, Cape Town",
     "src": "/photos/148309323.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "Upjav",
     "source": "https://commons.wikimedia.org/wiki/File:View_of_Atlantic_Ocean_from_Beta_Beach_in_Bakoven,_Cape_Town.jpg",
     "license": "CC0",
@@ -142,14 +150,16 @@
       "black": 0.0365,
       "white": 0.0192,
       "grey": 0.4688
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "115d89a8962150cbceac9a6ee7679b73c9318f7ecdec42a49ccf55cf5409c0ad"
   },
   {
     "id": "105447177",
     "title": "Yabucoa-Evening-Ocean-Clouds-Left",
     "src": "/photos/105447177.jpg",
-    "width": 640,
-    "height": 427,
+    "width": 960,
+    "height": 640,
     "creator": "BrickLightning",
     "source": "https://commons.wikimedia.org/wiki/File:Yabucoa-Evening-Ocean-Clouds-Left.jpg",
     "license": "CC0",
@@ -171,14 +181,16 @@
       "black": 0.2282,
       "white": 0.0022,
       "grey": 0.6061
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "4409bcc6d2b278248b025cfe850e61c8198e2adf928f28ea89e3abbbecbd85d8"
   },
   {
     "id": "105447179",
     "title": "Yabucoa-Evening-Ocean-Clouds-Right",
     "src": "/photos/105447179.jpg",
-    "width": 640,
-    "height": 427,
+    "width": 960,
+    "height": 640,
     "creator": "BrickLightning",
     "source": "https://commons.wikimedia.org/wiki/File:Yabucoa-Evening-Ocean-Clouds-Right.jpg",
     "license": "CC0",
@@ -200,14 +212,16 @@
       "black": 0.2227,
       "white": 0.0022,
       "grey": 0.5977
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "7f78b295a4b55d6a3699d5020ce116c2d2927159d9432f29b75c201202e40f05"
   },
   {
     "id": "96034639",
     "title": "Antelope Mountain Utah 2020",
     "src": "/photos/96034639.jpg",
-    "width": 640,
-    "height": 425,
+    "width": 960,
+    "height": 638,
     "creator": "Jstuby",
     "source": "https://commons.wikimedia.org/wiki/File:Antelope_Mountain_Utah_2020.jpg",
     "license": "CC0",
@@ -229,14 +243,16 @@
       "black": 0.0019,
       "white": 0.0618,
       "grey": 0.8932
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "3ca77ecbdb13a823e6a2a629cfb218d81582189af4e4c9b4ab72439f4e1f6fc6"
   },
   {
     "id": "173484907",
     "title": "Black Rock Mountain (Distant)",
     "src": "/photos/173484907.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "Hungry403",
     "source": "https://commons.wikimedia.org/wiki/File:Black_Rock_Mountain_(Distant).jpg",
     "license": "CC0",
@@ -258,14 +274,16 @@
       "black": 0,
       "white": 0.0322,
       "grey": 0.2253
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "6c755dc3eff940745123869e21a02e522e1c4e8449dd5fb48e25be066d4798a5"
   },
   {
     "id": "190803153",
     "title": "Juju mountain niger",
     "src": "/photos/190803153.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "Samsonopaluwa",
     "source": "https://commons.wikimedia.org/wiki/File:Juju_mountain_niger.jpg",
     "license": "CC0",
@@ -287,14 +305,16 @@
       "black": 0.0039,
       "white": 0.0837,
       "grey": 0.2158
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "5cea927fd4d661de306990bd5a1c42558b1cafced8e30b4ec9a83f1edc446ec6"
   },
   {
     "id": "65502127",
     "title": "Krigsgiljan at Loddebo",
     "src": "/photos/65502127.jpg",
-    "width": 640,
-    "height": 221,
+    "width": 960,
+    "height": 332,
     "creator": "W.carter",
     "source": "https://commons.wikimedia.org/wiki/File:Krigsgiljan_at_Loddebo.jpg",
     "license": "CC0",
@@ -316,14 +336,16 @@
       "black": 0.0007,
       "white": 0.2692,
       "grey": 0.1357
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "6fef8a38e5a4e82ea42b674fecb1eca86610b3f9cb05c127a13e602a1459c43e"
   },
   {
     "id": "175371277",
     "title": "Mountain in the Badacsony mountain range",
     "src": "/photos/175371277.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "Deltapug",
     "source": "https://commons.wikimedia.org/wiki/File:Mountain_in_the_Badacsony_mountain_range.jpg",
     "license": "CC0",
@@ -345,14 +367,16 @@
       "black": 0,
       "white": 0,
       "grey": 0.1387
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "823a48813188e5a438e571b8287880ea9dc61a778a8b5b2c003077fccb8a24dd"
   },
   {
     "id": "35906396",
     "title": "Watch tower of the dam, Embalse de los Bermejales, Andalusia, Spain",
     "src": "/photos/35906396.jpg",
-    "width": 640,
-    "height": 962,
+    "width": 960,
+    "height": 1443,
     "creator": "Jebulon",
     "source": "https://commons.wikimedia.org/wiki/File:Watch_tower_of_the_dam,_Embalse_de_los_Bermejales,_Andalusia,_Spain.jpg",
     "license": "CC0",
@@ -374,14 +398,16 @@
       "black": 0,
       "white": 0.0113,
       "grey": 0.0687
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "fcd5d3a5fac71f65924fe48b0cce723b113d0c0bbcc89c289cd91358ef5631a8"
   },
   {
     "id": "193804034",
     "title": "Wright Mountain, San Gabriel Mountain Range, California",
     "src": "/photos/193804034.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "Mojavellama",
     "source": "https://commons.wikimedia.org/wiki/File:Wright_Mountain,_San_Gabriel_Mountain_Range,_California.jpg",
     "license": "CC0",
@@ -403,14 +429,16 @@
       "black": 0.014,
       "white": 0,
       "grey": 0.2594
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "a1b0204acf1c659ec1bf6f30327924a30bb445add4ea797b651f2c2122c98a3f"
   },
   {
     "id": "22883960",
     "title": "Catopsilia pomona 3 by kadavoor",
     "src": "/photos/22883960.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "\nJeevan Jose, Kerala, India",
     "source": "https://commons.wikimedia.org/wiki/File:Catopsilia_pomona_3_by_kadavoor.jpg",
     "license": "CC0",
@@ -432,14 +460,16 @@
       "black": 0.0283,
       "white": 0,
       "grey": 0.0146
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "61aa75df8911e0464dfe7c51ab3c5a431fb5e6bcdf5e3ed8cc4e683987530ee6"
   },
   {
     "id": "80152354",
     "title": "Common Blue-Sow-Thistle in a patch of sunlight",
     "src": "/photos/80152354.jpg",
-    "width": 640,
-    "height": 818,
+    "width": 960,
+    "height": 1227,
     "creator": "W.carter",
     "source": "https://commons.wikimedia.org/wiki/File:Common_Blue-Sow-Thistle_in_a_patch_of_sunlight.jpg",
     "license": "CC0",
@@ -461,14 +491,16 @@
       "black": 0.6438,
       "white": 0.0119,
       "grey": 0.0756
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "661e1f9c29092501842e6c26f8187de1b9b7ec1b1bd06aa69272394200022401"
   },
   {
     "id": "22032541",
     "title": "Common Jezebel Delias eucharis by kadavoor 3",
     "src": "/photos/22032541.jpg",
-    "width": 640,
-    "height": 455,
+    "width": 960,
+    "height": 682,
     "creator": "Jeevan Jose, Kerala, India",
     "source": "https://commons.wikimedia.org/wiki/File:Common_Jezebel_Delias_eucharis_by_kadavoor_3.jpg",
     "license": "CC0",
@@ -490,14 +522,16 @@
       "black": 0.009,
       "white": 0.0094,
       "grey": 0.0858
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "f2fa929b185fa5ae8722d037e2b0e58db59203d89ee2153d4d63cff213c374a9"
   },
   {
     "id": "107696548",
     "title": "Flower full bloom 2",
     "src": "/photos/107696548.jpg",
-    "width": 640,
-    "height": 853,
+    "width": 960,
+    "height": 1280,
     "creator": "Kurt Kaiser",
     "source": "https://commons.wikimedia.org/wiki/File:Flower_full_bloom_2.jpg",
     "license": "CC0",
@@ -519,14 +553,16 @@
       "black": 0.0417,
       "white": 0.0016,
       "grey": 0.1911
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "f343bd2049734565845f381738201466ba27173a7738f5da1a37617c21571fb0"
   },
   {
     "id": "107696549",
     "title": "Flower full bloom 3",
     "src": "/photos/107696549.jpg",
-    "width": 640,
-    "height": 853,
+    "width": 960,
+    "height": 1280,
     "creator": "Kurt Kaiser",
     "source": "https://commons.wikimedia.org/wiki/File:Flower_full_bloom_3.jpg",
     "license": "CC0",
@@ -548,14 +584,16 @@
       "black": 0.0641,
       "white": 0.0007,
       "grey": 0.2796
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "a782d1ba82444b04917155153df32269a827cb286ea8ff0cb9f70344bd527aa0"
   },
   {
     "id": "158522303",
     "title": "Flowers-01.25.25",
     "src": "/photos/158522303.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "Elevenweeks",
     "source": "https://commons.wikimedia.org/wiki/File:Flowers-01.25.25.jpg",
     "license": "CC0",
@@ -577,14 +615,16 @@
       "black": 0.3639,
       "white": 0,
       "grey": 0.1631
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "3050e5dc1cedcc617331996a99ceb3a1a58372f004dd2bb16d369093e43d5d14"
   },
   {
     "id": "135760524",
     "title": "Flowers 120",
     "src": "/photos/135760524.jpg",
-    "width": 640,
-    "height": 853,
+    "width": 960,
+    "height": 1280,
     "creator": "Phpinjected",
     "source": "https://commons.wikimedia.org/wiki/File:Flowers_120.jpg",
     "license": "CC0",
@@ -606,14 +646,16 @@
       "black": 0.0267,
       "white": 0.0358,
       "grey": 0.012
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "e7174564145194e189be292d47cc61eacb952f078f0d2af052fc7c3db635ad4b"
   },
   {
     "id": "164997762",
     "title": "Flowers for a Wedding",
     "src": "/photos/164997762.jpg",
-    "width": 640,
-    "height": 853,
+    "width": 960,
+    "height": 1280,
     "creator": "Kullatan Kin",
     "source": "https://commons.wikimedia.org/wiki/File:Flowers_for_a_Wedding.jpg",
     "license": "CC0",
@@ -635,14 +677,16 @@
       "black": 0.0225,
       "white": 0.001,
       "grey": 0.2275
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "9794c3a8ed77bd64e7da797c1556bd964052c46dd683d42b5aebcd0c46969c6e"
   },
   {
     "id": "114401797",
     "title": "Flowers in Thouars",
     "src": "/photos/114401797.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "Syced",
     "source": "https://commons.wikimedia.org/wiki/File:Flowers_in_Thouars.jpg",
     "license": "CC0",
@@ -664,14 +708,16 @@
       "black": 0.0003,
       "white": 0.0111,
       "grey": 0.0677
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "c4be7d88838e54694be49808db14c68d266fed41ef5d3ddfb185946a9443d714"
   },
   {
     "id": "164997764",
     "title": "Flowers in a Restaurant",
     "src": "/photos/164997764.jpg",
-    "width": 640,
-    "height": 853,
+    "width": 960,
+    "height": 1280,
     "creator": "Kullatan Kin",
     "source": "https://commons.wikimedia.org/wiki/File:Flowers_in_a_Restaurant.jpg",
     "license": "CC0",
@@ -693,14 +739,16 @@
       "black": 0.0016,
       "white": 0.0049,
       "grey": 0.4554
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "8fbde6de6719506d478e7ae537a7de07db19133a9ea28a9391c00456d2425233"
   },
   {
     "id": "148091389",
     "title": "Maple flowers in a maple shadow",
     "src": "/photos/148091389.jpg",
-    "width": 640,
-    "height": 1136,
+    "width": 960,
+    "height": 1705,
     "creator": "Terry.grignon",
     "source": "https://commons.wikimedia.org/wiki/File:Maple_flowers_in_a_maple_shadow.jpg",
     "license": "CC0",
@@ -722,14 +770,16 @@
       "black": 0.0078,
       "white": 0.0812,
       "grey": 0.3281
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "749378a82553561d878c67b2c76c5549c32d8bc2b072c5da21e6042c45276f96"
   },
   {
     "id": "88978323",
     "title": "Red maple flowers with a bee",
     "src": "/photos/88978323.jpg",
-    "width": 640,
-    "height": 853,
+    "width": 960,
+    "height": 1279,
     "creator": "Douglas W. Jones",
     "source": "https://commons.wikimedia.org/wiki/File:Red_maple_flowers_with_a_bee.jpg",
     "license": "CC0",
@@ -751,14 +801,16 @@
       "black": 0.0016,
       "white": 0.0033,
       "grey": 0.2474
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "d8e053d002ba3b6d2deb7eb6482ef9061ca8b4c42efed291ace2f255220f3870"
   },
   {
     "id": "163264517",
     "title": "Architecture Aruba Cunucu house",
     "src": "/photos/163264517.jpg",
-    "width": 640,
-    "height": 1137,
+    "width": 960,
+    "height": 1706,
     "creator": "Ginelly.Q",
     "source": "https://commons.wikimedia.org/wiki/File:Architecture_Aruba_Cunucu_house.jpg",
     "license": "CC0",
@@ -780,14 +832,16 @@
       "black": 0.0104,
       "white": 0.0538,
       "grey": 0.9358
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "49e13b6198331f64a5122f536d9e2d69feb4b2195c9137f1a8d8144009a5476b"
   },
   {
     "id": "146834084",
     "title": "Architecture in Gdansk Poland",
     "src": "/photos/146834084.jpg",
-    "width": 640,
-    "height": 853,
+    "width": 960,
+    "height": 1280,
     "creator": "Salwa Farwaneh",
     "source": "https://commons.wikimedia.org/wiki/File:Architecture_in_Gdansk_Poland.jpg",
     "license": "CC0",
@@ -809,14 +863,16 @@
       "black": 0.014,
       "white": 0.0928,
       "grey": 0.2878
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "62393fed66229efb43ebb0f60a9b085bdd66d71054f7ede3fc2a94c6e21a926e"
   },
   {
     "id": "154209978",
     "title": "Beaux-Arts Architecture in Porto by Robbie Conceptuel",
     "src": "/photos/154209978.jpg",
-    "width": 640,
-    "height": 887,
+    "width": 960,
+    "height": 1331,
     "creator": "Conceptuel",
     "source": "https://commons.wikimedia.org/wiki/File:Beaux-Arts_Architecture_in_Porto_by_Robbie_Conceptuel.png",
     "license": "CC0",
@@ -838,14 +894,16 @@
       "black": 0.0082,
       "white": 0.0204,
       "grey": 0.3573
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "899e474cbf2343d1ae21bce9bafae0a6dfb88a65832df4c44bf60f440ac95ec2"
   },
   {
     "id": "46280980",
     "title": "Erechtheum Acropolis Athens evening moon",
     "src": "/photos/46280980.jpg",
-    "width": 640,
-    "height": 547,
+    "width": 960,
+    "height": 820,
     "creator": "Jebulon",
     "source": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens_evening_moon.jpg",
     "license": "CC0",
@@ -867,14 +925,16 @@
       "black": 0.0159,
       "white": 0.002,
       "grey": 0.287
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "52cb58294cc644a598f14c111025fa3624314dc5503e2c9966c7a17387c4fe7a"
   },
   {
     "id": "93316876",
     "title": "Metropolitian Istanbul - Landscapes of Turkey 12",
     "src": "/photos/93316876.jpg",
-    "width": 640,
-    "height": 427,
+    "width": 960,
+    "height": 640,
     "creator": "Mostafameraji",
     "source": "https://commons.wikimedia.org/wiki/File:Metropolitian_Istanbul_-_Landscapes_of_Turkey_12.jpg",
     "license": "CC0",
@@ -896,14 +956,16 @@
       "black": 0.0945,
       "white": 0,
       "grey": 0.2878
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "587787f19df72e65bf2812104d9864b0df7e620958a4c21094e289908d9907d9"
   },
   {
     "id": "143601070",
     "title": "PearlBeachHouse WilkinsonAward2021",
     "src": "/photos/143601070.jpg",
-    "width": 640,
-    "height": 427,
+    "width": 960,
+    "height": 640,
     "creator": "ColonelLight",
     "source": "https://commons.wikimedia.org/wiki/File:PearlBeachHouse_WilkinsonAward2021.jpg",
     "license": "CC0",
@@ -925,14 +987,16 @@
       "black": 0.0858,
       "white": 0.0385,
       "grey": 0.2958
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "014b480ab94ab8b2ec9cd47b5149ffbd2bd0f33f955d7a3433e1c7c6ce5e7181"
   },
   {
     "id": "149573507",
     "title": "Rossmoyne",
     "src": "/photos/149573507.jpg",
-    "width": 640,
-    "height": 402,
+    "width": 741,
+    "height": 465,
     "creator": "SamuelSofos",
     "source": "https://commons.wikimedia.org/wiki/File:Rossmoyne.jpg",
     "license": "CC0",
@@ -954,14 +1018,16 @@
       "black": 0,
       "white": 0.1453,
       "grey": 0.8547
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "74ba917f1aebd2fbf6b1707deb098afbe18200ee3e6e01e038cf72f604900a76"
   },
   {
     "id": "156843559",
     "title": "Santa Rosa esquina Alonso Ovalle",
     "src": "/photos/156843559.jpg",
-    "width": 640,
-    "height": 472,
+    "width": 690,
+    "height": 509,
     "creator": "Gvergaraq",
     "source": "https://commons.wikimedia.org/wiki/File:Santa_Rosa_esquina_Alonso_Ovalle.png",
     "license": "CC0",
@@ -983,14 +1049,16 @@
       "black": 0.0057,
       "white": 0.0037,
       "grey": 0.7557
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "6f66d497c2956353ffe6cf281ac42a365206470b9ee2163c85a3017500b6ea04"
   },
   {
     "id": "156858437",
     "title": "Santo Domingo 3671",
     "src": "/photos/156858437.jpg",
-    "width": 640,
-    "height": 461,
+    "width": 960,
+    "height": 691,
     "creator": "Gvergaraq",
     "source": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_3671.png",
     "license": "CC0",
@@ -1012,14 +1080,16 @@
       "black": 0.0245,
       "white": 0.0007,
       "grey": 0.2344
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "90c8bdb83b65380f80c79aeeb7aeaa9f799c2447b8865eabb0e0b96bc855acee"
   },
   {
     "id": "156855667",
     "title": "Teatro Italia detalle",
     "src": "/photos/156855667.jpg",
-    "width": 640,
-    "height": 853,
+    "width": 960,
+    "height": 1280,
     "creator": "Gvergaraq",
     "source": "https://commons.wikimedia.org/wiki/File:Teatro_Italia_detalle.jpg",
     "license": "CC0",
@@ -1041,14 +1111,16 @@
       "black": 0.0003,
       "white": 0.0107,
       "grey": 0.3896
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "a0813efd9165b6e83c22ff010ee9fae717c0e9058e0bb3b6c004e0b0553f996d"
   },
   {
     "id": "175714285",
     "title": "Temple architecture in Arkot Uttarakhand",
     "src": "/photos/175714285.jpg",
-    "width": 640,
-    "height": 853,
+    "width": 960,
+    "height": 1280,
     "creator": "BhotaRohit",
     "source": "https://commons.wikimedia.org/wiki/File:Temple_architecture_in_Arkot_Uttarakhand.jpg",
     "license": "CC0",
@@ -1070,14 +1142,16 @@
       "black": 0.0062,
       "white": 0.2591,
       "grey": 0.2256
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "11e89a99a161a3e053af39a98d4f57a1db129cda20c677810cb58bc2699827d4"
   },
   {
     "id": "154968610",
     "title": "Вид на улицы ночного города",
     "src": "/photos/154968610.jpg",
-    "width": 640,
-    "height": 426,
+    "width": 960,
+    "height": 640,
     "creator": "MTELECTRO",
     "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D1%83%D0%BB%D0%B8%D1%86%D1%8B_%D0%BD%D0%BE%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0.jpg",
     "license": "CC0",
@@ -1099,14 +1173,16 @@
       "black": 0.3601,
       "white": 0,
       "grey": 0.0127
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "0a1a9e1eb95fb6adf1bb69c351cbaedbf95ca0832be0ad4be067360edbb21f95"
   },
   {
     "id": "95646357",
     "title": "A field of grass with a forest in the background",
     "src": "/photos/95646357.jpg",
-    "width": 640,
-    "height": 678,
+    "width": 604,
+    "height": 640,
     "creator": "Toad40",
     "source": "https://commons.wikimedia.org/wiki/File:A_field_of_grass_with_a_forest_in_the_background.jpg",
     "license": "CC0",
@@ -1128,14 +1204,16 @@
       "black": 0.0003,
       "white": 0.0526,
       "grey": 0.0911
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "df3aa3038ebe766204aa5d8b3c05e364bf4997bccbbbd02799875c9adb3cb712"
   },
   {
     "id": "141119334",
     "title": "August 2007, Forest near Helsinki airport",
     "src": "/photos/141119334.jpg",
-    "width": 640,
-    "height": 853,
+    "width": 960,
+    "height": 1280,
     "creator": "Syced",
     "source": "https://commons.wikimedia.org/wiki/File:August_2007,_Forest_near_Helsinki_airport.jpg",
     "license": "CC0",
@@ -1157,14 +1235,16 @@
       "black": 0.0094,
       "white": 0.0534,
       "grey": 0.7165
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "61539afc1964519ccfd08eeb96b325ef44f75116261103d183461a8b20c4703f"
   },
   {
     "id": "141120058",
     "title": "August 2007, Forest near Helsinki airport 13",
     "src": "/photos/141120058.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "Syced",
     "source": "https://commons.wikimedia.org/wiki/File:August_2007,_Forest_near_Helsinki_airport_13.jpg",
     "license": "CC0",
@@ -1186,14 +1266,16 @@
       "black": 0.0514,
       "white": 0.137,
       "grey": 0.471
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "2d548405a539dcf597a5700d6ca5810b2dcb5ab3c00fc0b6046a566a8a70bb58"
   },
   {
     "id": "141120210",
     "title": "August 2007, Forest near Helsinki airport 17",
     "src": "/photos/141120210.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "Syced",
     "source": "https://commons.wikimedia.org/wiki/File:August_2007,_Forest_near_Helsinki_airport_17.jpg",
     "license": "CC0",
@@ -1215,14 +1297,16 @@
       "black": 0.0059,
       "white": 0.0094,
       "grey": 0.11
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "e995349bd3cc2a9b9cd45c5abbcdeb79086209ffbba8a0e5094e0345861a5639"
   },
   {
     "id": "60336752",
     "title": "Beech and ferns in Gullmarsskogen",
     "src": "/photos/60336752.jpg",
-    "width": 640,
-    "height": 427,
+    "width": 960,
+    "height": 640,
     "creator": "W.carter",
     "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg",
     "license": "CC0",
@@ -1244,14 +1328,16 @@
       "black": 0.0294,
       "white": 0,
       "grey": 0.0098
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "b45a23d4a3ef0fd017452d9e244c7a8e69c2ea4e0c2d91ec0fcb971b162bce84"
   },
   {
     "id": "166038484",
     "title": "Forest in Santa Fe National Forest, New Mexico (1)",
     "src": "/photos/166038484.jpg",
-    "width": 640,
-    "height": 425,
+    "width": 960,
+    "height": 638,
     "creator": "Winter.lbbh",
     "source": "https://commons.wikimedia.org/wiki/File:Forest_in_Santa_Fe_National_Forest,_New_Mexico_(1).jpg",
     "license": "CC0",
@@ -1273,14 +1359,16 @@
       "black": 0,
       "white": 0,
       "grey": 0
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "3b70daef966256b8e6e3a36de2800ea8c027a93af70e984b88600bb0cc142bef"
   },
   {
     "id": "129542032",
     "title": "Forest path along wall",
     "src": "/photos/129542032.jpg",
-    "width": 640,
-    "height": 320,
+    "width": 960,
+    "height": 480,
     "creator": "A.-K. D.",
     "source": "https://commons.wikimedia.org/wiki/File:Forest_path_along_wall.jpg",
     "license": "CC0",
@@ -1302,14 +1390,16 @@
       "black": 0.0024,
       "white": 0.0015,
       "grey": 0.4082
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "33a1758b4933bf7305c0645097e53e75e3c1d0164c6cd30610ca50303716a59a"
   },
   {
     "id": "59873545",
     "title": "Spruce forest at Holma",
     "src": "/photos/59873545.jpg",
-    "width": 640,
-    "height": 480,
+    "width": 960,
+    "height": 720,
     "creator": "W.carter",
     "source": "https://commons.wikimedia.org/wiki/File:Spruce_forest_at_Holma.jpg",
     "license": "CC0",
@@ -1331,14 +1421,16 @@
       "black": 0.0029,
       "white": 0,
       "grey": 0.0003
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "60cbb4d2db7e9c1b5836cda50b955870b959e02fc6265ca48a27854616bcc041"
   },
   {
     "id": "79860258",
     "title": "Eisvogel kingfisher",
     "src": "/photos/79860258.jpg",
-    "width": 640,
-    "height": 424,
+    "width": 960,
+    "height": 636,
     "creator": "Frank-2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Eisvogel_kingfisher.jpg",
     "license": "CC0",
@@ -1360,14 +1452,16 @@
       "black": 0,
       "white": 0.0033,
       "grey": 0.3735
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "c5c6ee50624902c3fb33c86e9c162e74858f3ff8ed0c2fdc95e919bf8ba06986"
   },
   {
     "id": "146623794",
     "title": "Flying birds in the sky",
     "src": "/photos/146623794.jpg",
-    "width": 640,
-    "height": 423,
+    "width": 960,
+    "height": 634,
     "creator": "Ayyuha Sideeq",
     "source": "https://commons.wikimedia.org/wiki/File:Flying_birds_in_the_sky.jpg",
     "license": "CC0",
@@ -1389,6 +1483,8 @@
       "black": 0,
       "white": 0.3791,
       "grey": 0.497
-    }
+    },
+    "pool": "initial",
+    "fingerprint": "ec69d9ebbc745625b11a5598c2d8e228872d878328cdf6a2204333caa96f023d"
   }
 ]

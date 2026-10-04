@@ -26,7 +26,7 @@ Files: package.json, package-lock.json, tsconfig.json, next-env.d.ts, src/app/la
 
 ## Remaining checkpoints
 
-Execute in the order below. Create a focused detailed task plan before each future checkpoint; C3b is next; c2-motion-plan.md and c3a-plan.md record completed work. Use executing-plans for inline implementation; do not start concurrent agents without user authorization. Every completed checkpoint requires relevant tests, typecheck/build, desktop/mobile browser readback, updated evidence/docs, commit/push, and remote SHA verification. Preserve published c0/c1/c2/c2-motion/c3a tags.
+Execute in the order below. Create a focused detailed task plan before each future checkpoint; C4 is next; c2-motion-plan.md, c3a-plan.md and c3b-plan.md record implemented work. Use executing-plans for inline implementation; do not start concurrent agents without user authorization. Every completed checkpoint requires relevant tests, typecheck/build, desktop/mobile browser readback, updated evidence/docs, commit/push, and remote SHA verification. Preserve published checkpoint tags, including c3a-feedback.
 
 ### C2 — Published baseline
 
@@ -52,15 +52,16 @@ Files: src/lib/photo-gestures.ts and tests, src/lib/canvas-state.ts and tests, s
 - [x] Implement undisclosed Ctrl + primary-button drag preserving ordinary size/rotation, raising above ordinary peers, and bypassing preview/Keep/search submission. Confirm no UI advertises it.
 - [x] Provide keyboard access to visible actions and repositioning. Keep state is session-local until durability is separately decided. Publish c3a after gesture and browser gates.
 
-### C3b — Reserve, Spill Again, Undo
+### C3b — Reserve, Spill Again, Undo (implemented and verified, 2026-10-04)
 
 Files: src/data/photos.json and reserve manifest, scripts/prepare-fixtures.ps1, scripts/measure-colours.mjs, src/lib/photo-batches.ts and tests, canvas-state.ts and tests; photo-canvas.tsx, globals.css, local public/photos assets.
 
-- [ ] Prepare a distinct verified ocean/nature reserve and measured colours. Retain provenance and deduplicate against the initial collection. Assert reserve IDs cannot enter initial/direct search before Spill Again admission.
-- [ ] Add Spill Again beside search. Select query-related alternatives excluding kept IDs, respect count limits, avoid recent IDs when possible, and handle exhausted alternatives without duplicating photos.
-- [ ] Preload before swapping, keep the current canvas on failure, and reject stale batch revisions. Record an unfiltered composition over the admitted pool with the new spill seed, separately from the current query layout, as the clear baseline.
-- [ ] Add initial bounded 20-snapshot Undo history for completed drags, Keep, Release, and Spill Again; store placements, batches/baseline, admission, and recent state. Undo restores without reroll/refetch; query/preview events do not enter history. Retain the current query and reapply it to the restored eligible pool if it changed since the action.
-- [ ] Verify repeated spills, sparse/empty results, all-kept/crowded canvases, undo chains, failed loads, and mobile controls. Keep exact copy Keep, Release, Undo, Spill Again. Publish c3b.
+- [x] Prepare 24 distinct verified ocean/beach/lake reserve photographs and measured colours. Retain provenance and deduplicate against the initial collection. Assert reserve IDs cannot enter initial/direct search before Spill Again admission. Read actual file dimensions and hash thumbnail bytes.
+- [x] Add Spill Again beside search. Select query-related alternatives excluding kept IDs, respect count limits, avoid recent IDs when possible, and handle exhausted alternatives without duplicating photos.
+- [x] Preload before swapping, keep the current canvas on failure, and reject stale batch revisions. Record an unfiltered composition over the admitted pool with the new spill seed, separately from the current query layout, as the clear baseline.
+- [x] Add bounded 20-snapshot Undo history for completed drags, keyboard movement, Keep, Release, and Spill Again; store placements, batches/baseline, admission, and recent state. Undo restores without reroll/refetch; query/preview events do not enter history. Retain the current query and reapply it to the restored eligible pool if it changed since the action.
+- [x] Verify repeated spills, sparse/empty results, all-kept/crowded canvases, undo chains, failed loads, and mobile controls. Keep exact copy Keep, Release, Undo, Spill Again. See design/c3b-verification.md; 43 tests, typecheck and build pass.
+- [ ] Publish and remotely verify c3b; preserve prior tags.
 
 ### C4 — Retrieval boundary and image-query interaction
 
