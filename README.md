@@ -6,7 +6,7 @@ Planning: [design](design.md), [specification](spec.md), [decisions](decisions.m
 
 ## Checkpoints
 
-C0 planning and repository; C1 visual canvas; C2 filtering; C2-motion physical swat/gather; C3a hold/drag/Keep/Release; C3b reserve/Spill Again/Undo (implemented and verified). Next: C4 retrieval/image-query UI; C5 live Jev and evaluated image features; navbar/release decisions; C6 verification. See [implementation order](implementation-plan.md) and [C3b plan](c3b-plan.md).
+C0 planning and repository; C1 visual canvas; C2 filtering; C2-motion physical swat/gather; C3a hold/drag/Keep/Release; C3b reserve/Spill Again/Undo (complete). Next: C4 retrieval/image-query UI; C5 live Jev and evaluated image features; navbar/release decisions; C6 verification. See [implementation order](implementation-plan.md) and [C3b plan](c3b-plan.md).
 
 Each checkpoint is verified and published separately. No service keys belong in this repository.
 
@@ -38,4 +38,4 @@ C3b adds Spill Again beside search (below it on compact screens). Spills choose 
 
 Undo stores up to 20 completed drag, keyboard movement, Keep, Release, and Spill Again snapshots. It restores batch and placement state without rerolling or fetching. It retains the current search; if that search changed, ordinary photos reflow against the restored eligible pool. Query edits and previews add no history. Refresh resets the entire session.
 
-C3b evidence: [batch/Undo verification](design/c3b-verification.md), `design/c3b-desktop.png`, `design/c3b-mobile.png`. Validation: 43 tests, TypeScript, production build, desktop/native-touch/keyboard, failed and stale loads, all-kept capacity, compact controls, resize, and full/reduced-motion checks. Publication target: fresh `c3b` tag; see repository memory for release status.
+C3b evidence: [batch/Undo verification](design/c3b-verification.md), `design/c3b-desktop.png`, `design/c3b-mobile.png`. Validation: 43 tests, TypeScript, production build, desktop/native-touch/keyboard, failed and stale loads, all-kept capacity, compact controls, resize, and full/reduced-motion checks. Implementation commit `8e80840e0f4f35049e6e2d621a4fafbbc717ee58` was pushed to main and verified through Git and the GitHub plugin. Checkpoint tag: `c3b`, including the release notes.

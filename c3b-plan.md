@@ -25,7 +25,7 @@
 - [x] Write failing tests for pool isolation, query relevance, kept exclusion, diversity/exhaustion/caps, admission/baseline/recent bounds, preload failure/cancellation/staleness, and snapshot restoration/query handling/20-entry bounds. Implement pure batch/session helpers and preload boundary; pass tests/typecheck.
 - [x] Integrate atomic spill, bounded Undo, and responsive controls into the canvas; preserve all existing gesture/cancellation/preview/kept rules. No API requests at runtime.
 - [x] Run build/tests/typecheck/diff checks. Read back desktop/mobile spill/clear/query, kept invariance, Undo chains, interrupted loading, failure, exhaustion, and reduced motion. Save evidence and actual limitations.
-- [ ] Update project documents, commit, fast-forward main, tag c3b, push, and verify remote SHA with Git and the GitHub plugin. Preserve published tags. C4 is next.
+- [x] Update project documents, commit, fast-forward main and push the implementation; verify 8e80840e0f4f35049e6e2d621a4fafbbc717ee58 with Git and the GitHub plugin. Fresh c3b includes the final release notes; verify final main/tag after publication. Prior tags remain intact. C4 is next.
 
 ## Verification / 2026-10-04
 

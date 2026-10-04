@@ -16,7 +16,9 @@ Titash wants one aesthetic homepage of reusable images, with a central search fi
 
 ## Current state
 
-C0/C1/C2/C2-motion/C3a and tactile feedback are published. C3b on codex/c3b-spill-undo adds 24 verified CC0 ocean/beach/lake reserve fixtures to the 48 initial photos, atomic Spill Again, and 20-snapshot Undo. Initial/direct search excludes reserve until a successful spill selects it. Spills favour alternatives, preserve kept geometry, and record a separate unfiltered clear baseline. Undo retains the current query, restores admission/batch/history state, and reflows ordinary photos if the query changed. Database catalogue, image-drop search, and Jev remain unimplemented. C3b publication is pending final commit/push/readback.
+C0/C1/C2/C2-motion/C3a and tactile feedback are published. C3b adds 24 verified CC0 ocean/beach/lake reserve fixtures to the 48 initial photos, atomic Spill Again, and 20-snapshot Undo. Initial/direct search excludes reserve until a successful spill selects it. Spills favour alternatives, preserve kept geometry, and record a separate unfiltered clear baseline. Undo retains the current query, restores admission/batch/history state, and reflows ordinary photos if the query changed. Database catalogue, image-drop search, and Jev remain unimplemented.
+
+C3b implementation commit 8e80840e0f4f35049e6e2d621a4fafbbc717ee58 was fast-forwarded from codex/c3b-spill-undo into main, pushed, and remotely verified through Git and the GitHub plugin. Release tag c3b includes the final documentation commit; resolve its SHA from Git rather than treating the implementation SHA as the tag. Prior c2-motion/c3a/c3a-feedback remote hashes remain intact. Verify final main/tag after publishing these release notes.
 
 Verification: 43 tests, TypeScript and production build pass. C3b browser readback covers desktop/native touch/keyboard, repeated/query spills, fixed kept photos, exact Undo chains, stale/failed loads, empty/exhausted results, all-kept mobile capacity, compact-height controls, resize and full/reduced motion. Actual-file dimensions and SHA-256 assertions pass for all 72 fixtures. Evidence: design/c3b-verification.md and desktop/mobile screenshots; earlier C3a evidence remains historical. Local production server: http://127.0.0.1:3001, exec session 13126; process availability is temporary.
 
@@ -24,7 +26,7 @@ All state is session-local; refresh resets kept photos, reserve admission, spill
 
 ## Continuation
 
-Finish C3b publication, then create the focused C4 plan for provider-neutral retrieval and image-drop search UI. C5 adds live Jev plus evaluated image features; navbar/release decisions and C6 follow. Refresh/cross-device persistence, provider/API licensing and deployment storage remain undecided. Verify/commit/push/tag every checkpoint, preserving prior published tags. Git transport authenticates; use the GitHub plugin for readback. No CLI authentication or subagent dispatch is needed.
+Next: create the focused C4 plan for provider-neutral retrieval and image-drop search UI. C5 adds live Jev plus evaluated image features; navbar/release decisions and C6 follow. Refresh/cross-device persistence, provider/API licensing and deployment storage remain undecided. Verify/commit/push/tag every checkpoint, preserving prior published tags. Git transport authenticates; use the GitHub plugin for readback. No CLI authentication or subagent dispatch is needed.
 
 ## Website name
 

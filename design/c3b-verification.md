@@ -33,4 +33,4 @@ Screenshots were inspected; motion and state invariance were checked separately 
 
 ## Publication
 
-Implementation and browser gates passed; commit/push and fresh c3b tag verification are recorded in repository memory after publication. Preserve existing published tags.
+Implementation commit `8e80840e0f4f35049e6e2d621a4fafbbc717ee58` was fast-forwarded to main, pushed, and verified through Git and the GitHub plugin. Fresh tag `c3b` includes these final release notes; its final main/tag SHA is checked after push. Existing published tags remain intact.

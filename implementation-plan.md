@@ -52,7 +52,7 @@ Files: src/lib/photo-gestures.ts and tests, src/lib/canvas-state.ts and tests, s
 - [x] Implement undisclosed Ctrl + primary-button drag preserving ordinary size/rotation, raising above ordinary peers, and bypassing preview/Keep/search submission. Confirm no UI advertises it.
 - [x] Provide keyboard access to visible actions and repositioning. Keep state is session-local until durability is separately decided. Publish c3a after gesture and browser gates.
 
-### C3b — Reserve, Spill Again, Undo (implemented and verified, 2026-10-04)
+### C3b — Reserve, Spill Again, Undo (complete, 2026-10-04)
 
 Files: src/data/photos.json and reserve manifest, scripts/prepare-fixtures.ps1, scripts/measure-colours.mjs, src/lib/photo-batches.ts and tests, canvas-state.ts and tests; photo-canvas.tsx, globals.css, local public/photos assets.
 
@@ -61,7 +61,7 @@ Files: src/data/photos.json and reserve manifest, scripts/prepare-fixtures.ps1, 
 - [x] Preload before swapping, keep the current canvas on failure, and reject stale batch revisions. Record an unfiltered composition over the admitted pool with the new spill seed, separately from the current query layout, as the clear baseline.
 - [x] Add bounded 20-snapshot Undo history for completed drags, keyboard movement, Keep, Release, and Spill Again; store placements, batches/baseline, admission, and recent state. Undo restores without reroll/refetch; query/preview events do not enter history. Retain the current query and reapply it to the restored eligible pool if it changed since the action.
 - [x] Verify repeated spills, sparse/empty results, all-kept/crowded canvases, undo chains, failed loads, and mobile controls. Keep exact copy Keep, Release, Undo, Spill Again. See design/c3b-verification.md; 43 tests, typecheck and build pass.
-- [ ] Publish and remotely verify c3b; preserve prior tags.
+- [x] Publish and remotely verify the implementation commit 8e80840e0f4f35049e6e2d621a4fafbbc717ee58 on main through Git and the GitHub plugin; preserve prior tags. Fresh c3b includes the release notes; verify its final SHA after this documentation commit.
 
 ### C4 — Retrieval boundary and image-query interaction
 
