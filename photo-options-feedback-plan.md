@@ -16,3 +16,9 @@
 Verification: 30 tests, TypeScript, and production build passed. Native desktop drop and 390x844 touch drop produced photo-options-pop at 0.24s; keyframes matched the intended lift/scale/shadow. Keep remained usable; reduced motion reported animation:none and opacity:1. Mobile options remained within the viewport. Temporary viewport/media overrides were reset. Screenshots show settled appearance, not animation timing.
 
 Evidence: [desktop](design/photo-options-feedback-desktop.png), [mobile](design/photo-options-feedback-mobile.png).
+
+## Individual button follow-up / 2026-10-04
+
+Titash also requested the Keep, View, and Move buttons themselves to pop. Use a 200 ms scale/lift/shadow entrance, delayed by 35/65/95 ms respectively. Backwards fill prepares delayed buttons without holding their transforms after arrival, so the existing press compression still works. Release inherits Keep's feedback; dismiss and direction buttons keep their existing behavior. The reduced-motion rule disables the stagger. Verify computed keyframes/delays after a drop and press response after arrival, then check reduced motion and build before publication.
+
+Verified: native mouse drop produced individual photo-button-pop animations at 200 ms with the expected delays. Holding Move after arrival produced an active scale matrix of 0.96; releasing expanded its direction controls. Reduced motion reported animation:none and opacity:1 for every action. Production build passed, including TypeScript. Media override was reset. [Settled controls](design/photo-buttons-feedback.png).

@@ -45,6 +45,15 @@ body { background: var(--canvas); color: var(--ink); font-family: Arial, Helveti
 }
 .photo-action-row, .photo-move-row { display: flex; gap: 4px; }
 .photo-actions button { flex: 1; border: 0; background: transparent; color: #4e493f; padding: 9px 10px; border-radius: 9px; font: inherit; font-size: 13px; cursor: pointer; min-height: 36px; transition: transform 100ms ease-out, background-color 100ms ease-out; }
+.photo-action-row > button:not(.dismiss-actions) { animation: photo-button-pop 200ms cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.photo-action-row > button:nth-child(1) { animation-delay: 35ms; }
+.photo-action-row > button:nth-child(2) { animation-delay: 65ms; }
+.photo-action-row > button:nth-child(3) { animation-delay: 95ms; }
+@keyframes photo-button-pop {
+  0% { opacity: 0; transform: translateY(4px) scale(0.9); box-shadow: 0 0 0 #21170b00; }
+  65% { opacity: 1; transform: translateY(-1px) scale(1.04); box-shadow: 0 3px 7px #21170b20; }
+  100% { opacity: 1; transform: translateY(0) scale(1); box-shadow: 0 0 0 #21170b00; }
+}
 .photo-actions button:active { transform: scale(0.96); background: #e7e1d8; }
 .photo-actions button:hover, .photo-actions button[aria-expanded="true"] { background: #eeeae3; }
 .photo-actions button:focus-visible, .preview-close:focus-visible { outline: 2px solid #57544e; outline-offset: 1px; }

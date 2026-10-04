@@ -73,3 +73,5 @@ Photo emphasis: image pixels use 0.86 opacity over ivory paper to make the fully
 # Photo options feedback / 2026-10-04
 
 Contextual options arrive with a soft 240 ms pop: 6 px lift, scale 0.94 -> 1.015 -> 1, fading in with a brief shadow lift. Buttons press to scale 0.96 over 100 ms. Reopening or switching photos restarts the entrance; updates within the same panel do not. Reduced motion shows the panel directly. Titash explicitly chose visual feedback only.
+
+Keep/Release, View, and Move each pop over 200 ms with delays of 35, 65, and 95 ms. Their scale moves from 0.9 through 1.04 to 1 with a small lift and temporary shadow. The animation releases its transform after arrival so press feedback remains available. Reduced motion skips these entrances too.
