@@ -26,7 +26,7 @@ Files: package.json, package-lock.json, tsconfig.json, next-env.d.ts, src/app/la
 
 ## Remaining checkpoints
 
-Execute in the order below. Create a focused detailed task plan before each future checkpoint; C5 is next; c2-motion-plan.md, c3a-plan.md, c3b-plan.md and c4-plan.md record implemented work. Use executing-plans for inline implementation; do not start concurrent agents without user authorization. Every completed checkpoint requires relevant tests, typecheck/build, desktop/mobile browser readback, updated evidence/docs, commit/push, and remote SHA verification. Preserve published checkpoint tags, including c3a-feedback.
+Execute in the order below. Create a focused detailed task plan before each future checkpoint; C5a preparation is implemented; full C5 live verification is next; c5-plan.md, c2-motion-plan.md, c3a-plan.md, c3b-plan.md and c4-plan.md record implemented work. Use executing-plans for inline implementation; do not start concurrent agents without user authorization. Every completed checkpoint requires relevant tests, typecheck/build, desktop/mobile browser readback, updated evidence/docs, commit/push, and remote SHA verification. Preserve published checkpoint tags, including c3a-feedback.
 
 ### C2 — Published baseline
 
@@ -78,9 +78,11 @@ Files: src/lib/photo-provider.ts, src/lib/photo-provider.test.ts, src/components
 Files to define in the focused plan: server-only Jev adapter/cache, API route, image-feature adapter and relevance fixtures/tests, optional feature preparation script. Keep image vision separate from the typed Jev decision boundary.
 
 - [ ] Verify the official SDK/model, obtain live configuration through the authorized setup flow, and implement candidate-limited interpretation/reranking, 250 ms debounce, cache, two-second timeout, confidence gate, and deterministic fallback.
-- [ ] Plan/select an image-feature mechanism against labelled subject/colour/style ocean/nature examples. Compare with metadata-only matching; document actual relevance and limitations. Do not call image-query UI or mocks proof of visual similarity.
-- [ ] Integrate features into related-photo retrieval and image-query Spill Again, preserving kept state and cancellation. No model training or arbitrary uploads.
+- [x] Plan/select an image-feature mechanism against labelled subject/colour/style ocean/nature examples. Compare with metadata-only matching; document actual relevance and limitations. Do not call image-query UI or mocks proof of visual similarity.
+- [x] Integrate features into related-photo retrieval and image-query Spill Again, preserving kept state and cancellation. No model training or arbitrary uploads.
 - [ ] Verify a real Jev call and failure paths; record usage/latency. Validate image relevance independently. Publish c5 only with live integration evidence and honest feature scope.
+
+C5a preparation is independently verified: pinned local CLIP features with measured-colour/tag ranking, frozen development/additional-case comparison, typed Jev adapter, cache/deadline/rate limits, debounced client and deterministic fallback. 80 tests, typecheck/build and responsive pointer/keyboard checks pass; see design/c5-verification.md. No key/live call exists: the first task is implemented except live configuration, and the final live gate stays unchecked. Publish the passing preparation under fresh c5a; do not tag c5 until live evidence is obtained.
 
 ### Before C6 — Product/deployment decisions
 

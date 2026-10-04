@@ -1,0 +1,14 @@
+{
+  "method": "Agent visual judgments from a contact sheet of all 72 local thumbnails, frozen before CLIP rankings were generated. Binary relevance is case-specific, not a claim of user preference or a comprehensive benchmark.",
+  "date": "2026-10-04",
+  "cases": [
+    {"sourceId":"95264363","dimension":"subject","description":"Rocky coast with visible water and rocks","relevantIds":["177649003","148309323","119270848","119270847","157243799","157243791"]},
+    {"sourceId":"105447389","dimension":"subject","description":"Blue sea viewed from a vegetated coast","relevantIds":["105447398","148398114","166092697","136198672"]},
+    {"sourceId":"60336752","dimension":"subject","description":"Green woodland, forest or wooded ground","relevantIds":["143601070","95646357","141119334","141120058","141120210","166038484","129542032","59873545"]},
+    {"sourceId":"193804034","dimension":"subject","description":"Mountain or rocky hill landscape","relevantIds":["96034639","173484907","190803153","65502127","175371277","148309323"]},
+    {"sourceId":"35906396","dimension":"colour","description":"Visibly bright cyan or blue water","relevantIds":["177649003","105447389","123328905","105447398","148398114","136198672","109368695"]},
+    {"sourceId":"107696548","dimension":"colour","description":"Prominent flowers against green foliage","relevantIds":["22883960","80152354","22032541","107696549","135760524","114401797","88978323"]},
+    {"sourceId":"186421166","dimension":"style","description":"Warm or dusky coastal/horizon light","relevantIds":["148309323","105447177","105447179","46280980","146185443","199448334","108190768","147165142"]},
+    {"sourceId":"163264517","dimension":"style","description":"Monochrome architecture photography","relevantIds":["149573507"]}
+  ]
+}

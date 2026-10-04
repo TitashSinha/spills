@@ -1,0 +1,944 @@
+{
+  "method": "Agent visual judgments from a contact sheet of all 72 local thumbnails, frozen before CLIP rankings were generated. Binary relevance is case-specific, not a claim of user preference or a comprehensive benchmark.",
+  "holdoutMethod": "Four additional source cases visually labelled before running their hybrid rankings. Weights and thresholds were fixed using the earlier eight cases. Agent labels on the same small fixture catalogue, not external validation.",
+  "weights": {
+    "clip": 0.6,
+    "colour": 0.25,
+    "sharedTag": 0.15
+  },
+  "threshold": 0.5,
+  "baseline": "C4 matching in existing manifest order; no baseline similarity ranking",
+  "denominator": "Fixed five slots; missing results count as non-relevant. Both initial-only and spill pools, eight development and four holdout source cases.",
+  "rejectedStandaloneClipPrecisionAt5": 0.28750000000000003,
+  "baselinePrecisionAt5": 0.4333333333333334,
+  "visualPrecisionAt5": 0.5166666666666667,
+  "holdoutBaselinePrecisionAt5": 0.45,
+  "holdoutVisualPrecisionAt5": 0.55,
+  "cases": [
+    {
+      "sourceId": "95264363",
+      "dimension": "subject",
+      "description": "Rocky coast with visible water and rocks",
+      "relevantIds": [
+        "177649003",
+        "148309323",
+        "119270848",
+        "119270847",
+        "157243799",
+        "157243791"
+      ],
+      "set": "development",
+      "pool": "eligible",
+      "baseline": [
+        "177649003",
+        "186421166",
+        "105447389",
+        "148309323",
+        "105447177"
+      ],
+      "visual": [
+        "105447389",
+        "105447177",
+        "105447179",
+        "177649003",
+        "148309323"
+      ],
+      "standalone": [
+        "105447389",
+        "186421166"
+      ],
+      "standalonePrecisionAt5": 0,
+      "baselinePrecisionAt5": 0.4,
+      "visualPrecisionAt5": 0.4
+    },
+    {
+      "sourceId": "95264363",
+      "dimension": "subject",
+      "description": "Rocky coast with visible water and rocks",
+      "relevantIds": [
+        "177649003",
+        "148309323",
+        "119270848",
+        "119270847",
+        "157243799",
+        "157243791"
+      ],
+      "set": "development",
+      "pool": "spill",
+      "baseline": [
+        "177649003",
+        "186421166",
+        "105447389",
+        "148309323",
+        "105447177"
+      ],
+      "visual": [
+        "105447398",
+        "123328905",
+        "105447389",
+        "108190768",
+        "105447177"
+      ],
+      "standalone": [
+        "119270847",
+        "119270848",
+        "146087882",
+        "105447389",
+        "105447398"
+      ],
+      "standalonePrecisionAt5": 0.4,
+      "baselinePrecisionAt5": 0.4,
+      "visualPrecisionAt5": 0
+    },
+    {
+      "sourceId": "105447389",
+      "dimension": "subject",
+      "description": "Blue sea viewed from a vegetated coast",
+      "relevantIds": [
+        "105447398",
+        "148398114",
+        "166092697",
+        "136198672"
+      ],
+      "set": "development",
+      "pool": "eligible",
+      "baseline": [
+        "177649003",
+        "186421166",
+        "95264363",
+        "148309323",
+        "105447177"
+      ],
+      "visual": [
+        "95264363",
+        "105447179",
+        "105447177",
+        "148309323",
+        "186421166"
+      ],
+      "standalone": [
+        "105447179",
+        "105447177",
+        "95264363",
+        "186421166"
+      ],
+      "standalonePrecisionAt5": 0,
+      "baselinePrecisionAt5": 0,
+      "visualPrecisionAt5": 0
+    },
+    {
+      "sourceId": "105447389",
+      "dimension": "subject",
+      "description": "Blue sea viewed from a vegetated coast",
+      "relevantIds": [
+        "105447398",
+        "148398114",
+        "166092697",
+        "136198672"
+      ],
+      "set": "development",
+      "pool": "spill",
+      "baseline": [
+        "177649003",
+        "186421166",
+        "95264363",
+        "148309323",
+        "105447177"
+      ],
+      "visual": [
+        "105447398",
+        "148398114",
+        "95264363",
+        "105447179",
+        "166092697"
+      ],
+      "standalone": [
+        "105447398",
+        "136198672",
+        "105447179",
+        "119270848",
+        "136223025"
+      ],
+      "standalonePrecisionAt5": 0.4,
+      "baselinePrecisionAt5": 0,
+      "visualPrecisionAt5": 0.6
+    },
+    {
+      "sourceId": "60336752",
+      "dimension": "subject",
+      "description": "Green woodland, forest or wooded ground",
+      "relevantIds": [
+        "143601070",
+        "95646357",
+        "141119334",
+        "141120058",
+        "141120210",
+        "166038484",
+        "129542032",
+        "59873545"
+      ],
+      "set": "development",
+      "pool": "eligible",
+      "baseline": [
+        "22032541",
+        "95646357",
+        "141119334",
+        "141120058",
+        "141120210"
+      ],
+      "visual": [
+        "166038484",
+        "141120210",
+        "59873545",
+        "129542032",
+        "141120058"
+      ],
+      "standalone": [
+        "59873545",
+        "129542032",
+        "141120058",
+        "141120210",
+        "166038484"
+      ],
+      "standalonePrecisionAt5": 1,
+      "baselinePrecisionAt5": 0.8,
+      "visualPrecisionAt5": 1
+    },
+    {
+      "sourceId": "60336752",
+      "dimension": "subject",
+      "description": "Green woodland, forest or wooded ground",
+      "relevantIds": [
+        "143601070",
+        "95646357",
+        "141119334",
+        "141120058",
+        "141120210",
+        "166038484",
+        "129542032",
+        "59873545"
+      ],
+      "set": "development",
+      "pool": "spill",
+      "baseline": [
+        "22032541",
+        "95646357",
+        "141119334",
+        "141120058",
+        "141120210"
+      ],
+      "visual": [
+        "166038484",
+        "141120210",
+        "59873545",
+        "129542032",
+        "141120058"
+      ],
+      "standalone": [
+        "59873545",
+        "129542032",
+        "141120058",
+        "141120210",
+        "166038484"
+      ],
+      "standalonePrecisionAt5": 1,
+      "baselinePrecisionAt5": 0.8,
+      "visualPrecisionAt5": 1
+    },
+    {
+      "sourceId": "193804034",
+      "dimension": "subject",
+      "description": "Mountain or rocky hill landscape",
+      "relevantIds": [
+        "96034639",
+        "173484907",
+        "190803153",
+        "65502127",
+        "175371277",
+        "148309323"
+      ],
+      "set": "development",
+      "pool": "eligible",
+      "baseline": [
+        "96034639",
+        "173484907",
+        "190803153",
+        "65502127",
+        "175371277"
+      ],
+      "visual": [
+        "173484907",
+        "175371277",
+        "190803153",
+        "65502127",
+        "166038484"
+      ],
+      "standalone": [
+        "173484907",
+        "166038484",
+        "141119334"
+      ],
+      "standalonePrecisionAt5": 0.2,
+      "baselinePrecisionAt5": 1,
+      "visualPrecisionAt5": 0.8
+    },
+    {
+      "sourceId": "193804034",
+      "dimension": "subject",
+      "description": "Mountain or rocky hill landscape",
+      "relevantIds": [
+        "96034639",
+        "173484907",
+        "190803153",
+        "65502127",
+        "175371277",
+        "148309323"
+      ],
+      "set": "development",
+      "pool": "spill",
+      "baseline": [
+        "96034639",
+        "173484907",
+        "190803153",
+        "65502127",
+        "175371277"
+      ],
+      "visual": [
+        "173484907",
+        "175371277",
+        "190803153",
+        "65502127",
+        "166038484"
+      ],
+      "standalone": [
+        "173484907",
+        "166038484",
+        "141119334"
+      ],
+      "standalonePrecisionAt5": 0.2,
+      "baselinePrecisionAt5": 1,
+      "visualPrecisionAt5": 0.8
+    },
+    {
+      "sourceId": "35906396",
+      "dimension": "colour",
+      "description": "Visibly bright cyan or blue water",
+      "relevantIds": [
+        "177649003",
+        "105447389",
+        "123328905",
+        "105447398",
+        "148398114",
+        "136198672",
+        "109368695"
+      ],
+      "set": "development",
+      "pool": "eligible",
+      "baseline": [
+        "96034639",
+        "173484907",
+        "190803153",
+        "65502127",
+        "175371277"
+      ],
+      "visual": [
+        "65502127",
+        "175371277",
+        "190803153",
+        "193804034",
+        "173484907"
+      ],
+      "standalone": [],
+      "standalonePrecisionAt5": 0,
+      "baselinePrecisionAt5": 0,
+      "visualPrecisionAt5": 0
+    },
+    {
+      "sourceId": "35906396",
+      "dimension": "colour",
+      "description": "Visibly bright cyan or blue water",
+      "relevantIds": [
+        "177649003",
+        "105447389",
+        "123328905",
+        "105447398",
+        "148398114",
+        "136198672",
+        "109368695"
+      ],
+      "set": "development",
+      "pool": "spill",
+      "baseline": [
+        "96034639",
+        "173484907",
+        "190803153",
+        "65502127",
+        "175371277"
+      ],
+      "visual": [
+        "65502127",
+        "175371277",
+        "190803153",
+        "193804034",
+        "173484907"
+      ],
+      "standalone": [],
+      "standalonePrecisionAt5": 0,
+      "baselinePrecisionAt5": 0,
+      "visualPrecisionAt5": 0
+    },
+    {
+      "sourceId": "107696548",
+      "dimension": "colour",
+      "description": "Prominent flowers against green foliage",
+      "relevantIds": [
+        "22883960",
+        "80152354",
+        "22032541",
+        "107696549",
+        "135760524",
+        "114401797",
+        "88978323"
+      ],
+      "set": "development",
+      "pool": "eligible",
+      "baseline": [
+        "22883960",
+        "80152354",
+        "22032541",
+        "107696549",
+        "158522303"
+      ],
+      "visual": [
+        "107696549",
+        "22883960",
+        "22032541",
+        "88978323",
+        "80152354"
+      ],
+      "standalone": [
+        "107696549",
+        "80152354"
+      ],
+      "standalonePrecisionAt5": 0.4,
+      "baselinePrecisionAt5": 0.8,
+      "visualPrecisionAt5": 1
+    },
+    {
+      "sourceId": "107696548",
+      "dimension": "colour",
+      "description": "Prominent flowers against green foliage",
+      "relevantIds": [
+        "22883960",
+        "80152354",
+        "22032541",
+        "107696549",
+        "135760524",
+        "114401797",
+        "88978323"
+      ],
+      "set": "development",
+      "pool": "spill",
+      "baseline": [
+        "22883960",
+        "80152354",
+        "22032541",
+        "107696549",
+        "158522303"
+      ],
+      "visual": [
+        "107696549",
+        "22883960",
+        "22032541",
+        "88978323",
+        "80152354"
+      ],
+      "standalone": [
+        "107696549",
+        "80152354"
+      ],
+      "standalonePrecisionAt5": 0.4,
+      "baselinePrecisionAt5": 0.8,
+      "visualPrecisionAt5": 1
+    },
+    {
+      "sourceId": "186421166",
+      "dimension": "style",
+      "description": "Warm or dusky coastal/horizon light",
+      "relevantIds": [
+        "148309323",
+        "105447177",
+        "105447179",
+        "46280980",
+        "146185443",
+        "199448334",
+        "108190768",
+        "147165142"
+      ],
+      "set": "development",
+      "pool": "eligible",
+      "baseline": [
+        "177649003",
+        "95264363",
+        "105447389",
+        "148309323",
+        "105447177"
+      ],
+      "visual": [
+        "95264363",
+        "148309323",
+        "105447389",
+        "105447179",
+        "105447177"
+      ],
+      "standalone": [
+        "148309323",
+        "95264363",
+        "105447389"
+      ],
+      "standalonePrecisionAt5": 0.2,
+      "baselinePrecisionAt5": 0.4,
+      "visualPrecisionAt5": 0.6
+    },
+    {
+      "sourceId": "186421166",
+      "dimension": "style",
+      "description": "Warm or dusky coastal/horizon light",
+      "relevantIds": [
+        "148309323",
+        "105447177",
+        "105447179",
+        "46280980",
+        "146185443",
+        "199448334",
+        "108190768",
+        "147165142"
+      ],
+      "set": "development",
+      "pool": "spill",
+      "baseline": [
+        "177649003",
+        "95264363",
+        "105447389",
+        "148309323",
+        "105447177"
+      ],
+      "visual": [
+        "146185443",
+        "95264363",
+        "123328905",
+        "148309323",
+        "105447398"
+      ],
+      "standalone": [
+        "146087882",
+        "119270847",
+        "148309323",
+        "119270848",
+        "146185443"
+      ],
+      "standalonePrecisionAt5": 0.4,
+      "baselinePrecisionAt5": 0.4,
+      "visualPrecisionAt5": 0.4
+    },
+    {
+      "sourceId": "163264517",
+      "dimension": "style",
+      "description": "Monochrome architecture photography",
+      "relevantIds": [
+        "149573507"
+      ],
+      "set": "development",
+      "pool": "eligible",
+      "baseline": [
+        "96034639",
+        "146834084",
+        "154209978",
+        "46280980",
+        "93316876"
+      ],
+      "visual": [
+        "156855667",
+        "149573507",
+        "156843559",
+        "96034639",
+        "148091389"
+      ],
+      "standalone": [
+        "148091389",
+        "156855667",
+        "59873545"
+      ],
+      "standalonePrecisionAt5": 0,
+      "baselinePrecisionAt5": 0,
+      "visualPrecisionAt5": 0.2
+    },
+    {
+      "sourceId": "163264517",
+      "dimension": "style",
+      "description": "Monochrome architecture photography",
+      "relevantIds": [
+        "149573507"
+      ],
+      "set": "development",
+      "pool": "spill",
+      "baseline": [
+        "96034639",
+        "146834084",
+        "154209978",
+        "46280980",
+        "93316876"
+      ],
+      "visual": [
+        "156855667",
+        "149573507",
+        "119270847",
+        "156843559",
+        "118048966"
+      ],
+      "standalone": [
+        "148091389",
+        "123328905",
+        "119270847",
+        "156855667",
+        "59873545"
+      ],
+      "standalonePrecisionAt5": 0,
+      "baselinePrecisionAt5": 0,
+      "visualPrecisionAt5": 0.2
+    },
+    {
+      "sourceId": "109368695",
+      "dimension": "colour",
+      "description": "Clear colourful water with visible rocky margins",
+      "relevantIds": [
+        "177649003",
+        "95264363",
+        "148309323",
+        "35906396",
+        "123328905",
+        "148398114",
+        "119270848",
+        "119270847",
+        "157243799",
+        "157243791"
+      ],
+      "set": "holdout",
+      "pool": "eligible",
+      "baseline": [
+        "177649003",
+        "107696548",
+        "107696549"
+      ],
+      "visual": [
+        "129542032",
+        "141120210",
+        "193804034",
+        "95264363",
+        "173484907"
+      ],
+      "standalone": [
+        "95264363",
+        "105447389"
+      ],
+      "standalonePrecisionAt5": 0.2,
+      "baselinePrecisionAt5": 0.2,
+      "visualPrecisionAt5": 0.2
+    },
+    {
+      "sourceId": "109368695",
+      "dimension": "colour",
+      "description": "Clear colourful water with visible rocky margins",
+      "relevantIds": [
+        "177649003",
+        "95264363",
+        "148309323",
+        "35906396",
+        "123328905",
+        "148398114",
+        "119270848",
+        "119270847",
+        "157243799",
+        "157243791"
+      ],
+      "set": "holdout",
+      "pool": "spill",
+      "baseline": [
+        "177649003",
+        "107696548",
+        "107696549",
+        "123328905",
+        "109580543"
+      ],
+      "visual": [
+        "109580543",
+        "136198672",
+        "123328905",
+        "147165142",
+        "129542032"
+      ],
+      "standalone": [
+        "136198672",
+        "105447398",
+        "123328905",
+        "95264363",
+        "148398114"
+      ],
+      "standalonePrecisionAt5": 0.6,
+      "baselinePrecisionAt5": 0.4,
+      "visualPrecisionAt5": 0.2
+    },
+    {
+      "sourceId": "148398114",
+      "dimension": "subject",
+      "description": "Blue sea or water with coastal vegetation or rocks",
+      "relevantIds": [
+        "177649003",
+        "105447389",
+        "35906396",
+        "123328905",
+        "166092697",
+        "105447398",
+        "136198672",
+        "109368695"
+      ],
+      "set": "holdout",
+      "pool": "eligible",
+      "baseline": [
+        "177649003",
+        "186421166",
+        "95264363",
+        "105447389",
+        "148309323"
+      ],
+      "visual": [
+        "105447389",
+        "148309323",
+        "177649003",
+        "95264363",
+        "186421166"
+      ],
+      "standalone": [
+        "105447389",
+        "105447177",
+        "105447179",
+        "186421166",
+        "95264363"
+      ],
+      "standalonePrecisionAt5": 0.2,
+      "baselinePrecisionAt5": 0.4,
+      "visualPrecisionAt5": 0.4
+    },
+    {
+      "sourceId": "148398114",
+      "dimension": "subject",
+      "description": "Blue sea or water with coastal vegetation or rocks",
+      "relevantIds": [
+        "177649003",
+        "105447389",
+        "35906396",
+        "123328905",
+        "166092697",
+        "105447398",
+        "136198672",
+        "109368695"
+      ],
+      "set": "holdout",
+      "pool": "spill",
+      "baseline": [
+        "177649003",
+        "186421166",
+        "95264363",
+        "105447389",
+        "148309323"
+      ],
+      "visual": [
+        "105447389",
+        "105447398",
+        "166092697",
+        "189619886",
+        "123328905"
+      ],
+      "standalone": [
+        "105447398",
+        "166092697",
+        "105447389",
+        "119270847",
+        "109368695"
+      ],
+      "standalonePrecisionAt5": 0.8,
+      "baselinePrecisionAt5": 0.4,
+      "visualPrecisionAt5": 0.8
+    },
+    {
+      "sourceId": "59873545",
+      "dimension": "subject",
+      "description": "Woodland trees and green ground",
+      "relevantIds": [
+        "143601070",
+        "141119334",
+        "141120058",
+        "141120210",
+        "60336752",
+        "166038484",
+        "129542032"
+      ],
+      "set": "holdout",
+      "pool": "eligible",
+      "baseline": [
+        "95646357",
+        "141119334",
+        "141120058",
+        "141120210",
+        "60336752"
+      ],
+      "visual": [
+        "60336752",
+        "129542032",
+        "141120210",
+        "141120058",
+        "95646357"
+      ],
+      "standalone": [
+        "60336752",
+        "129542032",
+        "141120058",
+        "163264517"
+      ],
+      "standalonePrecisionAt5": 0.6,
+      "baselinePrecisionAt5": 0.8,
+      "visualPrecisionAt5": 0.8
+    },
+    {
+      "sourceId": "59873545",
+      "dimension": "subject",
+      "description": "Woodland trees and green ground",
+      "relevantIds": [
+        "143601070",
+        "141119334",
+        "141120058",
+        "141120210",
+        "60336752",
+        "166038484",
+        "129542032"
+      ],
+      "set": "holdout",
+      "pool": "spill",
+      "baseline": [
+        "95646357",
+        "141119334",
+        "141120058",
+        "141120210",
+        "60336752"
+      ],
+      "visual": [
+        "60336752",
+        "129542032",
+        "141120210",
+        "141120058",
+        "95646357"
+      ],
+      "standalone": [
+        "60336752",
+        "129542032",
+        "141120058",
+        "123328905",
+        "163264517"
+      ],
+      "standalonePrecisionAt5": 0.6,
+      "baselinePrecisionAt5": 0.8,
+      "visualPrecisionAt5": 0.8
+    },
+    {
+      "sourceId": "136223060",
+      "dimension": "style",
+      "description": "Beach or coast with prominent clouded sky",
+      "relevantIds": [
+        "105447389",
+        "105447177",
+        "105447179",
+        "189619886",
+        "199448334",
+        "105447398",
+        "119270848",
+        "119270847",
+        "157243799",
+        "157243791",
+        "136223025",
+        "118048966",
+        "118049007",
+        "146087882",
+        "136198672"
+      ],
+      "set": "holdout",
+      "pool": "eligible",
+      "baseline": [
+        "105447389",
+        "148309323",
+        "190803153",
+        "143601070"
+      ],
+      "visual": [
+        "105447389",
+        "95264363",
+        "190803153",
+        "65502127",
+        "186421166"
+      ],
+      "standalone": [
+        "105447389"
+      ],
+      "standalonePrecisionAt5": 0.2,
+      "baselinePrecisionAt5": 0.2,
+      "visualPrecisionAt5": 0.2
+    },
+    {
+      "sourceId": "136223060",
+      "dimension": "style",
+      "description": "Beach or coast with prominent clouded sky",
+      "relevantIds": [
+        "105447389",
+        "105447177",
+        "105447179",
+        "189619886",
+        "199448334",
+        "105447398",
+        "119270848",
+        "119270847",
+        "157243799",
+        "157243791",
+        "136223025",
+        "118048966",
+        "118049007",
+        "146087882",
+        "136198672"
+      ],
+      "set": "holdout",
+      "pool": "spill",
+      "baseline": [
+        "105447389",
+        "148309323",
+        "190803153",
+        "143601070",
+        "189619886"
+      ],
+      "visual": [
+        "136223025",
+        "119270847",
+        "119270848",
+        "136198672",
+        "118049007"
+      ],
+      "standalone": [
+        "136223025",
+        "199448334",
+        "105447389",
+        "136198672",
+        "119270847"
+      ],
+      "standalonePrecisionAt5": 1,
+      "baselinePrecisionAt5": 0.4,
+      "visualPrecisionAt5": 1
+    }
+  ]
+}

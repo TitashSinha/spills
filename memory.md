@@ -16,6 +16,11 @@ Titash wants one aesthetic homepage of reusable images, with a central search fi
 
 ## Current state
 
+C5a adds evaluated local CLIP/colour/tag image ranking and a tested server-only Jev decision/fallback route. 80 tests, typecheck/build and desktop/mobile pointer/keyboard checks pass; npm audit is clean. Image query and Spill Again use the same matcher, capped at 24 ordinary matches, with reserve admission and exact Undo preserved. Aggregate small-set P@5 is 51.7% versus 43.3% C4; four additional cases are 55% versus 45%. See design/c5-verification.md for regressions and non-production scope. Jev SDK/model are pinned but no key/live call is configured; full C5 remains incomplete and has no c5 tag. C5a release identity is the fresh c5a tag.
+
+C4 history below is superseded for image matching by C5a; its prior published tags remain immutable. c4-notes is verified at 4439dc7ca7301ac5dd258a4da989ae0b2895561c. The C5a preview is http://127.0.0.1:3001, exec session 24537, in-app browser 2/tab 1. It was reset to the clean 48-photo home with network/media/viewport overrides cleared. No native phone touch verification was possible. No global Codex memories were edited.
+
+
 C0/C1/C2/C2-motion/C3a/C3b and tactile feedback are published. C4 is implemented, verified and its implementation is published with a provider-neutral fixture boundary, typed text/image queries, normal release-to-search, removable source thumbnail, contextual keyboard Search and query-aware Spill Again/Undo. Relatedness is shared meaningful subjects or named-colour histogram overlap >=0.7; source excluded from ordinary matches. It remains a metadata/colour prototype. Database catalogue, evaluated visual/style similarity and live Jev remain unimplemented.
 
 C4 implementation commit 0854a275b31099a68171be11a348ed526ff664c0 was fast-forwarded from codex/c4-image-search to main, pushed and verified through Git and the GitHub plugin. Immutable c4 tag points to release notes commit 017ccb7df87325807b726f903e1153cbce360774. A documentation-only follow-up corrects the specification's old continuation line to C5; publish it as c4-notes without moving c4. Verify final main/c4-notes and the preserved c4 SHA after push. Prior c2-motion/c3a/c3a-feedback/c3b remote hashes remain intact.
@@ -28,7 +33,7 @@ All state is session-local; refresh resets kept photos, reserve admission, spill
 
 ## Continuation
 
-Next: create the focused C5 plan, verify current official Jev SDK/model/configuration and separately evaluate image-feature retrieval on labelled fixtures. Do not call the current subject/colour matcher semantic visual similarity. Recheck C4 native mobile touch when a capable browser is available. Navbar/release decisions and C6 follow. Refresh/cross-device persistence, provider/API licensing and deployment storage remain undecided. Verify/commit/push/tag every checkpoint, preserving prior published tags. Git transport authenticates; use the GitHub plugin for readback. No CLI authentication or subagent dispatch is needed.
+Next: configure TYPESAFE_API_KEY locally in ignored .env.local, restart the server, and run npm run verify-jev. Never request or print the key in chat. The SDK boundary, feature preparation and small relevance comparison are implemented under c5-plan.md. Full C5 still needs real Jev model/usage/latency, live query relevance and real failure/deadline evidence; do not tag c5 or advance to C6 based on mocks/fallback. Recheck C4 native mobile touch when a capable browser is available. Navbar/release decisions and C6 follow. Refresh/cross-device persistence, provider/API licensing and deployment storage remain undecided. Verify/commit/push/tag every checkpoint, preserving prior published tags. Git transport authenticates; use the GitHub plugin for readback. No CLI authentication or subagent dispatch is needed.
 
 ## Website name
 

@@ -1,5 +1,6 @@
 import { dedupeCatalogue } from './photo-batches';
 import { filterQueryPhotos, type SearchQuery } from './search';
+import type { PhotoMatcher } from './image-features';
 
 export type ReadyPhoto = {
   id: string; title: string; tags: string[]; pool: string; src: string; width: number; height: number;
@@ -16,7 +17,7 @@ export interface PhotoProvider {
   retrieve(request: PhotoRequest): Promise<ReadyPhoto[]>;
 }
 
-export function createFixtureProvider(photos: ReadyPhoto[]): PhotoProvider {
+export function createFixtureProvider(photos: ReadyPhoto[], matcher: PhotoMatcher = filterQueryPhotos): PhotoProvider {
   const catalogue = dedupeCatalogue(photos);
   const search = (request: PhotoRequest) => {
     request.signal?.throwIfAborted();
@@ -25,7 +26,7 @@ export function createFixtureProvider(photos: ReadyPhoto[]): PhotoProvider {
     if (typeof request.query !== 'string' && excluded.has(request.query.imageId)) return [];
     const candidates = catalogue.filter(photo => !excluded.has(photo.id) && (request.purpose === 'spill' || photo.pool === 'initial' || admitted.has(photo.id)));
     const limit = Math.max(0, Math.min(72, Math.floor(request.limit ?? 72)));
-    return filterQueryPhotos(candidates, request.query, catalogue).slice(0, Number.isFinite(limit) ? limit : 0);
+    return matcher(candidates, request.query, catalogue).slice(0, Number.isFinite(limit) ? limit : 0);
   };
   return {
     get: id => catalogue.find(photo => photo.id === id), search,

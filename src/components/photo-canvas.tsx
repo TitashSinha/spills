@@ -4,11 +4,15 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import { AnimatePresence, useReducedMotion } from 'motion/react';
 import photos from '@/data/photos.json';
 import reservePhotos from '@/data/reserve-photos.json';
+import imageFeatures from '@/data/image-features.json';
 import { createScatter, type Placement } from '@/lib/scatter';
 import { isFiltering, queryKey, resultSeed, type SearchQuery } from '@/lib/search';
 import { INITIAL_CANVAS_STATE, MAX_KEPT, composePlacements, fitPlacement, keepPhoto, photoActionPosition, placePhoto, releasePhoto, resetOrdinary, uprightPlacement, type CanvasState } from '@/lib/canvas-state';
-import { createBatch, dedupeCatalogue, planSpill } from '@/lib/photo-batches';
-import { createFixtureProvider } from '@/lib/photo-provider';
+import { batchSearchPhotos, createBatch, dedupeCatalogue, planSpill } from '@/lib/photo-batches';
+import { createFixtureProvider, type PhotoRequest, type ReadyPhoto } from '@/lib/photo-provider';
+import { retrieveTextPhotos } from '@/lib/text-retrieval';
+import { SearchRequests } from '@/lib/search-request';
+import { createImageMatcher } from '@/lib/image-features';
 import { searchDrop, type SearchPoint } from '@/lib/search-drop';
 import { createHistory, recordAction, undoAction, type CanvasSession } from '@/lib/canvas-history';
 import { preloadPhotos, SpillLoader } from '@/lib/photo-preload';
@@ -17,7 +21,7 @@ import { PhotoPreview } from './photo-preview';
 import { SearchControls } from './search-controls';
 
 const catalogue = dedupeCatalogue([...photos, ...reservePhotos]);
-const provider = createFixtureProvider(catalogue);
+const provider = createFixtureProvider(catalogue, createImageMatcher(imageFeatures));
 
 export function PhotoCanvas() {
   const canvas = useRef<HTMLElement>(null);
@@ -32,6 +36,8 @@ export function PhotoCanvas() {
   const [imageId, setImageId] = useState<string | null>(null);
   const [dropTarget, setDropTarget] = useState(false);
   const activeQuery: SearchQuery = useMemo(() => imageId ? { imageId } : appliedQuery, [imageId, appliedQuery]);
+  const [remoteMatches, setRemoteMatches] = useState<{ key: string; photos: ReadyPhoto[] } | null>(null);
+  const searchRequests = useRef(new SearchRequests<ReadyPhoto[], PhotoRequest>((request, signal) => retrieveTextPhotos(provider, { ...request, signal })));
   const [composing, setComposing] = useState(false);
   const [history, setHistory] = useState(() => createHistory({ canvas: INITIAL_CANVAS_STATE, batch: createBatch(photos, 0) }));
   const { canvas: arrangementState, batch } = history.present;
@@ -68,7 +74,7 @@ export function PhotoCanvas() {
   useEffect(() => {
     const blur = () => { cancelSpill(); cancelActive(); setRevision(r => r + 1); };
     window.addEventListener('blur', blur);
-    return () => { window.removeEventListener('blur', blur); cancelActive(); spillLoader.current.cancel(); };
+    return () => { window.removeEventListener('blur', blur); cancelActive(); spillLoader.current.cancel(); searchRequests.current.cancel(); };
   }, [cancelActive, cancelSpill]);
 
   useEffect(() => {
@@ -84,11 +90,21 @@ export function PhotoCanvas() {
 
   const byId = useMemo(() => new Map(catalogue.map(photo => [photo.id, photo])), []);
   const homeLayout = useMemo(() => createScatter(batch.baselineIds.flatMap(id => { const p = byId.get(id); return p && !failed.has(id) ? [p] : []; }), viewport.width, viewport.height, batch.seed), [batch.baselineIds, batch.seed, viewport, byId, failed]);
-  const matches = useMemo(() => provider.search({ query: activeQuery, admittedIds: batch.admittedIds, excludedIds: [...failed] }), [batch.admittedIds, failed, activeQuery]);
+  const matchKey = JSON.stringify([queryKey(activeQuery), [...batch.admittedIds].sort(), [...failed].sort()]);
+  useEffect(() => {
+    const requests = searchRequests.current;
+    if (!composing && typeof activeQuery === 'string' && (activeQuery.match(/[\p{L}\p{N}]+/gu) ?? []).length >= 2) {
+      requests.schedule({ query: activeQuery, admittedIds: batch.admittedIds, excludedIds: [...failed] }, photos => {
+        cancelActive(); setRevision(r => r + 1); setRemoteMatches({ key: matchKey, photos });
+      });
+    }
+    return () => requests.cancel();
+  }, [matchKey, composing, activeQuery, batch.admittedIds, failed, cancelActive]);
+  const matches = useMemo(() => remoteMatches?.key === matchKey ? remoteMatches.photos
+    : provider.search({ query: activeQuery, admittedIds: batch.admittedIds, excludedIds: [...failed] }), [batch.admittedIds, failed, activeQuery, matchKey, remoteMatches]);
   const filtering = isFiltering(activeQuery);
   const baseWidths = useMemo(() => Object.fromEntries(homeLayout.map(p => [p.id, p.width])), [homeLayout]);
-  const batchMatches = useMemo(() => batch.queryBatch?.query === queryKey(activeQuery)
-    ? matches.filter(p => batch.queryBatch!.ids.includes(p.id)) : matches, [batch.queryBatch, activeQuery, matches]);
+  const batchMatches = useMemo(() => batchSearchPhotos(matches, batch, activeQuery, catalogue, [...failed]), [batch, activeQuery, matches, failed]);
   const ordinaryLayout = useMemo(() => filtering
     ? createScatter(batchMatches, viewport.width, viewport.height, resultSeed(batchMatches.map(p => p.id), batch.seed), { baseWidths })
     : homeLayout, [filtering, batchMatches, batch.seed, viewport, baseWidths, homeLayout]);
@@ -97,6 +113,7 @@ export function PhotoCanvas() {
   const motionSeed = filtering ? resultSeed(batchMatches.map(p => p.id), batch.seed) : batch.seed;
   useEffect(() => { if (layout.length) hasComposition.current = true; }, [layout]);
   const changeQuery = (value: string, apply = true) => {
+    searchRequests.current.cancel(); setRemoteMatches(null);
     cancelSpill();
     cancelActive(); setRevision(r => r + 1); setPreviewId(null); setMoving(false); setNotice('');
     setHistory(h => ({ ...h, present: { canvas: resetOrdinary(h.present.canvas), batch: { ...h.present.batch, queryBatch: null } } }));
@@ -104,6 +121,7 @@ export function PhotoCanvas() {
   };
   const searchImage = (id: string) => {
     if (!byId.has(id) || failed.has(id)) return;
+    searchRequests.current.cancel(); setRemoteMatches(null);
     cancelSpill(); cancelActive(); setRevision(r => r + 1); setPreviewId(null); setMoving(false); setNotice(''); setComposing(false);
     setHistory(h => ({ ...h, present: { canvas: { ...resetOrdinary(h.present.canvas), selectedId: null }, batch: { ...h.present.batch, queryBatch: null } } }));
     setQuery(''); setAppliedQuery(''); setImageId(id);
@@ -160,23 +178,27 @@ export function PhotoCanvas() {
     const keptIds = Object.values(arrangementState.arrangements).filter(p => p.kept).map(p => p.id);
     const capacity = (viewport.width < 640 ? 28 : 48) - keptIds.length;
     if (capacity <= 0) { setNotice('Release a kept photo to make room.'); return; }
-    const plan = planSpill(catalogue.filter(p => !failed.has(p.id)), batch, activeQuery, keptIds, layout.filter(p => !keptIds.includes(p.id)).map(p => p.id), capacity);
-    if (!plan) { setNotice('No more matching photos for this search.'); return; }
     const operation = ++spillRevision.current;
     const restoreSpillFocus = document.activeElement === spillButton.current;
     const queryAtStart = activeQuery;
-    const next: CanvasSession = { canvas: { ...resetOrdinary(arrangementState), selectedId: null }, batch: plan.batch };
     setSpilling(true);
     try {
-      const required = [...new Set([...plan.ids, ...plan.batch.baselineIds])].map(id => byId.get(id)!);
-      const ready = await spillLoader.current.run(next, async signal => {
-        const retrieved = await provider.retrieve({ query: queryAtStart, admittedIds: batch.admittedIds, purpose: 'spill', excludedIds: [...failed], signal });
-        if (plan.ids.some(id => !retrieved.some(photo => photo.id === id))) throw new Error('Incomplete photo retrieval');
+      const ready = await spillLoader.current.prepare(async signal => {
+        const request: PhotoRequest = { query: queryAtStart, admittedIds: batch.admittedIds, purpose: 'spill', excludedIds: [...failed], signal };
+        const retrieved = await retrieveTextPhotos(provider, request);
+        const retrievedIds = new Set(retrieved.map(p => p.id));
+        const plan = planSpill(catalogue.filter(p => !failed.has(p.id)), batch, queryAtStart, keptIds, layout.filter(p => !keptIds.includes(p.id)).map(p => p.id), capacity,
+          candidates => candidates.filter(photo => retrievedIds.has(photo.id)));
+        if (!plan) return { session: null, status: null };
+        const required = [...new Set([...plan.ids, ...plan.batch.baselineIds])].map(id => byId.get(id)!);
         await preloadPhotos(required, signal);
+        const session: CanvasSession = { canvas: { ...resetOrdinary(arrangementState), selectedId: null }, batch: plan.batch };
+        return { session, status: plan.status };
       });
       if (!ready || operation !== spillRevision.current) return;
-      setHistory(h => recordAction(h, ready, queryAtStart));
-      if (plan.status === 'exhausted') setNotice('You’ve seen all matching photos. Spilled them again.');
+      if (!ready.session) { setNotice('No more matching photos for this search.'); return; }
+      setHistory(h => recordAction(h, ready.session!, queryAtStart));
+      if (ready.status === 'exhausted') setNotice('You’ve seen all matching photos. Spilled them again.');
     } catch { if (operation === spillRevision.current) setNotice('Couldn’t load those photos. Try Spill Again.'); }
     finally {
       if (operation === spillRevision.current) {
@@ -232,9 +254,9 @@ export function PhotoCanvas() {
           <button ref={spillButton} type="button" className="spill-again" disabled={spilling || composing || !viewport.width} aria-busy={spilling} onClick={() => void spill()}>{spilling && <span className="spill-spinner" aria-hidden="true" />}Spill Again</button>
           <button type="button" disabled={!history.past.length} onClick={undo}>Undo</button>
         </div>
-        {(notice || spilling || (filtering && matches.length === 0)) && <p className="empty-state" role="status">{spilling ? 'Getting photos ready…' : notice || 'No matching photos'}</p>}
+        {(notice || spilling || (filtering && batchMatches.length === 0)) && <p className="empty-state" role="status">{spilling ? 'Getting photos ready…' : notice || 'No matching photos'}</p>}
       </div>
-      <p className="sr-only" role="status" aria-live="polite">{filtering ? `${matches.length} matching photographs` : 'All photographs'}{keptCount ? `, ${keptCount} kept` : ''}</p>
+      <p className="sr-only" role="status" aria-live="polite">{filtering ? `${batchMatches.length} matching photographs` : 'All photographs'}{keptCount ? `, ${keptCount} kept` : ''}</p>
       {previewId && byId.has(previewId) && <PhotoPreview photo={byId.get(previewId)!} onClose={closePreview} />}
       <noscript><p className="fallback">Enable JavaScript to explore the photo canvas.</p></noscript>
     </main>

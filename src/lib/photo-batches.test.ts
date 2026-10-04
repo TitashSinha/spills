@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { createBatch, eligiblePhotos, planSpill, dedupeCatalogue } from './photo-batches';
+import { createBatch, eligiblePhotos, planSpill, dedupeCatalogue, batchSearchPhotos } from './photo-batches';
 
 const photo = (id: string, pool = 'initial', colour = 'blue') => ({ id, pool, title: 'Ocean nature', tags: ['ocean'], src: `/${id}.jpg`, source: `https://source/${id}`, fingerprint: id, width: 640, height: 400, colours: { [colour]: 0.6 } });
 const initial = Array.from({ length: 8 }, (_, i) => photo(`i${i}`));
@@ -7,6 +7,11 @@ const reserve = Array.from({ length: 6 }, (_, i) => photo(`r${i}`, 'reserve'));
 const catalogue = [...initial, ...reserve];
 
 describe('photo batches', () => {
+  it('renders a committed semantic batch independently of another API decision', () => {
+    const batch = { ...createBatch(initial, 2), admittedIds: ['r0'], queryBatch: { query: JSON.stringify({ text: 'calm blue coast' }), ids: ['r0', 'i0', 'r1'] } };
+    expect(batchSearchPhotos([], batch, 'calm blue coast', catalogue, ['i0']).map(p => p.id)).toEqual(['r0']);
+    expect(batchSearchPhotos([initial[1]], batch, 'blue', catalogue, [])).toEqual([initial[1]]);
+  });
   it('deduplicates initial/reserve by ID, source, and fingerprint', () => {
     const duplicate = { ...reserve[0], source: initial[0].source };
     expect(dedupeCatalogue([...initial, initial[0], duplicate, { ...reserve[1], fingerprint: initial[1].fingerprint }])).toEqual(initial);

@@ -1,0 +1,3 @@
+# Local CLIP feature preparation
+
+Features derive from verified local CC0 fixture thumbnails with the ONNX conversion [Xenova/clip-vit-base-patch32](https://huggingface.co/Xenova/clip-vit-base-patch32), pinned to revision `d15189d7028b43f1d3e65039190477f6af591c2a`. The original model/code is [OpenAI CLIP](https://github.com/openai/CLIP), copyright 2021 OpenAI, distributed under its [MIT licence](https://github.com/openai/CLIP/blob/main/LICENSE). No model weights are redistributed in this repository or served by Spills. See the [upstream model card](https://github.com/openai/CLIP/blob/main/model-card.md) for intended use, limitations and bias; the local fixture benchmark does not validate general deployment.

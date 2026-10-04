@@ -33,10 +33,13 @@ export class SpillLoader {
   private controller: AbortController | null = null;
   cancel() { this.revision++; this.controller?.abort(); this.controller = null; }
   async run<T>(plan: T, load: (signal: AbortSignal) => Promise<void>): Promise<T | null> {
+    return this.prepare(async signal => { await load(signal); return plan; });
+  }
+  async prepare<T>(load: (signal: AbortSignal) => Promise<T>): Promise<T | null> {
     this.cancel();
     const revision = this.revision;
     const controller = new AbortController(); this.controller = controller;
-    try { await load(controller.signal); return revision === this.revision && !controller.signal.aborted ? plan : null; }
+    try { const plan = await load(controller.signal); return revision === this.revision && !controller.signal.aborted ? plan : null; }
     catch (error) { if (revision !== this.revision || controller.signal.aborted) return null; throw error; }
     finally { if (revision === this.revision) this.controller = null; }
   }

@@ -2,6 +2,13 @@ import { describe, expect, it, vi } from 'vitest';
 import { SpillLoader, preloadPhotos } from './photo-preload';
 
 describe('atomic spill loading', () => {
+  it('computes a retrieved plan inside the same cancellation boundary as readiness', async () => {
+    const loader = new SpillLoader();
+    let finish!: (value: string) => void;
+    const old = loader.prepare(() => new Promise<string>(resolve => { finish = resolve; }));
+    expect(await loader.prepare(async () => 'new composition')).toBe('new composition');
+    finish('stale composition'); expect(await old).toBeNull();
+  });
   it('publishes only after every proposed image is ready and rejects a failed image', async () => {
     const images: any[] = [];
     const factory = () => { const image = { src: '', onload: null, onerror: null, decode: vi.fn().mockResolvedValue(undefined) }; images.push(image); return image; };

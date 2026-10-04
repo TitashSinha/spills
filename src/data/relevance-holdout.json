@@ -1,0 +1,10 @@
+{
+  "method": "Four additional source cases visually labelled before running their hybrid rankings. Weights and thresholds were fixed using the earlier eight cases. Agent labels on the same small fixture catalogue, not external validation.",
+  "date": "2026-10-04",
+  "cases": [
+    {"sourceId":"109368695","dimension":"colour","description":"Clear colourful water with visible rocky margins","relevantIds":["177649003","95264363","148309323","35906396","123328905","148398114","119270848","119270847","157243799","157243791"]},
+    {"sourceId":"148398114","dimension":"subject","description":"Blue sea or water with coastal vegetation or rocks","relevantIds":["177649003","105447389","35906396","123328905","166092697","105447398","136198672","109368695"]},
+    {"sourceId":"59873545","dimension":"subject","description":"Woodland trees and green ground","relevantIds":["143601070","141119334","141120058","141120210","60336752","166038484","129542032"]},
+    {"sourceId":"136223060","dimension":"style","description":"Beach or coast with prominent clouded sky","relevantIds":["105447389","105447177","105447179","189619886","199448334","105447398","119270848","119270847","157243799","157243791","136223025","118048966","118049007","146087882","136198672"]}
+  ]
+}

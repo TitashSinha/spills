@@ -1,4 +1,5 @@
 import { filterQueryPhotos, isFiltering, queryKey, resultSeed, type SearchQuery } from './search';
+import type { PhotoMatcher } from './image-features';
 
 export type BatchState = {
   seed: number;
@@ -32,11 +33,19 @@ export function createBatch(initial: Identity[], seed: number): BatchState {
   return { seed, baselineIds, admittedIds: [], recentIds: baselineIds, queryBatch: null };
 }
 
-export function planSpill<T extends Candidate>(catalogue: T[], batch: BatchState, query: SearchQuery, keptIds: string[], currentIds: string[], limit: number): SpillPlan | null {
+export function batchSearchPhotos<T extends Identity>(matches: T[], batch: BatchState, query: SearchQuery, catalogue: T[], excludedIds: string[]): T[] {
+  if (batch.queryBatch?.query !== queryKey(query)) return matches;
+  const excluded = new Set(excludedIds);
+  if (typeof query !== 'string') excluded.add(query.imageId);
+  const byId = new Map(eligiblePhotos(catalogue, batch.admittedIds).filter(p => !excluded.has(p.id)).map(p => [p.id, p]));
+  return [...new Set(batch.queryBatch.ids)].flatMap(id => { const photo = byId.get(id); return photo ? [photo] : []; });
+}
+
+export function planSpill<T extends Candidate>(catalogue: T[], batch: BatchState, query: SearchQuery, keptIds: string[], currentIds: string[], limit: number, matcher: PhotoMatcher = filterQueryPhotos): SpillPlan | null {
   if (limit <= 0) return null;
   const kept = new Set(keptIds), current = new Set(currentIds), recent = new Set(batch.recentIds), admitted = new Set(batch.admittedIds);
   const unique = dedupeCatalogue(catalogue);
-  const candidates = filterQueryPhotos(unique.filter(p => !kept.has(p.id)), query, unique);
+  const candidates = matcher(unique.filter(p => !kept.has(p.id)), query, unique);
   if (!candidates.length) return null;
   const seed = (batch.seed + 0x9e3779b9) >>> 0;
   const rank = (id: string) => current.has(id) ? 3 : recent.has(id) ? 2 : admitted.has(id) ? 1 : 0;
